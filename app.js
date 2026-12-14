@@ -66,7 +66,7 @@
     current: { size: 20, minutes: 30 },
     source: { size: 50, minutes: 75 },
   };
-  const storageKey = "exam-practice-form16-v1-" + items.length;
+  const storageKey = "exam-practice-form16-v2-" + items.length;
   const blank = () => ({
     mode: "current",
     customFormat: { ...config.current },
@@ -736,7 +736,7 @@
         updateRows();
         updateNavigator();
       });
-      const letter = element("span", "choice-letter", /[.)]$/.test(key) ? key : key + ")");
+      const letter = element("span", "choice-letter", /[.)]$/.test(key) ? key : key + ".");
       label.append(radio, letter);
       if (choice.cells?.length) {
         const cells = element("span", "choice-cells");
@@ -802,9 +802,7 @@
     const card = element("article", "question-card");
     const head = element("header", "item-head");
     const label = element("div");
-    if (item.section && item.number) {
-      label.append(element("p", "eyebrow source-position", "Form section " + item.section + " · Item " + item.number));
-    }
+    label.append(element("p", "eyebrow source-position", data.title + " · Item " + item.id + " of " + items.length));
     const title = element("h1", "", "Question " + (questionPosition() + 1));
     title.tabIndex = -1;
     label.append(title);

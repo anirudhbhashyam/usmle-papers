@@ -3,2030 +3,2290 @@ window.EXAM_DATA = {
   "items": [
     {
       "id": 1,
-      "section": 1,
-      "number": 1,
-      "stem": "A 23-year-old man comes to the emergency department because of a 2-week history of back pain refractory to treatment with over-the-counter medications. He demands a prescription for an opioid drug because \"they're the only medications that decrease my pain.\" He becomes upset when he is told that over-the-counter medications should relieve his symptoms. His temperature is 37.1°C (98.8°F), pulse is 70/min, respirations are 18/min, and blood pressure is 120/70 mm Hg. Physical examination shows no abnormalities. Which of the following is the most appropriate action by the physician?",
+      "stem": "A 70-year-old man comes to the office because of a 2-month history of increasingly severe back pain. He rates the pain as 8 on a 10-point scale. Use of acetaminophen and naproxen has provided no relief. He underwent total prostatectomy for prostate cancer 1 year ago. He appears healthy. He is 185 cm (6 ft 1 in) tall and weighs 80 kg (176 lb); BMI is 23 kg/m². Temperature is 37.9°C (100.2°F), pulse is 80/min, respirations are 17/min, and blood pressure is 147/77 mm Hg. Physical examination shows no other abnormalities. Serum studies are most likely to show increased activity or concentration of which of the following?",
       "choices": [
         {
           "label": "A",
-          "text": "Determine which drugs have been prescribed for the patient in the past"
+          "text": "Alkaline phosphatase"
         },
         {
           "label": "B",
-          "text": "Obtain serum toxicology screening on the patient"
+          "text": "Calcium"
         },
         {
           "label": "C",
-          "text": "Order an MRI of the spine"
+          "text": "1,25-Dihydroxyvitamin D"
         },
         {
           "label": "D",
-          "text": "Prescribe only a 2-week course of a narcotic medication for the patient"
+          "text": "Parathyroid hormone"
         },
         {
           "label": "E",
-          "text": "Refer the patient to a drug addiction program"
+          "text": "Parathyroid hormone-related peptide"
         }
       ],
       "source": {
-        "src": "assets/source001.png",
-        "alt": "Source question, section 1, item 1"
+        "src": "assets/source001.webp",
+        "alt": "Original question 1"
       }
     },
     {
       "id": 2,
-      "section": 1,
-      "number": 2,
-      "stem": "A previously healthy 67-year-old woman comes to the physician because of a 3-day history of fever, shortness of breath, nonproductive cough, headache, and muscle pain. Her temperature is 38.9°C (102°F). The lungs are clear to auscultation. Examination shows no other abnormalities. Which of the following vaccines is most likely to have prevented these findings?",
+      "stem": "A 1-day-old male newborn is evaluated in the newborn nursery in the hospital after pulse oximetry on room air showed an oxygen saturation of 89%. He was delivered in the hospital at 35 weeks' gestation to a 30-year-old primigravid woman with type 2 diabetes mellitus. Length was 50 cm (19.6 in) and weight was 3714 g (8 lb 3 oz) at delivery. Apgar scores were 8 and 9 at 1 and 5 minutes, respectively. Physical examination shows tachypnea, systolic murmur, and cyanosis. Today, cardiac examination shows no S₂ splitting. Subsequent two-dimensional echocardiography shows transposition of the great arteries and an intact atrial septum. Operative intervention with atrial septostomy is planned. Which of the following is the most appropriate pharmacotherapy for this patient at this time?",
       "choices": [
         {
           "label": "A",
-          "text": "Diphtheria-tetanus-acellular pertussis"
+          "text": "Alprostadil"
         },
         {
           "label": "B",
-          "text": "Haemophilus influenzae type b"
+          "text": "Betamethasone"
         },
         {
           "label": "C",
-          "text": "Hepatitis B"
+          "text": "Captopril"
         },
         {
           "label": "D",
-          "text": "Inactivated poliovirus"
+          "text": "Indomethacin"
         },
         {
           "label": "E",
-          "text": "Influenza virus"
-        },
-        {
-          "label": "F",
-          "text": "Measles-mumps-rubella"
-        },
-        {
-          "label": "G",
-          "text": "Typhoid"
-        },
-        {
-          "label": "H",
-          "text": "23-Valent pneumococcal"
-        },
-        {
-          "label": "I",
-          "text": "Varicella"
+          "text": "Labetalol"
         }
       ],
       "source": {
-        "src": "assets/source002.png",
-        "alt": "Source question, section 1, item 2"
+        "src": "assets/source002.webp",
+        "alt": "Original question 2"
       }
     },
     {
       "id": 3,
-      "section": 1,
-      "number": 3,
-      "stem": "A 9-month-old boy is brought to the emergency department by his mother because of severe respiratory distress for 1 hour. His respirations are 80/min. He is at the 3rd percentile for length and weight. Physical examination shows cyanosis. Despite appropriate measures, the patient dies. Autopsy findings show a ventricular septal defect and persistent truncus arteriosus. Which of the following populations of cells was most likely absent during early fetal cardiac development in this patient?",
+      "stem": "An 18-year-old man is brought to the emergency department by his parents 2 hours after they discovered that he had been sleeping with a knife under his pillow. When his parents asked him about it, the patient told them that \"the Mafia\" has been following him for the past 6 weeks and has threatened to kill him. He says he can hear members of the Mafia making threatening comments even when he is in his bedroom alone. He insists that he will use the knife to protect himself if needed. He has no history of serious medical or psychiatric illness and takes no medications. His maternal grandparents both had bipolar disorder. The patient binge drinks alcoholic beverages once weekly. He says he tried cannabis once 6 months ago. Vital signs are within normal limits. Physical examination discloses no abnormalities. On mental status examination, he describes his mood as \"anxious\" and has a blunted and guarded affect. He has no current suicidal or homicidal ideation. Which of the following is the most appropriate pharmacotherapy?",
       "choices": [
         {
           "label": "A",
-          "text": "Ectodermal neural crest"
+          "text": "Aripiprazole"
         },
         {
           "label": "B",
-          "text": "Extraembryonic mesoderm"
+          "text": "Buspirone"
         },
         {
           "label": "C",
-          "text": "Mantle layer neuroblasts"
+          "text": "Haloperidol"
         },
         {
           "label": "D",
-          "text": "Mesothelial cells"
+          "text": "Sertraline"
         },
         {
           "label": "E",
-          "text": "Splanchnopleuric mesoderm"
+          "text": "Valproic acid"
         }
       ],
       "source": {
-        "src": "assets/source003.png",
-        "alt": "Source question, section 1, item 3"
+        "src": "assets/source003.webp",
+        "alt": "Original question 3"
       }
     },
     {
       "id": 4,
-      "section": 1,
-      "number": 4,
-      "stem": "A previously healthy 18-year-old man is brought to the emergency department by his mother 45 minutes after she found him crouched in his closet, saying he had to hide from the intruders \"from that other place.\" There were no intruders in the house. He has no history of alcohol or drug use. He appears afraid of the physician and sits far away from her. During the interview, he says he has heard two male voices in his head for the past 2 weeks. Physical examination and laboratory studies show no abnormalities. Which of the following is the most likely diagnosis?",
+      "stem": "A 46-year-old woman comes to the office because of a 6-week history of upper abdominal discomfort and swelling. Six weeks ago, she underwent cholecystectomy because of severe gallstone pancreatitis that resolved slowly. She takes no medications. She is 168 cm (5 ft 6 in) tall and weighs 66 kg (146 lb); BMI is 24 kg/m². Vital signs are within normal limits. Cardiopulmonary examination discloses no abnormalities. Abdominal examination shows a subtly palpable, 6-cm, mildly tender mass in the midepigastric region. CT scan of the abdomen is shown; the arrow indicates an abnormality. Which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 46-year-old woman comes to the office because of a 6-week history of upper abdominal discomfort and swelling. Six weeks ago, she underwent cholecystectomy because of severe gallstone pancreatitis that resolved slowly. She takes no medications. She is 168 cm (5 ft 6 in) tall and weighs 66 kg (146 lb); BMI is 24 kg/m². Vital signs are within normal limits. Cardiopulmonary examination discloses no abnormalities. Abdominal examination shows a subtly palpable, 6-cm, mildly tender mass in the midepigastric region. CT scan of the abdomen is shown; the arrow indicates an abnormality. Which of the following is the most appropriate next step in management?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure004.webp",
+          "alt": "Exhibit for question 4"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure004.webp",
+          "alt": "Exhibit for question 4"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Bipolar disorder"
+          "text": "CT-guided percutaneous aspiration"
         },
         {
           "label": "B",
-          "text": "Brief psychotic disorder"
+          "text": "Distal pancreatectomy"
         },
         {
           "label": "C",
-          "text": "Delusional disorder"
+          "text": "Endoscopic drainage of the lesion"
         },
         {
           "label": "D",
-          "text": "Schizoaffective disorder"
+          "text": "Open laparotomy and excision"
         },
         {
           "label": "E",
-          "text": "Schizophrenia"
+          "text": "Observation"
         }
       ],
       "source": {
-        "src": "assets/source004.png",
-        "alt": "Source question, section 1, item 4"
+        "src": "assets/source004.webp",
+        "alt": "Original question 4"
       }
     },
     {
       "id": 5,
-      "section": 1,
-      "number": 5,
-      "stem": "A 12-year-old girl who recently immigrated to the USA from Central Africa is brought to the physician because of a 5-week history of increasingly severe abdominal pain and vomiting blood. Her temperature is 37.8°C (100°F), pulse is 110/min, respirations are 27/min, and blood pressure is 112/65 mm Hg. Physical examination shows hepatosplenomegaly and abdominal ascites. Laboratory studies show:\n\nA photomicrograph of a stool specimen is shown. Which of the following is the most appropriate pharmacotherapy for this patient?",
+      "stem": "A 55-year-old woman comes to the office because she is concerned about her risk for developing Alzheimer disease. She has no history of serious illness and takes no medications. Her father had moderate dementia, Alzheimer type, and died at the age of 88 years of viral pneumonia. Her paternal aunt had severe dementia, Alzheimer type, and died at the age of 80 years. The patient drinks two to three glasses of wine weekly. She works as a successful writer. She is not married, has no close family, and worries that there will be no one to take care of her if she develops dementia. Vital signs are within normal limits. Physical examination shows no abnormalities. Cognitive testing shows no evidence of impairment. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "Fluconazole"
+          "text": "Donepezil therapy"
         },
         {
           "label": "B",
-          "text": "Levofloxacin"
+          "text": "Genetic testing"
         },
         {
           "label": "C",
-          "text": "Metronidazole"
+          "text": "MRI of the brain"
         },
         {
           "label": "D",
-          "text": "Praziquantel"
+          "text": "Neuropsychological testing"
         },
         {
           "label": "E",
-          "text": "Trimethoprim-sulfamethoxazole"
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure005.png",
-          "alt": "Photomicrograph of the stool specimen"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 12-year-old girl who recently immigrated to the USA from Central Africa is brought to the physician because of a 5-week history of increasingly severe abdominal pain and vomiting blood. Her temperature is 37.8°C (100°F), pulse is 110/min, respirations are 27/min, and blood pressure is 112/65 mm Hg. Physical examination shows hepatosplenomegaly and abdominal ascites. Laboratory studies show:"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "Leukocyte count",
-              "13,400/mm³ (N=4500–13,500)"
-            ],
-            [
-              "Segmented neutrophils",
-              "42%"
-            ],
-            [
-              "Eosinophils",
-              "15%"
-            ],
-            [
-              "Lymphocytes",
-              "37%"
-            ],
-            [
-              "Monocytes",
-              "6%"
-            ]
-          ]
-        },
-        {
-          "type": "text",
-          "text": "A photomicrograph of a stool specimen is shown. Which of the following is the most appropriate pharmacotherapy for this patient?"
-        },
-        {
-          "type": "figure",
-          "src": "assets/figure005.png",
-          "alt": "Photomicrograph of the stool specimen"
+          "text": "Recommendation for regular aerobic exercise"
         }
       ],
       "source": {
-        "src": "assets/source005.png",
-        "alt": "Source question, section 1, item 5"
+        "src": "assets/source005.webp",
+        "alt": "Original question 5"
       }
     },
     {
       "id": 6,
-      "section": 1,
-      "number": 6,
-      "stem": "A 40-year-old woman comes to the emergency department because of a 1-week history of abdominal pain and watery, bloody diarrhea. She returned from a 2-week vacation in Kenya 1 month ago. Her vital signs are within normal limits. Abdominal examination shows distention and diffuse tenderness. Microscopic examination of a stool specimen shows 12-µm trophozoites displaying erythrophagocytosis. Which of the following is the most likely causal organism?",
+      "stem": "A 60-year-old woman is admitted to the hospital because of increasingly severe abdominal pain, bloating, nausea, and persistent emesis. She has recurrent high-grade serous ovarian cancer that has been resistant to several rounds of chemotherapy. Current management is decompression by nasogastric tube and bowel rest. Today, she is accompanied by her son, who is her primary caretaker. CT scan of the abdomen and pelvis shows extensive abdominal carcinomatosis, hepatic and pleural masses, and a partial bowel obstruction. The physician meets with the patient and her son and explains that further surgical management or other cancer therapies are not indicated, and that her life expectancy is less than 6 months. Before out-of-hospital placement can be arranged, the patient sustains a myocardial infarction and requires mechanical ventilation. While in the ICU, she has a stroke and is not expected to recover. In accordance to her wishes, her son decides to allow palliative extubation. He then asks about organ donation. The patient's electronic health record indicates that she is an organ donor. Which of the following organs is most likely suitable for donation?",
       "choices": [
         {
           "label": "A",
-          "text": "Entamoeba histolytica"
+          "text": "Cornea"
         },
         {
           "label": "B",
-          "text": "Leishmania donovani"
+          "text": "Heart"
         },
         {
           "label": "C",
-          "text": "Taenia saginata"
+          "text": "Kidney"
         },
         {
           "label": "D",
-          "text": "Toxoplasma gondii"
+          "text": "Liver"
         },
         {
           "label": "E",
-          "text": "Trypanosoma cruzi"
+          "text": "Lung"
         }
       ],
       "source": {
-        "src": "assets/source006.png",
-        "alt": "Source question, section 1, item 6"
+        "src": "assets/source006.webp",
+        "alt": "Original question 6"
       }
     },
     {
       "id": 7,
-      "section": 1,
-      "number": 7,
-      "stem": "A 78-year-old man comes to the physician because of fever, chills, fatigue, shortness of breath, and a 5.4-kg (12-lb) weight loss over the past month. He underwent urinary catheterization 6 weeks ago for prostatic obstruction. His temperature is 38.5°C (101.3°F), pulse is 100/min, respirations are 14/min, and blood pressure is 160/80 mm Hg. Examination of the chest shows a soft S₁ and a normal S₂. A grade 2/6 early diastolic murmur is maximal in the second left intercostal space and is accentuated when the patient leans forward with held expiration. The lungs are clear. Which of the following is the most likely diagnosis?",
+      "stem": "Patient Information\nAge: 65 years\nGender: M, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: office\n\nHistory\nReason for Visit/Chief Concern: \"I'm having trouble catching my breath.\"\nHistory of Present Illness:\n• 7-day history of progressively worsening dyspnea and cough\n• receiving chemotherapy for Hodgkin lymphoma diagnosed 6 weeks ago\nAdditional Past Medical History:\n• hypertension\nMedications:\n• hydrochlorothiazide\n• doxorubicin\n• bleomycin\n• vinblastine\n• dacarbazine\n• ibuprofen prn for occasional headaches\nAllergies:\n• no known drug allergies\nFamily History:\n• mother: deceased at age 55 years; type 2 diabetes mellitus\n• father: deceased at age 62 years; hypertension\nPsychosocial History:\n• drinks five glasses of wine weekly\n• does not smoke cigarettes\n\nPhysical Examination\n\n• Appearance: alert; well developed\n• Skin: warm; dry\n• HEENT: PERRLA; pink oral mucosa without lesions\n• Pulmonary: bilateral basilar crackles\n• Cardiac: regular rhythm; normal S₁ and S₂, no murmurs, rubs, or gallops\n• Abdominal: soft; normoactive bowel sounds; no tenderness or masses to palpation\n• Extremities: trace pretibial edema bilaterally\n• Neurologic: fully oriented\n\nDiagnostic Studies\n\n• pulmonary function tests: restrictive pattern with decreased FVC, TLC, FRC, and DLCO\n\nQuestion: An adverse effect of which of the following medications is the most likely cause of this patient's current condition?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 65 years\nGender: M, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: office"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"I'm having trouble catching my breath.\"\nHistory of Present Illness:\n• 7-day history of progressively worsening dyspnea and cough\n• receiving chemotherapy for Hodgkin lymphoma diagnosed 6 weeks ago\nAdditional Past Medical History:\n• hypertension\nMedications:\n• hydrochlorothiazide\n• doxorubicin\n• bleomycin\n• vinblastine\n• dacarbazine\n• ibuprofen prn for occasional headaches\nAllergies:\n• no known drug allergies\nFamily History:\n• mother: deceased at age 55 years; type 2 diabetes mellitus\n• father: deceased at age 62 years; hypertension\nPsychosocial History:\n• drinks five glasses of wine weekly\n• does not smoke cigarettes"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "37.1°C\n(98.8°F)",
+              "82/min",
+              "20/min",
+              "138/88 mm Hg",
+              "94%\non RA",
+              "180 cm\n(5 ft 11 in)",
+              "92 kg\n(202 lb)",
+              "28 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: alert; well developed\n• Skin: warm; dry\n• HEENT: PERRLA; pink oral mucosa without lesions\n• Pulmonary: bilateral basilar crackles\n• Cardiac: regular rhythm; normal S₁ and S₂, no murmurs, rubs, or gallops\n• Abdominal: soft; normoactive bowel sounds; no tenderness or masses to palpation\n• Extremities: trace pretibial edema bilaterally\n• Neurologic: fully oriented"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "40%"
+            ],
+            [
+              "Hemoglobin",
+              "13.0 g/dL"
+            ],
+            [
+              "WBC",
+              "6500/mm³"
+            ],
+            [
+              "Platelet count",
+              "155,000/mm³"
+            ],
+            [
+              "Arterial blood gas analysis on room air:",
+              ""
+            ],
+            [
+              "Po₂",
+              "94 mm Hg"
+            ],
+            [
+              "Pco₂",
+              "40 mm Hg"
+            ],
+            [
+              "pH",
+              "7.4"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• pulmonary function tests: restrictive pattern with decreased FVC, TLC, FRC, and DLCO"
+        },
+        {
+          "type": "text",
+          "text": "Question: An adverse effect of which of the following medications is the most likely cause of this patient's current condition?"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Bacterial endocarditis"
+          "text": "Bleomycin"
         },
         {
           "label": "B",
-          "text": "Peritonitis"
+          "text": "Dacarbazine"
         },
         {
           "label": "C",
-          "text": "Prostatitis"
+          "text": "Doxorubicin"
         },
         {
           "label": "D",
-          "text": "Pulmonary embolus"
-        },
-        {
-          "label": "E",
-          "text": "Viral pneumonia"
+          "text": "Vinblastine"
         }
       ],
       "source": {
-        "src": "assets/source007.png",
-        "alt": "Source question, section 1, item 7"
+        "src": "assets/source007.webp",
+        "alt": "Original question 7"
       }
     },
     {
       "id": 8,
-      "section": 1,
-      "number": 8,
-      "stem": "A pale 62-year-old man has had increasing fatigue and indigestion over the past few months and decreasing appetite over the past few weeks. He has moderate splenomegaly but no lymphadenopathy. Laboratory studies show:\n\nThe lymphocytes have cytoplasmic projections and positivity for acid phosphatase even in the presence of tartrate. Which of the following is the most likely diagnosis?",
+      "stem": "A 16-month-old boy is admitted to the hospital for treatment of a rectal abscess that developed 4 days ago. He underwent incision and drainage of the abscess in the clinic 2 days ago, but the area of redness and induration on his right buttock has persisted. Oral cephalexin therapy was initiated 2 days ago, but he continues to be febrile with temperatures to 38.9°C (102.0°F). He has also lost approximately 0.5 kg (1 lb) during the past 6 weeks. Application of warm compresses to the affected area has not provided improvement. Medical history is remarkable for a left perianal fistula that was surgically removed 6 weeks ago and rectal abscesses 2 and 6 months ago, which were treated with incision and drainage. He receives no additional medications and has no known drug allergies. He eats some solid foods and drinks 22 oz of whole cow milk daily. Vaccinations are up-to-date. He is 75 cm (2 ft 6 in; 2nd percentile) long and weighs 9.2 kg (20 lb; 12th percentile); head circumference is 46 cm (18 in; 25th percentile). Temperature is 38.6°C (101.5°F), pulse is 150/min, respirations are 22/min, and blood pressure is 90/64 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. The patient appears fussy and uncomfortable. Physical examination discloses a 3 × 3-cm area of induration and erythema on the right buttock that is draining pus. The remainder of the physical examination discloses no abnormalities. Current culture results show methicillin-susceptible Staphylococcus aureus. Which of the following studies is most likely to establish the underlying cause of this patient's symptoms?",
       "choices": [
         {
           "label": "A",
-          "text": "Acute lymphoblastic leukemia"
+          "text": "Antibody titers to previously administered vaccines"
         },
         {
           "label": "B",
-          "text": "Acute myelogenous leukemia"
+          "text": "Lymphocyte subset panel"
         },
         {
           "label": "C",
-          "text": "Chronic lymphocytic leukemia"
+          "text": "Neutrophil oxidative burst test"
         },
         {
           "label": "D",
-          "text": "Chronic myelogenous leukemia"
+          "text": "Serum hemolytic complement (CH50) assay"
         },
         {
           "label": "E",
-          "text": "Hairy cell leukemia"
-        },
-        {
-          "label": "F",
-          "text": "Infectious mononucleosis"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A pale 62-year-old man has had increasing fatigue and indigestion over the past few months and decreasing appetite over the past few weeks. He has moderate splenomegaly but no lymphadenopathy. Laboratory studies show:"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "Hemoglobin",
-              "9 g/dL"
-            ],
-            [
-              "Hematocrit",
-              "27%"
-            ],
-            [
-              "Leukocyte count",
-              "3100/mm³"
-            ],
-            [
-              "Neutrophils",
-              "20%"
-            ],
-            [
-              "Lymphocytes",
-              "75%"
-            ],
-            [
-              "Monocytes",
-              "5%"
-            ],
-            [
-              "Platelet count",
-              "75,000/mm³"
-            ]
-          ]
-        },
-        {
-          "type": "text",
-          "text": "The lymphocytes have cytoplasmic projections and positivity for acid phosphatase even in the presence of tartrate. Which of the following is the most likely diagnosis?"
+          "text": "Serum immunoglobulin concentrations"
         }
       ],
       "source": {
-        "src": "assets/source008.png",
-        "alt": "Source question, section 1, item 8"
+        "src": "assets/source008.webp",
+        "alt": "Original question 8"
       }
     },
     {
       "id": 9,
-      "section": 1,
-      "number": 9,
-      "stem": "A 35-year-old woman is given 500 mg of drug X intravenously. Several minutes later, the serum concentration of drug X is 12.5 mg/L. Two hours later, the serum concentration is 10 mg/L. Assuming that drug X has first-order elimination kinetics, which of the following will be the serum concentration of drug X (in mg/L) in another 2 hours?",
+      "stem": "A 20-year-old man comes to the office because of a 2-day history of a clear, odorless discharge from his penis. He has not had pain with urination. He has no history of serious illness. He does not take any medications or use any substances. He had sexual intercourse with a new partner 10 days ago; he did not use condoms. Vital signs are within normal limits. Physical examination shows no lymphadenopathy, edema, genital lesions, or obvious penile discharge. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "6"
+          "text": "Doxycycline therapy"
         },
         {
           "label": "B",
-          "text": "6.5"
+          "text": "Microscopic examination of the penile discharge"
         },
         {
           "label": "C",
-          "text": "7"
+          "text": "Serum antibody test"
         },
         {
           "label": "D",
-          "text": "7.5"
+          "text": "Urethral swab culture"
         },
         {
           "label": "E",
-          "text": "8"
-        },
-        {
-          "label": "F",
-          "text": "8.5"
+          "text": "Urine nucleic acid amplification test"
         }
       ],
       "source": {
-        "src": "assets/source009.png",
-        "alt": "Source question, section 1, item 9"
+        "src": "assets/source009.webp",
+        "alt": "Original question 9"
       }
     },
     {
       "id": 10,
-      "section": 1,
-      "number": 10,
-      "stem": "Two days after undergoing a right hip replacement operation, a 67-year-old woman has shortness of breath and pain on the right side of her back with deep breathing. She appears anxious. Her pulse is 100/min, and respirations are 24/min. A pleural friction rub is heard in the right lung base. Examination of the right calf shows erythema and induration. Immediate treatment with oxygen, 4L/min via nasal cannula, is initiated. Arterial blood gas analysis shows:\n\nCT angiography of the chest shows a large embolism occluding blood flow to the right lower lobe. Which of the following terms best describes the current ventilation-perfusion relationship in the right lower lobe of this patient?",
+      "stem": "A 13-year-old boy is brought to the emergency department 30 minutes after he was found unconscious in the desert by hikers. It is estimated that he was lost in the desert for 36 hours without adequate water intake. He has no history of serious illness and receives no medications. Height is at the 50th percentile, weight is at the 50th percentile, and BMI is at the 64th percentile. Temperature is 39.0°C (102.2°F), pulse is 138/min, respirations are 26/min, and blood pressure is 90/62 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. On arrival, he is awake but confused. Physical examination shows decreased skin turgor and dry mucous membranes. Serum sodium concentration is 160 mEq/L. Intravenous administration of which of the following is most appropriate for this patient?",
       "choices": [
         {
           "label": "A",
-          "text": "Dead space"
+          "text": "0.2% Saline"
         },
         {
           "label": "B",
-          "text": "Diffusion abnormality"
+          "text": "0.45% Saline"
         },
         {
           "label": "C",
-          "text": "Hypoventilation"
+          "text": "0.9% Saline"
         },
         {
           "label": "D",
-          "text": "Low Fio₂"
-        },
-        {
-          "label": "E",
-          "text": "Shunt"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "Two days after undergoing a right hip replacement operation, a 67-year-old woman has shortness of breath and pain on the right side of her back with deep breathing. She appears anxious. Her pulse is 100/min, and respirations are 24/min. A pleural friction rub is heard in the right lung base. Examination of the right calf shows erythema and induration. Immediate treatment with oxygen, 4L/min via nasal cannula, is initiated. Arterial blood gas analysis shows:"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "pH",
-              "7.54"
-            ],
-            [
-              "Pco₂",
-              "29 mm Hg"
-            ],
-            [
-              "Po₂",
-              "61 mm Hg"
-            ]
-          ]
-        },
-        {
-          "type": "text",
-          "text": "CT angiography of the chest shows a large embolism occluding blood flow to the right lower lobe. Which of the following terms best describes the current ventilation-perfusion relationship in the right lower lobe of this patient?"
+          "text": "3% Saline"
         }
       ],
       "source": {
-        "src": "assets/source010.png",
-        "alt": "Source question, section 1, item 10"
+        "src": "assets/source010.webp",
+        "alt": "Original question 10"
       }
     },
     {
       "id": 11,
-      "section": 1,
-      "number": 11,
-      "stem": "A 51-year-old woman comes to the physician because of a 6-month history of burning abdominal pain that occurs 1 to 2 hours after eating. She sweats profusely and has light-headedness when she stands. Her blood pressure is 105/70 mm Hg while standing. Physical examination shows epigastric tenderness. A CT scan of the abdomen shows a 2-cm mass on the proximal duodenum. Gastrin released by the tumor cells stimulates which of the following labeled cells in the photomicrograph shown to release hydrogen ions?",
-      "choices": [
+      "stem": "A 22-year-old woman, gravida 2, para 1, at 34 weeks' gestation is admitted to the hospital 45 minutes after the sudden onset of vaginal bleeding and increasingly frequent episodes of abdominal pain, which has been increasing in severity. She has not had loss of vaginal fluid. She has received routine prenatal care. She has hypertension treated with labetalol. Her only other medication is a prenatal vitamin. Her previous pregnancy was uncomplicated and ended in spontaneous vaginal delivery of a healthy newborn at term. The patient appears uncomfortable. Temperature is 37.0°C (98.6°F), pulse is 110/min and regular, respirations are 16/min, and blood pressure is 150/85 mm Hg. Abdominal examination discloses diffuse tenderness to palpation. On pelvic examination, the uterus is consistent in size with a 30-week gestation. Fetal heart tracing is shown. Which of the following is the most appropriate next step in management?",
+      "blocks": [
         {
-          "label": "A",
-          "text": ""
+          "type": "text",
+          "text": "A 22-year-old woman, gravida 2, para 1, at 34 weeks' gestation is admitted to the hospital 45 minutes after the sudden onset of vaginal bleeding and increasingly frequent episodes of abdominal pain, which has been increasing in severity. She has not had loss of vaginal fluid. She has received routine prenatal care. She has hypertension treated with labetalol. Her only other medication is a prenatal vitamin. Her previous pregnancy was uncomplicated and ended in spontaneous vaginal delivery of a healthy newborn at term. The patient appears uncomfortable. Temperature is 37.0°C (98.6°F), pulse is 110/min and regular, respirations are 16/min, and blood pressure is 150/85 mm Hg. Abdominal examination discloses diffuse tenderness to palpation. On pelvic examination, the uterus is consistent in size with a 30-week gestation. Fetal heart tracing is shown. Which of the following is the most appropriate next step in management?"
         },
         {
-          "label": "B",
-          "text": ""
-        },
-        {
-          "label": "C",
-          "text": ""
-        },
-        {
-          "label": "D",
-          "text": ""
-        },
-        {
-          "label": "E",
-          "text": ""
+          "type": "figure",
+          "src": "assets/figure011.webp",
+          "alt": "Exhibit for question 11"
         }
       ],
       "figures": [
         {
-          "src": "assets/figure011.png",
-          "alt": "Photomicrograph with regions labeled A through E"
+          "src": "assets/figure011.webp",
+          "alt": "Exhibit for question 11"
         }
       ],
-      "blocks": [
+      "choices": [
         {
-          "type": "text",
-          "text": "A 51-year-old woman comes to the physician because of a 6-month history of burning abdominal pain that occurs 1 to 2 hours after eating. She sweats profusely and has light-headedness when she stands. Her blood pressure is 105/70 mm Hg while standing. Physical examination shows epigastric tenderness. A CT scan of the abdomen shows a 2-cm mass on the proximal duodenum. Gastrin released by the tumor cells stimulates which of the following labeled cells in the photomicrograph shown to release hydrogen ions?"
+          "label": "A",
+          "text": "Biophysical profile"
         },
         {
-          "type": "figure",
-          "src": "assets/figure011.png",
-          "alt": "Photomicrograph with regions labeled A through E"
+          "label": "B",
+          "text": "Hydralazine therapy"
+        },
+        {
+          "label": "C",
+          "text": "Immediate cesarean delivery"
+        },
+        {
+          "label": "D",
+          "text": "Magnesium sulfate therapy"
+        },
+        {
+          "label": "E",
+          "text": "Oxytocin therapy"
         }
       ],
       "source": {
-        "src": "assets/source011.png",
-        "alt": "Source question, section 1, item 11"
+        "src": "assets/source011.webp",
+        "alt": "Original question 11"
       }
     },
     {
       "id": 12,
-      "section": 1,
-      "number": 12,
-      "stem": "A 24-year-old woman comes to the physician for a follow-up examination. She has an 8-year history of seizure disorder that is refractory to medication. Physical examination shows flesh-colored papules in the nasolabial folds accompanied by hypopigmented ash-leaf macules. An MRI of the brain shows subependymal nodules. Which of the following is the most likely cause of these findings?",
+      "stem": "A hospitalized 66-year-old man is being evaluated for discharge 2 days after undergoing an uncomplicated left femoral popliteal bypass operation. He has hypertension and hyperlipidemia. His medications are lisinopril, atorvastatin, and aspirin. He has smoked one pack of cigarettes daily for 40 years. He drinks one glass of wine twice weekly. He appears well. He is 178 cm (5 ft 10 in) tall and weighs 95 kg (210 lb); BMI is 35 kg/m². His temperature is 37.1°C (98.8°F), pulse is 72/min, respirations are 12/min, and blood pressure is 120/78 mm Hg. Examination shows a clean, dry surgical incision over the left lower extremity. Which of the following factors in this patient's history most strongly indicates an increased risk for disease recurrence?",
       "choices": [
         {
           "label": "A",
-          "text": "Ehlers-Danlos syndrome"
+          "text": "Alcohol use"
         },
         {
           "label": "B",
-          "text": "Fabry disease"
+          "text": "Aspirin therapy"
         },
         {
           "label": "C",
-          "text": "Neurofibromatosis"
+          "text": "Hypertension"
         },
         {
           "label": "D",
-          "text": "Pseudoxanthoma elasticum"
+          "text": "Lisinopril therapy"
         },
         {
           "label": "E",
-          "text": "Tuberous sclerosis"
+          "text": "Obesity"
+        },
+        {
+          "label": "F",
+          "text": "Tobacco use"
         }
       ],
       "source": {
-        "src": "assets/source012.png",
-        "alt": "Source question, section 1, item 12"
+        "src": "assets/source012.webp",
+        "alt": "Original question 12"
       }
     },
     {
       "id": 13,
-      "section": 1,
-      "number": 13,
-      "stem": "A previously healthy 59-year-old man comes to the emergency department because of a 2-day history of fever and headache. His temperature is 39.4°C (102.9°F), pulse is 84/min, respirations are 14/min, and blood pressure is 110/70 mm Hg. Physical examination shows no other abnormalities. He is oriented to person and place but not to time. A lumbar puncture is performed, and the results of polymerase chain reaction testing of cerebrospinal fluid show herpes simplex virus. It is most appropriate to administer a drug that inhibits which of the following viral enzymes?",
+      "stem": "Investigators conduct a randomized study of the efficacy of a new medication compared with lisinopril for the treatment of hypertension. The investigators recruit 200 patients aged 30 to 75 years with hypertension. Patients are randomly assigned to receive either the new medication (100 patients) or lisinopril (100 patients) and are observed for 1 year. Patients come to the study clinic biweekly to undergo measurement of blood pressure. After 1 year, 40 patients who received the new medication and 60 patients who received lisinopril are still taking the assigned medication. All study participants undergo biweekly measurement of blood pressure until the completion of the study. Which of the following is the most appropriate method to use for data analysis?",
       "choices": [
         {
           "label": "A",
-          "text": "DNA polymerase"
+          "text": "Analyze the results available for patients who took the assigned medication for the duration of the study"
         },
         {
           "label": "B",
-          "text": "Neuraminidase"
+          "text": "End the study now and do not analyze the data"
         },
         {
           "label": "C",
-          "text": "Protease"
+          "text": "Include data for all patients"
         },
         {
           "label": "D",
-          "text": "Reverse transcriptase"
+          "text": "Include data up until the time of discontinuation for patients who discontinued study medication"
         },
         {
           "label": "E",
-          "text": "RNase A"
+          "text": "Recruit additional patients to both study arms and extend the study for 6 additional months"
         }
       ],
       "source": {
-        "src": "assets/source013.png",
-        "alt": "Source question, section 1, item 13"
+        "src": "assets/source013.webp",
+        "alt": "Original question 13"
       }
     },
     {
       "id": 14,
-      "section": 1,
-      "number": 14,
-      "stem": "A 28-year-old woman, gravida 2, para 1, comes to the physician at 36 weeks' gestation because of a 3-week history of intermittent anal itching, pain with defecation, and occasional bright red blood with wiping. She admits to intermittent constipation for which she has used mineral oil enemas. Examination of the perianal area shows the findings in the photograph. Which of the following is the most likely underlying cause of the lesion in this patient?",
+      "stem": "A 42-year-old woman comes to the office because of a 3-month history of a tingling sensation in the ring and small fingers of her left hand. The sensation initially occurred immediately upon awakening each morning and lasted for several minutes. Two months ago, the tingling sensation became more severe and began to awaken her during the night. She also had the onset of similar symptoms in her left arm and elbow during this time. The sensation now occurs throughout the day. She has no history of serious illness and takes no medications. Vital signs are within normal limits. Muscle strength is 4/5 on abduction and adduction of the left wrist and 4/5 on flexion of the left small finger. Sensation to pinprick is decreased over the medial aspect of the left ring finger and the palmar and dorsal surfaces of the left small finger; a light tap with a reflex hammer over the cubital tunnel produces paresthesias in these areas. Which of the following is the most appropriate initial step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "Candidiasis"
+          "text": "Bracing the left elbow in extension during sleep"
         },
         {
           "label": "B",
-          "text": "Lymphatic obstruction"
+          "text": "Intramuscular vitamin B₁₂ (cyanocobalamin) therapy"
         },
         {
           "label": "C",
-          "text": "Tinea cruris"
+          "text": "Oral levetiracetam therapy"
         },
         {
           "label": "D",
-          "text": "Varicella-zoster virus infection"
+          "text": "Oral tramadol therapy"
         },
         {
           "label": "E",
-          "text": "Venous hypertension"
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure014.png",
-          "alt": "Photograph of the perianal area"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 28-year-old woman, gravida 2, para 1, comes to the physician at 36 weeks' gestation because of a 3-week history of intermittent anal itching, pain with defecation, and occasional bright red blood with wiping. She admits to intermittent constipation for which she has used mineral oil enemas. Examination of the perianal area shows the findings in the photograph. Which of the following is the most likely underlying cause of the lesion in this patient?"
-        },
-        {
-          "type": "figure",
-          "src": "assets/figure014.png",
-          "alt": "Photograph of the perianal area"
+          "text": "Surgical decompression of the left cubital tunnel"
         }
       ],
       "source": {
-        "src": "assets/source014.png",
-        "alt": "Source question, section 1, item 14"
+        "src": "assets/source014.webp",
+        "alt": "Original question 14"
       }
     },
     {
       "id": 15,
-      "section": 1,
-      "number": 15,
-      "stem": "A 51-year-old man who is a farmer comes to the physician 5 days after he cut his right foot while cleaning out his barn. He has a 15-year history of poorly controlled type 2 diabetes mellitus. His temperature is 38.5°C (101.3°F), pulse is 105/min, and blood pressure is 139/86 mm Hg. Examination of the right lower extremity shows erythema up to the mid calf, edema, and exquisite tenderness of the ankle and the area around the laceration. His leukocyte count is 57,000/mm³. Which of the following best describes the response to this patient's injury?",
+      "stem": "Patient Information\nAge: 19 years\nGender: F, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: clinic\n\nHistory\nReason for Visit/Chief Concern: \"I'm still having abdominal problems.\"\nHistory of Present Illness:\n• 1- to 2-year history of intermittent abdominal bloating\n• intermittent nonbloody diarrhea during this time, alternating with normal stools, with no apparent precipitating factors\n• 5-kg (11-lb) weight loss during past year\n• no fever\n• increasing fiber intake per recommendations has not relieved her symptoms\nPast Medical History:\n• endometriosis; dysfunctional uterine bleeding ceased with hormonal IUD placement\nMedications:\n• levonorgestrel IUD\nVaccinations:\n• up-to-date on all childhood\n• received hepatitis B vaccine series for entry into nursing school\nAllergies:\n• no known drug allergies\nFamily History:\n• brother: alive with type 1 diabetes mellitus\nPsychosocial History:\n• does not smoke cigarettes, drink alcoholic beverages, or use other substances\n• not sexually active\n• began nursing school 6 months ago\n\nPhysical Examination\n\n• Appearance: no acute distress\n• Skin: no jaundice or rashes\n• HEENT: no conjunctival icterus or pallor\n• Abdominal: mild distention; normoactive bowel sounds; diffuse tenderness to palpation\n\nDiagnostic Studies\n\nQuestion: Which of the following is the most appropriate next step in evaluation?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 19 years\nGender: F, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: clinic"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"I'm still having abdominal problems.\"\nHistory of Present Illness:\n• 1- to 2-year history of intermittent abdominal bloating\n• intermittent nonbloody diarrhea during this time, alternating with normal stools, with no apparent precipitating factors\n• 5-kg (11-lb) weight loss during past year\n• no fever\n• increasing fiber intake per recommendations has not relieved her symptoms\nPast Medical History:\n• endometriosis; dysfunctional uterine bleeding ceased with hormonal IUD placement\nMedications:\n• levonorgestrel IUD\nVaccinations:\n• up-to-date on all childhood\n• received hepatitis B vaccine series for entry into nursing school\nAllergies:\n• no known drug allergies\nFamily History:\n• brother: alive with type 1 diabetes mellitus\nPsychosocial History:\n• does not smoke cigarettes, drink alcoholic beverages, or use other substances\n• not sexually active\n• began nursing school 6 months ago"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "36.8°C\n(98.2°F)",
+              "68/min",
+              "12/min",
+              "110/62 mm Hg",
+              "99%\non RA",
+              "162 cm\n(5 ft 4 in)",
+              "58 kg\n(128 lb)",
+              "22 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: no acute distress\n• Skin: no jaundice or rashes\n• HEENT: no conjunctival icterus or pallor\n• Abdominal: mild distention; normoactive bowel sounds; diffuse tenderness to palpation"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              "",
+              "Blood",
+              ""
+            ],
+            [
+              "Na⁺",
+              "140 mEq/L",
+              "Hematocrit",
+              "35%"
+            ],
+            [
+              "K⁺",
+              "4.0 mEq/L",
+              "Hemoglobin",
+              "12.0 g/dL"
+            ],
+            [
+              "Cl⁻",
+              "100 mEq/L",
+              "MCV",
+              "75 μm³"
+            ],
+            [
+              "HCO₃⁻",
+              "24 mEq/L",
+              "WBC",
+              "6800/mm³"
+            ],
+            [
+              "Urea nitrogen",
+              "10 mg/dL",
+              "Platelet count",
+              "320,000/mm³"
+            ],
+            [
+              "Creatinine",
+              "0.9 mg/dL",
+              "",
+              ""
+            ],
+            [
+              "Glucose, fasting",
+              "74 mg/dL",
+              "",
+              ""
+            ],
+            [
+              "ALT",
+              "58 U/L",
+              "",
+              ""
+            ],
+            [
+              "AST",
+              "50 U/L",
+              "",
+              ""
+            ],
+            [
+              "Bilirubin, total",
+              "0.8 mg/dL",
+              "",
+              ""
+            ],
+            [
+              "Direct",
+              "0.2 mg/dL",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most appropriate next step in evaluation?"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Leukemoid reaction"
+          "text": "CT scan of the abdomen"
         },
         {
           "label": "B",
-          "text": "Leukoclastic response"
+          "text": "Gastric emptying study"
         },
         {
           "label": "C",
-          "text": "Leukopenia"
+          "text": "Human leukocyte antigen-B27 haplotype testing"
         },
         {
           "label": "D",
-          "text": "Leukoplakia"
+          "text": "Serum total IgA and anti-tissue transglutaminase IgA concentrations"
         },
         {
           "label": "E",
-          "text": "Leukotriene"
+          "text": "Trial of low-fermentable oligo-,di-, and monosaccharides and polyols (FODMAP) diet and use of a symptom diary"
         }
       ],
       "source": {
-        "src": "assets/source015.png",
-        "alt": "Source question, section 1, item 15"
+        "src": "assets/source015.webp",
+        "alt": "Original question 15"
       }
     },
     {
       "id": 16,
-      "section": 1,
-      "number": 16,
-      "stem": "A 30-year-old woman comes to the physician because of a 1-week history of left eye pain and blurred vision and a 2-month history of progressive weakness of her right arm and both legs. Ophthalmologic examination shows swelling of the optic disc on the left. Physical examination shows spasticity and hyperreflexia of the involved extremities. An MRI of the brain shows multiple T2-weighted bright signal abnormalities in white matter. Analysis of cerebrospinal fluid obtained from a lumbar puncture shows increased mononuclear cells and oligoclonal banding. Cytokines released by T-lymphocytes infiltrating this patient's central nervous system are most likely causing inflammation and destruction of which of the following?",
+      "stem": "A 79-year-old woman comes to the office for a routine examination. She resides in an assisted living facility. She feels well. She expresses concern about resuming sexual activity with a partner since her husband died 18 years ago. She talks about loneliness, fear of pain with vaginal intercourse, and worry that her children may oppose a new person in their lives. She has hypertension well controlled with lisinopril. She does not use tobacco products, drink alcoholic beverages, or use other substances. She plays tennis twice weekly. She is 162 cm (5 ft 4 in) tall and weighs 71 kg (156 lb); BMI is 27 kg/m². Blood pressure is 136/84 mm Hg. Pelvic examination discloses vulvar skin thinning and no lesions or labial fusion. The physician reassures the patient that she is physically healthy. Which of the following is the most appropriate next step in addressing this patient's concerns?",
       "choices": [
         {
           "label": "A",
-          "text": "Astrocytes"
+          "text": "Ask for clarification about concerns regarding intimacy with a new partner"
         },
         {
           "label": "B",
-          "text": "Ependymal cells"
+          "text": "Prescribe estradiol cream"
         },
         {
           "label": "C",
-          "text": "Microglia"
+          "text": "Reassure the patient that she has nothing to worry about"
         },
         {
           "label": "D",
-          "text": "Neurons"
+          "text": "Recommend a family meeting with the patient's children"
         },
         {
           "label": "E",
-          "text": "Oligodendrocytes"
-        },
-        {
-          "label": "F",
-          "text": "Schwann cells"
+          "text": "Recommend using a vaginal lubricant"
         }
       ],
       "source": {
-        "src": "assets/source016.png",
-        "alt": "Source question, section 1, item 16"
+        "src": "assets/source016.webp",
+        "alt": "Original question 16"
       }
     },
     {
       "id": 17,
-      "section": 1,
-      "number": 17,
-      "stem": "A 66-year-old man is brought to the emergency department 30 minutes after the sudden onset of substernal chest pain that radiates to the neck and left arm; the pain is associated with weakness, nausea, and profuse sweating. He was jogging during the onset of pain. He has a 5-year history of hypertension treated with indapamide. His pulse is 90/min, and blood pressure is 150/90 mm Hg. Cardiac examination shows an S₄. Treatment with a sublingual medication resolves his pain within 2 minutes. Which of the following mechanisms of action of the drug most likely led to the relaxation of vascular smooth muscle in this patient?",
+      "stem": "A 22-year-old man is admitted to the intensive care unit following operative repair of injuries he sustained in a motor vehicle collision. The patient underwent a splenectomy, partial hepatectomy, and open fixation of a complex left tibial fracture. The morning after the operation, the patient reports severe pain in his left lower extremity; the pain is more severe than his abdominal postoperative pain. Neurologic examination shows weakness of left foot dorsiflexion and loss of sensation between the left great and second toes. Prompt treatment is necessary to prevent which of the following complications in this patient?",
       "choices": [
         {
           "label": "A",
-          "text": "Decreasing intracellular calcium"
+          "text": "Acute respiratory distress syndrome"
         },
         {
           "label": "B",
-          "text": "Increasing cAMP"
+          "text": "Clostridium difficile colitis"
         },
         {
           "label": "C",
-          "text": "Increasing cGMP"
+          "text": "Disseminated intravascular coagulation"
         },
         {
           "label": "D",
-          "text": "Inhibiting the sodium pump"
+          "text": "Rhabdomyolysis"
         },
         {
           "label": "E",
-          "text": "Stabilizing depolarization of the vascular smooth muscle cell membrane"
+          "text": "Systemic sepsis"
         }
       ],
       "source": {
-        "src": "assets/source017.png",
-        "alt": "Source question, section 1, item 17"
+        "src": "assets/source017.webp",
+        "alt": "Original question 17"
       }
     },
     {
       "id": 18,
-      "section": 1,
-      "number": 18,
-      "stem": "On three separate occasions, a 25-year-old man is given an injection of angiotensin II, an injection of drug X, or an injection of both angiotensin II and drug X. The table shows his blood pressure (in mm Hg) after each injection. Which of the following best describes drug X?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aldosterone receptor antagonist"
-        },
-        {
-          "label": "B",
-          "text": "Angiotensin II-converting enzyme inhibitor"
-        },
-        {
-          "label": "C",
-          "text": "Angiotensinogen inhibitor"
-        },
-        {
-          "label": "D",
-          "text": "Partial agonist at angiotensin II receptors"
-        },
-        {
-          "label": "E",
-          "text": "Renin inhibitor"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "table",
-          "rows": [
-            [
-              "Drug Administered",
-              "Blood Pressure Before Drug Injection (mm Hg)",
-              "Blood Pressure After Drug Injection (mm Hg)"
-            ],
-            [
-              "Angiotensin II",
-              "110/70",
-              "150/105"
-            ],
-            [
-              "Drug X",
-              "108/68",
-              "122/84"
-            ],
-            [
-              "Angiotensin II + drug X",
-              "112/66",
-              "126/86"
-            ]
-          ],
-          "headerRows": 1,
-          "header": true
-        },
-        {
-          "type": "text",
-          "text": "On three separate occasions, a 25-year-old man is given an injection of angiotensin II, an injection of drug X, or an injection of both angiotensin II and drug X. The table shows his blood pressure (in mm Hg) after each injection. Which of the following best describes drug X?"
-        }
-      ],
-      "source": {
-        "src": "assets/source018.png",
-        "alt": "Source question, section 1, item 18"
-      }
-    },
-    {
-      "id": 19,
-      "section": 1,
-      "number": 19,
-      "stem": "A 35-year-old man comes to the physician because of a 6-month history of burning abdominal pain that occurs 1 to 2 hours after he eats. He also has had black stools for 2 days. Use of over-the-counter antacids and histamine-2 (H₂)-receptor blocking agents has not been effective in relieving his symptoms. He is sweating profusely and has light-headedness when he stands. His blood pressure is 105/70 mm Hg while sitting. Physical examination shows epigastric tenderness. A CT scan of the abdomen shows a 1-cm mass in the pancreas. Immunohistochemical labeling of neoplastic cells in a biopsy specimen is most likely to involve the use of antibodies directed to which of the following substances?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Amylase"
-        },
-        {
-          "label": "B",
-          "text": "Gastrin"
-        },
-        {
-          "label": "C",
-          "text": "Glucagon"
-        },
-        {
-          "label": "D",
-          "text": "Human pancreatic polypeptide"
-        },
-        {
-          "label": "E",
-          "text": "Insulin"
-        },
-        {
-          "label": "F",
-          "text": "Lipase"
-        },
-        {
-          "label": "G",
-          "text": "Serotonin"
-        },
-        {
-          "label": "H",
-          "text": "Somatostatin"
-        },
-        {
-          "label": "I",
-          "text": "Vasoactive intestinal polypeptide"
-        }
-      ],
-      "source": {
-        "src": "assets/source019.png",
-        "alt": "Source question, section 1, item 19"
-      }
-    },
-    {
-      "id": 20,
-      "section": 1,
-      "number": 20,
-      "stem": "Two sets of patients (Groups X and Y) of similar age, weight, gender, and health status are given general anesthesia by inhalation. In Group X, anesthesia is induced by administering isoflurane at a concentration 1.5 times the minimal alveolar concentration (MAC) for this drug. In Group Y, anesthesia is induced by administering a combination of isoflurane and nitrous oxide, each at 0.75 times the MAC for that drug. The onset of anesthesia is found to be significantly faster in Group Y than in Group X. The different response rates between the two groups is best explained by differences in which of the following properties of isoflurane and nitrous oxide?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Blood:gas partition coefficient"
-        },
-        {
-          "label": "B",
-          "text": "Brain:blood partition coefficient"
-        },
-        {
-          "label": "C",
-          "text": "Brain:gas partition coefficient"
-        },
-        {
-          "label": "D",
-          "text": "Hepatic metabolism"
-        },
-        {
-          "label": "E",
-          "text": "Lipid solubility"
-        },
-        {
-          "label": "F",
-          "text": "Minimal alveolar concentration"
-        },
-        {
-          "label": "G",
-          "text": "Molecular weight"
-        }
-      ],
-      "source": {
-        "src": "assets/source020.png",
-        "alt": "Source question, section 1, item 20"
-      }
-    },
-    {
-      "id": 21,
-      "section": 1,
-      "number": 21,
-      "stem": "A 51-year-old woman receives the diagnosis of pheochromocytoma. Preoperative treatment with propranolol is prescribed to decrease excessive tachycardia. Which of the following drugs should be administered before starting propranolol therapy in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Atenolol"
-        },
-        {
-          "label": "B",
-          "text": "Clonidine"
-        },
-        {
-          "label": "C",
-          "text": "Nifedipine"
-        },
-        {
-          "label": "D",
-          "text": "Phenoxybenzamine"
-        },
-        {
-          "label": "E",
-          "text": "Sildenafil"
-        }
-      ],
-      "source": {
-        "src": "assets/source021.png",
-        "alt": "Source question, section 1, item 21"
-      }
-    },
-    {
-      "id": 22,
-      "section": 1,
-      "number": 22,
-      "stem": "A 70-year-old woman is brought to the emergency department by her husband 45 minutes after he found her unresponsive on the living room floor. She has generalized anxiety disorder treated with diazepam. Her husband said she recently began taking an over-the-counter medication for heartburn. She is obtunded and responds only to painful stimuli. An interaction with which of the following drugs is the most likely cause of her condition?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Calcium carbonate"
-        },
-        {
-          "label": "B",
-          "text": "Cimetidine"
-        },
-        {
-          "label": "C",
-          "text": "Famotidine"
-        },
-        {
-          "label": "D",
-          "text": "Magnesium trisilicate"
-        },
-        {
-          "label": "E",
-          "text": "Ranitidine"
-        }
-      ],
-      "source": {
-        "src": "assets/source022.png",
-        "alt": "Source question, section 1, item 22"
-      }
-    },
-    {
-      "id": 23,
-      "section": 1,
-      "number": 23,
-      "stem": "A 39-year-old woman with rheumatoid arthritis comes to the physician for a follow-up examination. Treatment with multiple medications, including prednisone and methotrexate, has not been effective at slowing the progress of her condition. The most appropriate next step in pharmacotherapy is a drug that blocks the effects of which of the following cytokines?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Interferon gamma"
-        },
-        {
-          "label": "B",
-          "text": "Interleukin-2 (IL-2)"
-        },
-        {
-          "label": "C",
-          "text": "IL-4"
-        },
-        {
-          "label": "D",
-          "text": "IL-10"
-        },
-        {
-          "label": "E",
-          "text": "Tumor necrosis factor-a"
-        }
-      ],
-      "source": {
-        "src": "assets/source023.png",
-        "alt": "Source question, section 1, item 23"
-      }
-    },
-    {
-      "id": 24,
-      "section": 1,
-      "number": 24,
-      "stem": "A 76-year-old man comes to the physician for a follow-up examination. He has hypertension treated with a β-adrenergic antagonist. He lives on a farm in central California and says he has always distilled his own liquor. Before retiring 10 years ago, he worked in a hat factory and subsequently in a textile factory. He has smoked 2 packs of cigarettes daily for the past 55 years. He tells the physician that he has had several episodes of painful swelling of his right great toe. Physical examination shows several lesions consistent with gouty tophi over the elbows bilaterally. Laboratory studies show:\n\nThe most likely cause of this patient's condition is which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Cigarette smoking"
-        },
-        {
-          "label": "B",
-          "text": "Drinking home-distilled liquor"
-        },
-        {
-          "label": "C",
-          "text": "Farming in central California"
-        },
-        {
-          "label": "D",
-          "text": "Working in a hat factory"
-        },
-        {
-          "label": "E",
-          "text": "Working in a textile factory"
-        }
-      ],
+      "stem": "A 47-year-old man comes to the office because he has coughed up blood five times during the past 2 weeks. During this time, he also has had shortness of breath, temperatures to 38.1°C (100.6°F), and progressive fatigue. He has had a 4.5-kg (10-lb) weight loss during the past 4 months despite no change in appetite. During the past 6 years, he has had chronic nasal congestion and 10 episodes of sinusitis. He does not smoke cigarettes or drink alcohol. He is sexually active and monogamous with his wife. He works as a chemical engineer. His temperature is 37.7°C (99.9°F), pulse is 84/min, respirations are 22/min, and blood pressure is 130/80 mm Hg. Scattered crackles are heard bilaterally. The remainder of the examination shows no abnormalities. Laboratory studies show:\n\nResults of a sputum culture are negative. Which of the following is the most likely diagnosis?",
       "blocks": [
         {
           "type": "text",
-          "text": "A 76-year-old man comes to the physician for a follow-up examination. He has hypertension treated with a β-adrenergic antagonist. He lives on a farm in central California and says he has always distilled his own liquor. Before retiring 10 years ago, he worked in a hat factory and subsequently in a textile factory. He has smoked 2 packs of cigarettes daily for the past 55 years. He tells the physician that he has had several episodes of painful swelling of his right great toe. Physical examination shows several lesions consistent with gouty tophi over the elbows bilaterally. Laboratory studies show:"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "Hemoglobin A₁c",
-              "5.6%"
-            ],
-            [
-              "Serum"
-            ],
-            [
-              "Glucose",
-              "93 mg/dL"
-            ],
-            [
-              "Creatinine",
-              "3.2 mg/dL"
-            ],
-            [
-              "Uric acid",
-              "7.9 mg/dL"
-            ]
-          ]
-        },
-        {
-          "type": "text",
-          "text": "The most likely cause of this patient's condition is which of the following?"
-        }
-      ],
-      "source": {
-        "src": "assets/source024.png",
-        "alt": "Source question, section 1, item 24"
-      }
-    },
-    {
-      "id": 25,
-      "section": 1,
-      "number": 25,
-      "stem": "A 42-year-old woman is brought to the emergency department 30 minutes after the sudden onset of severe headache. She has no history of major medical illness and takes no medications. On arrival, her blood pressure is 163/90 mm Hg. The right pupil is 6 mm and nonreactive to light. Adduction of the right eye is impaired. Nuchal rigidity is noted. A CT scan of the head shows blood in the subarachnoid space. Cerebral angiography is most likely to show an aneurysm in which of the following arteries?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Anterior cerebral"
-        },
-        {
-          "label": "B",
-          "text": "Internal carotid"
-        },
-        {
-          "label": "C",
-          "text": "Middle cerebral"
-        },
-        {
-          "label": "D",
-          "text": "Posterior communicating"
-        },
-        {
-          "label": "E",
-          "text": "Vertebral"
-        }
-      ],
-      "source": {
-        "src": "assets/source025.png",
-        "alt": "Source question, section 1, item 25"
-      }
-    },
-    {
-      "id": 26,
-      "section": 1,
-      "number": 26,
-      "stem": "A 3-year-old boy is brought to the physician by his parents because of a 1-week history of nonproductive cough, wheezing, and nausea. Coarse bilateral crackles are heard on auscultation of the chest. Physical examination shows no other abnormalities. Stool culture shows a 1.6-cm roundworm larva. A chest x-ray shows bilateral infiltrates. This disease was most likely caused by ingestion of which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Feces-contaminated soil"
-        },
-        {
-          "label": "B",
-          "text": "Improperly canned beans"
-        },
-        {
-          "label": "C",
-          "text": "Pork products"
-        },
-        {
-          "label": "D",
-          "text": "Raw shrimp"
-        },
-        {
-          "label": "E",
-          "text": "Undercooked meat"
-        }
-      ],
-      "source": {
-        "src": "assets/source026.png",
-        "alt": "Source question, section 1, item 26"
-      }
-    },
-    {
-      "id": 27,
-      "section": 1,
-      "number": 27,
-      "stem": "A 43-year-old woman comes to the physician because of progressive difficulty walking during the past 3 months. Neurologic examination shows weakness and decreased muscle bulk of the lower extremities. Patellar and Achilles tendon reflexes are diminished. Sensations of joint position, pain, and temperature in the lower extremities are normal. Which of the following is the most likely cause of the findings in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Acute peripheral neuropathy"
-        },
-        {
-          "label": "B",
-          "text": "Degeneration of motoneurons of the lumbar cord"
-        },
-        {
-          "label": "C",
-          "text": "Demyelination of the corticospinal pathways"
-        },
-        {
-          "label": "D",
-          "text": "Loss of afferent la axons innervating muscle spindles"
-        },
-        {
-          "label": "E",
-          "text": "Myotonic muscular dystrophy"
-        }
-      ],
-      "source": {
-        "src": "assets/source027.png",
-        "alt": "Source question, section 1, item 27"
-      }
-    },
-    {
-      "id": 28,
-      "section": 1,
-      "number": 28,
-      "stem": "A 23-year-old man comes to the physician because of difficulty maintaining an erection. He was involved in an automobile collision that damaged his thoracic spinal cord, affecting motor and sensory function of the lower trunk and extremities. He is only able to obtain an erection through physical contact with his penis by his wife, and the erection does not last a long time. The best explanation for this type of erection is an intact spinal reflex arc between the sacral parasympathetic nerves and which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Genitofemoral nerves"
-        },
-        {
-          "label": "B",
-          "text": "Ilioinguinal nerves"
-        },
-        {
-          "label": "C",
-          "text": "Lumbosacral trunks"
-        },
-        {
-          "label": "D",
-          "text": "Obturator nerves"
-        },
-        {
-          "label": "E",
-          "text": "Pudendal nerves"
-        }
-      ],
-      "source": {
-        "src": "assets/source028.png",
-        "alt": "Source question, section 1, item 28"
-      }
-    },
-    {
-      "id": 29,
-      "section": 1,
-      "number": 29,
-      "stem": "A 42-year-old woman undergoes biopsy of suspicious calcifications seen on routine mammograms. Light microscopy shows a poorly demarcated region consisting of poorly cohesive cells growing in sheets. The nucleus to cytoplasmic ratio approaches 1:1, and prominent nucleoli are observed. There is microscopic evidence of invasion into stromal tissues. She has no adenopathy. CT scans show no evidence of hepatic, pulmonary, or bone metastases. These findings are most consistent with which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "High-grade, high-stage neoplasm"
-        },
-        {
-          "label": "B",
-          "text": "High-grade, low-stage neoplasm"
-        },
-        {
-          "label": "C",
-          "text": "Low-grade, high-stage neoplasm"
-        },
-        {
-          "label": "D",
-          "text": "Low-grade, low-stage neoplasm"
-        }
-      ],
-      "source": {
-        "src": "assets/source029.png",
-        "alt": "Source question, section 1, item 29"
-      }
-    },
-    {
-      "id": 30,
-      "section": 1,
-      "number": 30,
-      "stem": "A 62-year-old man comes to the physician for a follow-up examination. Two weeks ago, he was discharged from the hospital after sustaining an acute myocardial infarction. He smokes 2 packs of cigarettes and drinks four 12-oz beers daily. His diet mostly consists of cured meats and fast food. He does not exercise. The patient tells the physician, \"I know that I need to make some changes in how I live so that my heart can be healthier. I just don't have the willpower to quit smoking and drinking and all that stuff right now.\" Which of the following best describes this patient's stage of behavioral change?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Precontemplation"
-        },
-        {
-          "label": "B",
-          "text": "Contemplation"
-        },
-        {
-          "label": "C",
-          "text": "Preparation"
-        },
-        {
-          "label": "D",
-          "text": "Action"
-        },
-        {
-          "label": "E",
-          "text": "Maintenance"
-        }
-      ],
-      "source": {
-        "src": "assets/source030.png",
-        "alt": "Source question, section 1, item 30"
-      }
-    },
-    {
-      "id": 31,
-      "section": 1,
-      "number": 31,
-      "stem": "A 26-month-old boy is brought to the physician because of a 3-day history of cough and mild shortness of breath and a 1-week history of fever. He has had multiple cutaneous abscesses caused by Staphylococcus aureus during the past 9 months; each of these abscesses was débrided and treated with systemic antibiotics. At birth, he was at the 50th percentile for length and weight. Today, he is at the 10th percentile for length and 5th percentile for weight. He does not appear distressed. His temperature is 39°C (102.2°F), pulse is 140/min, respirations are 24/min, and blood pressure is 80/40 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 93%. Oropharyngeal examination shows no abnormalities. Crackles are heard over the left posterior lung field. A chest x-ray shows a cavitary infiltrate in the left lingula. Cultures obtained via bronchoscopy grow a filamentous, gram-positive rod. Which of the following is the most likely causal organism?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Bacillus anthracis"
-        },
-        {
-          "label": "B",
-          "text": "Candida parapsilosis"
-        },
-        {
-          "label": "C",
-          "text": "Nocardia asteroides"
-        },
-        {
-          "label": "D",
-          "text": "Pneumocystis jiroveci (formerly P. carinii)"
-        },
-        {
-          "label": "E",
-          "text": "Streptococcus gallolyticus (formerly S. bovis)"
-        }
-      ],
-      "source": {
-        "src": "assets/source031.png",
-        "alt": "Source question, section 1, item 31"
-      }
-    },
-    {
-      "id": 32,
-      "section": 1,
-      "number": 32,
-      "stem": "A new antiplatelet agent is developed for the prevention of recurrence of stroke. In a large randomized clinical trial with equal numbers of men and women, the rates of stroke are lower in patients receiving the new agent than in patients receiving the standard treatment. Results are shown:\n\nBased on the results, which of the following is the absolute risk reduction in women?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "8%"
-        },
-        {
-          "label": "B",
-          "text": "12%"
-        },
-        {
-          "label": "C",
-          "text": "16%"
-        },
-        {
-          "label": "D",
-          "text": "33%"
-        },
-        {
-          "label": "E",
-          "text": "50%"
-        },
-        {
-          "label": "F",
-          "text": "62%"
-        },
-        {
-          "label": "G",
-          "text": "67%"
-        },
-        {
-          "label": "H",
-          "text": "75%"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A new antiplatelet agent is developed for the prevention of recurrence of stroke. In a large randomized clinical trial with equal numbers of men and women, the rates of stroke are lower in patients receiving the new agent than in patients receiving the standard treatment. Results are shown:"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "",
-              "Standard Treatment",
-              "New Antiplatelet Drug"
-            ],
-            [
-              "Women",
-              ".12",
-              ".04"
-            ],
-            [
-              "Men",
-              ".24",
-              ".08"
-            ],
-            [
-              "Overall",
-              ".18",
-              ".06"
-            ]
-          ],
-          "caption": "Recurrent Stroke Rates per 1000 Person-Years",
-          "headerRows": 1,
-          "header": true
-        },
-        {
-          "type": "text",
-          "text": "Based on the results, which of the following is the absolute risk reduction in women?"
-        }
-      ],
-      "source": {
-        "src": "assets/source032.png",
-        "alt": "Source question, section 1, item 32"
-      }
-    },
-    {
-      "id": 33,
-      "section": 1,
-      "number": 33,
-      "stem": "An increase in the amount of iron inside cultured hepatocytes leads to an increase in the amount of ferritin gene products detected by Western blotting. It does not change the amount of ferritin gene products detected by Northern blotting or by the polymerase chain reaction. These results suggest that iron increases the frequency of which of the following events?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Maturation of the ferritin gene transcript"
-        },
-        {
-          "label": "B",
-          "text": "Transcription of the ferritin gene"
-        },
-        {
-          "label": "C",
-          "text": "Translation of ferritin mRNA"
-        },
-        {
-          "label": "D",
-          "text": "Transport of ferritin mRNA out of the nucleus"
-        }
-      ],
-      "source": {
-        "src": "assets/source033.png",
-        "alt": "Source question, section 1, item 33"
-      }
-    },
-    {
-      "id": 34,
-      "section": 1,
-      "number": 34,
-      "stem": "A 35-year-old woman participates in a study of a new diagnostic test of steroid hormones in saliva. Menses occur at regular 28-day intervals, and she has been shown to ovulate on day 14. When her saliva is tested on a particular day of the cycle, laboratory studies show an increased concentration of estradiol and decreased concentration of progesterone. On which of the following days in this patient's menstrual cycle were these hormones most likely measured?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Day 1"
-        },
-        {
-          "label": "B",
-          "text": "Day 6"
-        },
-        {
-          "label": "C",
-          "text": "Day 12"
-        },
-        {
-          "label": "D",
-          "text": "Day 18"
-        },
-        {
-          "label": "E",
-          "text": "Day 26"
-        }
-      ],
-      "source": {
-        "src": "assets/source034.png",
-        "alt": "Source question, section 1, item 34"
-      }
-    },
-    {
-      "id": 35,
-      "section": 1,
-      "number": 35,
-      "stem": "A 62-year-old man comes to the physician because of pain in the left hip for 3 weeks. An x-ray of the hip shows a 4.5-cm, destructive, osteoblastic lesion with an associated fracture in the proximal femur and two separate similar smaller lesions in the bony pelvis. A needle core biopsy of the femur shows metastatic carcinoma. Which of the following is the most likely primary site of the cancer?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Colon"
-        },
-        {
-          "label": "B",
-          "text": "Kidney"
-        },
-        {
-          "label": "C",
-          "text": "Lung"
-        },
-        {
-          "label": "D",
-          "text": "Pancreas"
-        },
-        {
-          "label": "E",
-          "text": "Prostate"
-        }
-      ],
-      "source": {
-        "src": "assets/source035.png",
-        "alt": "Source question, section 1, item 35"
-      }
-    },
-    {
-      "id": 36,
-      "section": 1,
-      "number": 36,
-      "stem": "A 32-year-old man begins to laugh while eating dinner with his friends. A small particle of food irritates his larynx and provokes him to cough. Which of the following best describes the position of his vocal cords throughout this sequence?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Closed / closed / open",
-          "cells": [
-            "Closed",
-            "closed",
-            "open"
-          ]
-        },
-        {
-          "label": "B",
-          "text": "Closed / open / closed",
-          "cells": [
-            "Closed",
-            "open",
-            "closed"
-          ]
-        },
-        {
-          "label": "C",
-          "text": "Closed / open / open",
-          "cells": [
-            "Closed",
-            "open",
-            "open"
-          ]
-        },
-        {
-          "label": "D",
-          "text": "Open / closed / closed",
-          "cells": [
-            "Open",
-            "closed",
-            "closed"
-          ]
-        },
-        {
-          "label": "E",
-          "text": "Open / closed / open",
-          "cells": [
-            "Open",
-            "closed",
-            "open"
-          ]
-        },
-        {
-          "label": "F",
-          "text": "Open / open / closed",
-          "cells": [
-            "Open",
-            "open",
-            "closed"
-          ]
-        }
-      ],
-      "choiceHeadings": [
-        "While Swallowing",
-        "Immediately After Laryngeal Irritation",
-        "While Coughing"
-      ],
-      "source": {
-        "src": "assets/source036.png",
-        "alt": "Source question, section 1, item 36"
-      }
-    },
-    {
-      "id": 37,
-      "section": 1,
-      "number": 37,
-      "stem": "An 80-year-old woman develops fever and cloudy urine 4 days after undergoing a total left knee replacement. Her temperature is 38°C (100.4°F). Physical examination shows a bandaged left knee and an indwelling Foley catheter. Microscopic analysis of a clean-catch, spun urine specimen shows 12 WBC/hpf and numerous gram-negative rods. Urine culture on brain-heart infusion medium grows greater than 100,000 bacterial colonies/mL, with a predominant colony type that is oxidase positive and produces a diffusible green pigment. Which of the following is the most likely causal organism?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Escherichia coli"
-        },
-        {
-          "label": "B",
-          "text": "Klebsiella pneumoniae"
-        },
-        {
-          "label": "C",
-          "text": "Proteus mirabilis"
-        },
-        {
-          "label": "D",
-          "text": "Pseudomonas aeruginosa"
-        },
-        {
-          "label": "E",
-          "text": "Streptococcus pyogenes (group A)"
-        }
-      ],
-      "source": {
-        "src": "assets/source037.png",
-        "alt": "Source question, section 1, item 37"
-      }
-    },
-    {
-      "id": 38,
-      "section": 1,
-      "number": 38,
-      "stem": "A 35-year-old man with a long-standing history of chronic atrophic gastritis comes to the physician because of increased lethargy and dizziness during the past 2 weeks. Physical examination shows pale skin and mucous membranes. There is no palpable adenopathy. The lungs are clear to auscultation. Heart sounds are normal. The liver edge is palpable. Test of the stool for occult blood is negative. Neurologic examination shows decreased vibratory sensation. Laboratory studies show a hematocrit of 27%, mean corpuscular volume of 112 µm³, and platelet count of 200,000/mm³. The absence of sufficient numbers of which of the following cell types best explains these findings?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Chief"
-        },
-        {
-          "label": "B",
-          "text": "Columnar absorptive"
-        },
-        {
-          "label": "C",
-          "text": "Enteroendocrine"
-        },
-        {
-          "label": "D",
-          "text": "Goblet"
-        },
-        {
-          "label": "E",
-          "text": "Mucous"
-        },
-        {
-          "label": "F",
-          "text": "Paneth"
-        },
-        {
-          "label": "G",
-          "text": "Parietal"
-        },
-        {
-          "label": "H",
-          "text": "Undifferentiated crypt"
-        }
-      ],
-      "source": {
-        "src": "assets/source038.png",
-        "alt": "Source question, section 1, item 38"
-      }
-    },
-    {
-      "id": 39,
-      "section": 1,
-      "number": 39,
-      "stem": "A 6-week-old boy is brought to the physician for a follow-up examination after newborn hemoglobin electrophoresis showed homozygosity for hemoglobin S. Daily treatment with penicillin is recommended. This treatment will most likely decrease this patient's risk for infection with which of the following organisms?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Escherichia coli"
-        },
-        {
-          "label": "B",
-          "text": "Haemophilus influenzae"
-        },
-        {
-          "label": "C",
-          "text": "Neisseria meningitidis"
-        },
-        {
-          "label": "D",
-          "text": "Salmonella species"
-        },
-        {
-          "label": "E",
-          "text": "Streptococcus pneumoniae"
-        }
-      ],
-      "source": {
-        "src": "assets/source039.png",
-        "alt": "Source question, section 1, item 39"
-      }
-    },
-    {
-      "id": 40,
-      "section": 1,
-      "number": 40,
-      "stem": "A 75-year-old woman with osteopenia comes to the physician for a follow-up examination. Current medications are occasional acetaminophen, and supplemental calcium and vitamin D. She does not smoke cigarettes or drink alcohol. She follows a high-protein diet and walks 3 miles daily. She is 157 cm (5 ft 2 in) tall and weighs 59 kg (130 lb); BMI is 24 kg/m². Her weight has not changed during the past 10 years. Her pulse is 68/min, and blood pressure is 124/72 mm Hg. Physical examination shows no abnormalities. Laboratory studies from today and 10 years ago show:\n\nWhich of the following is the most likely cause of this patient's decreased creatinine clearance rate?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "High-protein diet"
-        },
-        {
-          "label": "B",
-          "text": "Over-supplementation with vitamin D"
-        },
-        {
-          "label": "C",
-          "text": "Polycystic kidney disease"
-        },
-        {
-          "label": "D",
-          "text": "Renovascular disease"
-        },
-        {
-          "label": "E",
-          "text": "Normal aging"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 75-year-old woman with osteopenia comes to the physician for a follow-up examination. Current medications are occasional acetaminophen, and supplemental calcium and vitamin D. She does not smoke cigarettes or drink alcohol. She follows a high-protein diet and walks 3 miles daily. She is 157 cm (5 ft 2 in) tall and weighs 59 kg (130 lb); BMI is 24 kg/m². Her weight has not changed during the past 10 years. Her pulse is 68/min, and blood pressure is 124/72 mm Hg. Physical examination shows no abnormalities. Laboratory studies from today and 10 years ago show:"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "",
-              "Today",
-              "10 Years Ago"
-            ],
-            [
-              "Serum creatinine",
-              "1.0 mg/dL",
-              "1.0 mg/dL"
-            ],
-            [
-              "Urine"
-            ],
-            [
-              "Creatinine excretion",
-              "1000 mg/24 h",
-              "1200 mg/24 h"
-            ],
-            [
-              "Creatinine clearance",
-              "69.4 mL/min",
-              "83 mL/min"
-            ]
-          ],
-          "headerRows": 1,
-          "header": true
-        },
-        {
-          "type": "text",
-          "text": "Which of the following is the most likely cause of this patient's decreased creatinine clearance rate?"
-        }
-      ],
-      "source": {
-        "src": "assets/source040.png",
-        "alt": "Source question, section 1, item 40"
-      }
-    },
-    {
-      "id": 41,
-      "section": 1,
-      "number": 41,
-      "stem": "A case-control study is conducted to explore a possible association between exposure to an herbicide and the diagnosis of non-Hodgkin lymphoma. Controls are matched to cases by age, gender, and race. Exposure status is determined by interviewing the subjects. On matched-pair analysis, the odds ratio is 3.2 (95% confidence interval: 1.4-5.4). Which of the following is most likely to affect the validity of this study?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Biased measurement of the condition"
-        },
-        {
-          "label": "B",
-          "text": "Biased measurement of the exposure"
-        },
-        {
-          "label": "C",
-          "text": "Confounding by age"
-        },
-        {
-          "label": "D",
-          "text": "Type I error"
-        },
-        {
-          "label": "E",
-          "text": "Type II error"
-        }
-      ],
-      "source": {
-        "src": "assets/source041.png",
-        "alt": "Source question, section 1, item 41"
-      }
-    },
-    {
-      "id": 42,
-      "section": 1,
-      "number": 42,
-      "stem": "A 16-year-old girl is brought to the emergency department by ambulance 20 minutes after a generalized tonic-clonic seizure at home. She has two more seizures after arrival. She is unable to urinate. She appears confused. Her pulse is 120/min, respirations are 24/min, and blood pressure is 170/109 mm Hg. The pupils are equal and reactive. Abdominal examination shows an enlarged uterus. Cranial nerves are intact. Deep tendon reflexes are 4+ with 1+ clonus bilaterally. Laboratory studies show:\n\nUltrasonography shows a normal fetus consistent in size with a 30-week gestation. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Drug overdose"
-        },
-        {
-          "label": "B",
-          "text": "Eclampsia"
-        },
-        {
-          "label": "C",
-          "text": "Epilepsy"
-        },
-        {
-          "label": "D",
-          "text": "Renal disease"
-        },
-        {
-          "label": "E",
-          "text": "Sepsis"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 16-year-old girl is brought to the emergency department by ambulance 20 minutes after a generalized tonic-clonic seizure at home. She has two more seizures after arrival. She is unable to urinate. She appears confused. Her pulse is 120/min, respirations are 24/min, and blood pressure is 170/109 mm Hg. The pupils are equal and reactive. Abdominal examination shows an enlarged uterus. Cranial nerves are intact. Deep tendon reflexes are 4+ with 1+ clonus bilaterally. Laboratory studies show:"
+          "text": "A 47-year-old man comes to the office because he has coughed up blood five times during the past 2 weeks. During this time, he also has had shortness of breath, temperatures to 38.1°C (100.6°F), and progressive fatigue. He has had a 4.5-kg (10-lb) weight loss during the past 4 months despite no change in appetite. During the past 6 years, he has had chronic nasal congestion and 10 episodes of sinusitis. He does not smoke cigarettes or drink alcohol. He is sexually active and monogamous with his wife. He works as a chemical engineer. His temperature is 37.7°C (99.9°F), pulse is 84/min, respirations are 22/min, and blood pressure is 130/80 mm Hg. Scattered crackles are heard bilaterally. The remainder of the examination shows no abnormalities. Laboratory studies show:"
         },
         {
           "type": "table",
           "rows": [
             [
               "Hematocrit",
-              "42%"
+              "33%"
             ],
             [
               "Leukocyte count",
-              "15,000/mm³"
+              "12,000/mm³"
             ],
             [
-              "Platelet count",
-              "90,000/mm³"
+              "Serum",
+              ""
             ],
             [
-              "Serum"
+              "Urea nitrogen",
+              "30 mg/dL"
             ],
             [
               "Creatinine",
-              "1.7 mg/dL"
+              "2 mg/dL"
             ],
             [
-              "AST",
-              "96 U/L"
-            ],
-            [
-              "ALT",
-              "79 U/L"
-            ],
-            [
-              "Lactate dehydrogenase",
-              "328 U/L"
-            ],
-            [
-              "Uric acid",
-              "9.6 mg/dL"
+              "Urine RBC casts",
+              "2/lpf"
             ]
           ]
         },
         {
           "type": "text",
-          "text": "Ultrasonography shows a normal fetus consistent in size with a 30-week gestation. Which of the following is the most likely diagnosis?"
+          "text": "Results of a sputum culture are negative. Which of the following is the most likely diagnosis?"
         }
       ],
-      "source": {
-        "src": "assets/source042.png",
-        "alt": "Source question, section 1, item 42"
-      }
-    },
-    {
-      "id": 43,
-      "section": 1,
-      "number": 43,
-      "stem": "A 50-year-old man comes to the emergency department because of fever and shortness of breath for 3 days. A Gram stain of his sputum shows numerous neutrophils, many of which contain gram-positive diplococci. Which of the following enzymes is most likely to initiate intracellular killing of the diplococci?",
       "choices": [
         {
           "label": "A",
-          "text": "Catalase"
+          "text": "Goodpasture syndrome"
         },
         {
           "label": "B",
-          "text": "Cyclooxygenase"
+          "text": "Granulomatosis with polyangiitis"
         },
         {
           "label": "C",
-          "text": "Lysosomal hydrolases"
+          "text": "Polyarteritis nodosa"
         },
         {
           "label": "D",
-          "text": "NADPH oxidase"
+          "text": "Sarcoidosis"
         },
         {
           "label": "E",
-          "text": "Superoxide dismutase"
+          "text": "Tuberculosis"
         }
       ],
       "source": {
-        "src": "assets/source043.png",
-        "alt": "Source question, section 1, item 43"
+        "src": "assets/source018.webp",
+        "alt": "Original question 18"
       }
     },
     {
-      "id": 44,
-      "section": 1,
-      "number": 44,
-      "stem": "A 55-year-old man comes to the physician because of a 3-day history of fever, chills, nausea, vomiting, and diarrhea. He says he has been unable to eat or drink anything without vomiting and has had little urine production during the past 12 hours. His temperature is 37.8°C (100°F). His pulse is 92/min, and blood pressure is 110/70 mm Hg while supine; pulse is 110/min, and blood pressure is 80/60 mm Hg while standing. Physical examination shows dry mucous membranes and a soft abdomen with mild, diffuse tenderness. Laboratory studies show:\n\nWhich of the following is the most likely cause of the laboratory findings in this patient?",
+      "id": 19,
+      "stem": "A 7-year-old girl is brought to the clinic by her mother because of increasing concerns about the child's impulsive behavior. The patient was adopted at the age of 6 years after having lived with her parents for 18 months in foster care. The mother says that the patient \"has no fear\" when interacting with adult strangers and does not seem to understand social boundaries. The patient will walk up to strangers at the store to start talking to them, hug them, or ask them to pick her up and hold her. The mother says she hates taking the patient to the store because the child will wander off \"without a care in the world.\" The mother is distressed and adds that the patient \"could be separated from us for hours and it wouldn't faze her!\" The principal at her school recently reported that at dismissal the patient approached the car of a parent she did not know and asked the driver to give her a ride home. The mother says that the patient's appetite and sleep have been normal. The patient has no history of serious illness and receives no medications. Prior to foster care placement with her parents, the patient had lived with four different foster families since the age of 2 years. She was removed from her biological mother's care at the age of 9 months when the biological mother was sent to prison. Initial attempts to place the patient with family members failed because of neglect and abuse allegations. Vital signs are within normal limits. Physical examination discloses no abnormalities. Mental status examination shows a happy mood and full range of affect. There is no evidence of psychosis or suicidal or homicidal ideation. Which of the following is the most likely explanation for this patient's behavior?",
       "choices": [
         {
           "label": "A",
-          "text": "Acute tubular necrosis"
+          "text": "Attention-deficit/hyperactivity disorder"
         },
         {
           "label": "B",
-          "text": "Bladder outlet obstruction"
+          "text": "Autism spectrum disorder"
         },
         {
           "label": "C",
-          "text": "Interstitial nephritis"
+          "text": "Disinhibited social engagement disorder"
         },
         {
           "label": "D",
-          "text": "Membranous glomerulonephritis"
+          "text": "Impulse control disorder"
         },
         {
           "label": "E",
-          "text": "Volume depletion"
+          "text": "Reactive attachment disorder"
         }
       ],
+      "source": {
+        "src": "assets/source019.webp",
+        "alt": "Original question 19"
+      }
+    },
+    {
+      "id": 20,
+      "stem": "A 4-year-old boy is admitted to the hospital because of a 6-month history of difficulty passing stool. He has no history of serious illness. He receives no medications. Height, weight, and BMI are at the 50th percentile. Vital signs are within normal limits. Physical examination shows a distended, nontender abdomen. Contrast enema imaging is shown. Which of the following is the most appropriate next step in management?",
       "blocks": [
         {
           "type": "text",
-          "text": "A 55-year-old man comes to the physician because of a 3-day history of fever, chills, nausea, vomiting, and diarrhea. He says he has been unable to eat or drink anything without vomiting and has had little urine production during the past 12 hours. His temperature is 37.8°C (100°F). His pulse is 92/min, and blood pressure is 110/70 mm Hg while supine; pulse is 110/min, and blood pressure is 80/60 mm Hg while standing. Physical examination shows dry mucous membranes and a soft abdomen with mild, diffuse tenderness. Laboratory studies show:"
+          "text": "A 4-year-old boy is admitted to the hospital because of a 6-month history of difficulty passing stool. He has no history of serious illness. He receives no medications. Height, weight, and BMI are at the 50th percentile. Vital signs are within normal limits. Physical examination shows a distended, nontender abdomen. Contrast enema imaging is shown. Which of the following is the most appropriate next step in management?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure020.webp",
+          "alt": "Exhibit for question 20"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure020.webp",
+          "alt": "Exhibit for question 20"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Abdominal ultrasonography"
+        },
+        {
+          "label": "B",
+          "text": "Air-contrast enema"
+        },
+        {
+          "label": "C",
+          "text": "Rectal biopsy"
+        },
+        {
+          "label": "D",
+          "text": "Resection of the dilated bowel"
+        },
+        {
+          "label": "E",
+          "text": "Resection of the normal caliber bowel"
+        },
+        {
+          "label": "F",
+          "text": "Sigmoid biopsy"
+        }
+      ],
+      "source": {
+        "src": "assets/source020.webp",
+        "alt": "Original question 20"
+      }
+    },
+    {
+      "id": 21,
+      "stem": "A 33-year-old woman, gravida 3, para 1, aborta 1, at 27 weeks' gestation comes to the office for a routine prenatal visit. She feels well and pregnancy has been uncomplicated. She reports good fetal movement. She has no history of serious illness. Medications are an oral prenatal vitamin and oral iron supplementation. The patient has been following a vegan diet since the start of pregnancy. Fundal height is 26 cm. Fetal heart tones are 143/min. Hemoglobin concentration is 11.2 g/dL. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Addition of intravenous iron supplementation to the regimen"
+        },
+        {
+          "label": "B",
+          "text": "Nonstress testing"
+        },
+        {
+          "label": "C",
+          "text": "Pelvic ultrasonography"
+        },
+        {
+          "label": "D",
+          "text": "Recommendation to add more soy to the patient's diet"
+        },
+        {
+          "label": "E",
+          "text": "No further management is indicated at this time"
+        }
+      ],
+      "source": {
+        "src": "assets/source021.webp",
+        "alt": "Original question 21"
+      }
+    },
+    {
+      "id": 22,
+      "stem": "A 33-year-old resident is undergoing his last year of training. Recently, some of his co-residents have become concerned about the frequency of the resident's partying and drinking excessive amounts of alcohol outside of work. These residents have never noticed him impaired at work. When questioned by one of the co-residents, the resident states he is having stressful life issues. Which of the following is the most appropriate next step by the co-residents?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Discuss the concerns with the program director"
+        },
+        {
+          "label": "B",
+          "text": "Encourage the resident to take a physician substance abuse course"
+        },
+        {
+          "label": "C",
+          "text": "Offer to cover a work shift of the resident so he can rest"
+        },
+        {
+          "label": "D",
+          "text": "Report the resident to the state medical board"
+        },
+        {
+          "label": "E",
+          "text": "No further intervention is indicated"
+        }
+      ],
+      "source": {
+        "src": "assets/source022.webp",
+        "alt": "Original question 22"
+      }
+    },
+    {
+      "id": 23,
+      "stem": "A 62-year-old man comes to the office because of a 4-month history of generalized, dull morning headaches. The pain gradually improves within 1 hour of awakening. He also has a 5-year history of fatigue and daytime sleepiness that causes him embarrassment. He lives alone and says he sleeps 9 hours nightly and only awakens once to urinate. He adds that he began exercising less and gaining weight after retiring from his job 2 years ago. He has major depressive disorder treated with sertraline. He is 173 cm (5 ft 8 in) tall and weighs 102 kg (225 lb); BMI is 34 kg/m². Temperature is 37.0°C (98.6°F), pulse is 76/min, respirations are 16/min, and blood pressure is 126/72 mm Hg. Physical examination shows no papilledema or scalp tenderness. Cardiopulmonary examination discloses no abnormalities. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "CT scan of the head"
+        },
+        {
+          "label": "B",
+          "text": "Psychiatric evaluation"
+        },
+        {
+          "label": "C",
+          "text": "Sleep study"
+        },
+        {
+          "label": "D",
+          "text": "Syphilis serology"
+        },
+        {
+          "label": "E",
+          "text": "Reassurance and observation"
+        }
+      ],
+      "source": {
+        "src": "assets/source023.webp",
+        "alt": "Original question 23"
+      }
+    },
+    {
+      "id": 24,
+      "stem": "A 59-year-old man comes to the office 3 months after undergoing placement of a stent following a myocardial infarction. During this time, the patient has been asymptomatic. Medical history also is remarkable for type 2 diabetes mellitus diagnosed 10 years ago. Medications are clopidogrel, metformin, metoprolol, empagliflozin, atorvastatin, and daily aspirin. His most recent hemoglobin A₁c obtained 1 week ago was 8.5%. The patient has been adherent to his medication regimen. He has been following a low-fat diet and walks for 45 minutes, three to four times weekly. He is 165 cm (5 ft 5 in) tall and weighs 100 kg (220 lb); BMI is 37 kg/m². Vital signs are within normal limits. Physical examination discloses no abnormalities. Which of the following is the most appropriate pharmacotherapy to add to this patient's medication regimen?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Glipizide"
+        },
+        {
+          "label": "B",
+          "text": "Insulin glargine"
+        },
+        {
+          "label": "C",
+          "text": "Insulin lispro"
+        },
+        {
+          "label": "D",
+          "text": "Linagliptin"
+        },
+        {
+          "label": "E",
+          "text": "Semaglutide"
+        }
+      ],
+      "source": {
+        "src": "assets/source024.webp",
+        "alt": "Original question 24"
+      }
+    },
+    {
+      "id": 25,
+      "stem": "Patient Information\nAge: 14 years\nGender: M, self-identified\nRace/Ethnicity: unspecified\nSite of Care: office\n\nHistory\nReason for Visit/Chief Concern: \"My right ear is swollen and painful.\"\nHistory of Present Illness:\n• developed pain and swelling of his right ear 3 hours ago after it was hit by his opponent's elbow in a wrestling match\n• no headache or blurry vision\n• no hearing loss or ringing in his right ear\nPast Medical History:\n• no serious illnesses\nMedications:\n• none\nAllergies:\n• no known drug allergies\nFamily History:\n• mother and father: alive with no chronic conditions\nPsychosocial History:\n• uses cannabis socially with his friends\n• drinks one to two beers at parties with friends on the weekends\n\nPhysical Examination\n\n• Appearance: not in acute distress\n• Skin: no bruising or swelling other than of the right ear, no rash\n• HEENT: PERRLA, extraocular muscles intact; swelling, erythema, and bruising of the right pinna; normal left pinna\n• Pulmonary: clear to auscultation\n• Cardiac: regular rhythm, normal S₁ and S₂ with no murmurs\n• Abdominal: nondistended; normoactive bowel sounds; nontender to palpation\n• Extremities: full range of motion in all four extremities\n• Neurologic: fully oriented with no focal motor or sensory deficits\n\nQuestion: Which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 14 years\nGender: M, self-identified\nRace/Ethnicity: unspecified\nSite of Care: office"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"My right ear is swollen and painful.\"\nHistory of Present Illness:\n• developed pain and swelling of his right ear 3 hours ago after it was hit by his opponent's elbow in a wrestling match\n• no headache or blurry vision\n• no hearing loss or ringing in his right ear\nPast Medical History:\n• no serious illnesses\nMedications:\n• none\nAllergies:\n• no known drug allergies\nFamily History:\n• mother and father: alive with no chronic conditions\nPsychosocial History:\n• uses cannabis socially with his friends\n• drinks one to two beers at parties with friends on the weekends"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "36.7°C\n(98.0°F)",
+              "80/min",
+              "16/min",
+              "120/80 mm Hg",
+              "165 cm\n(5 ft 5 in)\n55th %ile",
+              "51 kg\n(112 lb)\n50th %ile",
+              "18.7 kg/m²\n43rd %ile"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: not in acute distress\n• Skin: no bruising or swelling other than of the right ear, no rash\n• HEENT: PERRLA, extraocular muscles intact; swelling, erythema, and bruising of the right pinna; normal left pinna\n• Pulmonary: clear to auscultation\n• Cardiac: regular rhythm, normal S₁ and S₂ with no murmurs\n• Abdominal: nondistended; normoactive bowel sounds; nontender to palpation\n• Extremities: full range of motion in all four extremities\n• Neurologic: fully oriented with no focal motor or sensory deficits"
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most appropriate next step in management?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Application of ice"
+        },
+        {
+          "label": "B",
+          "text": "Aspiration of the right ear"
+        },
+        {
+          "label": "C",
+          "text": "CT scan of the head"
+        },
+        {
+          "label": "D",
+          "text": "Oral cephalexin therapy"
+        },
+        {
+          "label": "E",
+          "text": "No management is indicated at this time"
+        }
+      ],
+      "source": {
+        "src": "assets/source025.webp",
+        "alt": "Original question 25"
+      }
+    },
+    {
+      "id": 26,
+      "stem": "A 25-year-old woman comes to the office because of a 2-day history of increased urinary frequency and a burning sensation with urination. She just returned from the Cayman Islands. She has not had fever, nausea, vomiting, or back pain. She has been avoiding drinking fluids, but this has not decreased her urinary frequency. The patient has recently been married and has only had two sexual partners in her lifetime. She is otherwise healthy and her only medication is ibuprofen. She appears uncomfortable. Vital signs are within normal limits. Physical examination shows no abnormalities. Urine culture grows a citrate-negative, indole-positive, gram-negative rod. Analysis of a clean catch urine sample is most likely to show a decrease of which of the following in this patient?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Erythrocytes"
+        },
+        {
+          "label": "B",
+          "text": "Glucose"
+        },
+        {
+          "label": "C",
+          "text": "Leukocyte esterase"
+        },
+        {
+          "label": "D",
+          "text": "pH"
+        },
+        {
+          "label": "E",
+          "text": "Specific gravity"
+        }
+      ],
+      "source": {
+        "src": "assets/source026.webp",
+        "alt": "Original question 26"
+      }
+    },
+    {
+      "id": 27,
+      "stem": "The electronic health record (EHR) system at a primary care practice was recently upgraded so that physicians can update patient charts from their mobile devices. Prior to the EHR upgrade, a physician would receive after-hour calls from clinic patients and make notes on paper by hand. The notes would then be transcribed the next day by an administrative assistant and added to the patient's chart. Following the EHR upgrade, physicians can search for the patient in the EHR on their mobile device and add notes directly to the EHR. Typically, a clinic physician receives approximately 40 phone calls nightly between 5:00 PM and 7:30 AM. A patient named John Doe (date of birth, 7/28/1982) calls multiple times one evening to refill his albuterol prescription. The physician on call orders the medication and documents it in the EHR from her mobile device. The next day, it is discovered that the order has been placed in the EHR of another patient, who has a similar name, as shown. Which of the following interventions is most likely to prevent this type of error from recurring?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The electronic health record (EHR) system at a primary care practice was recently upgraded so that physicians can update patient charts from their mobile devices. Prior to the EHR upgrade, a physician would receive after-hour calls from clinic patients and make notes on paper by hand. The notes would then be transcribed the next day by an administrative assistant and added to the patient's chart. Following the EHR upgrade, physicians can search for the patient in the EHR on their mobile device and add notes directly to the EHR. Typically, a clinic physician receives approximately 40 phone calls nightly between 5:00 PM and 7:30 AM. A patient named John Doe (date of birth, 7/28/1982) calls multiple times one evening to refill his albuterol prescription. The physician on call orders the medication and documents it in the EHR from her mobile device. The next day, it is discovered that the order has been placed in the EHR of another patient, who has a similar name, as shown. Which of the following interventions is most likely to prevent this type of error from recurring?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure027.webp",
+          "alt": "Exhibit for question 27"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure027.webp",
+          "alt": "Exhibit for question 27"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Design the EHR so patients with identical names are displayed in different colors"
+        },
+        {
+          "label": "B",
+          "text": "Increase the font size in the mobile device-based EHR"
+        },
+        {
+          "label": "C",
+          "text": "Instruct physicians to search the EHR by a patient's social security number"
+        },
+        {
+          "label": "D",
+          "text": "Mandate physicians to acknowledge patient identity when entering medication orders in the EHR"
+        },
+        {
+          "label": "E",
+          "text": "Require use of two patient identifiers to access a patient chart"
+        }
+      ],
+      "source": {
+        "src": "assets/source027.webp",
+        "alt": "Original question 27"
+      }
+    },
+    {
+      "id": 28,
+      "stem": "Patient Information\nAge: 22 years\nGender: F, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: emergency department\n\nHistory\nReason for Visit/Chief Concern: \"I woke up coughing bright red blood.\"\nHistory of Present Illness:\n• underwent outpatient tonsillectomy 10 days ago\n• admitted to hospital for observation after procedure because of excessive bleeding\n• returned to operating room on postoperative day 1 to achieve hemostasis\n• hematology consultation was obtained prior to discharge; hematologic study results available today\n• discharged home on postoperative day 2\nPast Medical History:\n• recurrent tonsillitis\n• menorrhagia managed with hormonal contraception\nMedications:\n• acetaminophen prn for headaches\n• ibuprofen prn for dysmenorrhea\n• oral contraceptive\nAllergies:\n• no known drug allergies\nPsychosocial History:\n• college student\n• does not smoke cigarettes or drink alcoholic beverages\n\nPhysical Examination\n\n• Appearance: alert; anxious; cooperative; spitting blood and clots into basin\n• Skin: no rashes\n• HEENT: blood in oropharynx; active bleeding noted from right tonsillar bed; well-healed left tonsillar bed with no active bleeding\n• Pulmonary: clear breath sounds\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Extremities: warm; dry; well-perfused\n\nDiagnostic Studies\nObtained 9 days ago by hematologist:\n\nQuestion: In addition to surgical consultation, which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 22 years\nGender: F, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: emergency department"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"I woke up coughing bright red blood.\"\nHistory of Present Illness:\n• underwent outpatient tonsillectomy 10 days ago\n• admitted to hospital for observation after procedure because of excessive bleeding\n• returned to operating room on postoperative day 1 to achieve hemostasis\n• hematology consultation was obtained prior to discharge; hematologic study results available today\n• discharged home on postoperative day 2\nPast Medical History:\n• recurrent tonsillitis\n• menorrhagia managed with hormonal contraception\nMedications:\n• acetaminophen prn for headaches\n• ibuprofen prn for dysmenorrhea\n• oral contraceptive\nAllergies:\n• no known drug allergies\nPsychosocial History:\n• college student\n• does not smoke cigarettes or drink alcoholic beverages"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "36.8°C\n(98.2°F)",
+              "92/min",
+              "18/min",
+              "102/64 mm Hg",
+              "97%\non RA",
+              "175 cm\n(5 ft 9 in)",
+              "90 kg\n(198 lb)",
+              "29 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: alert; anxious; cooperative; spitting blood and clots into basin\n• Skin: no rashes\n• HEENT: blood in oropharynx; active bleeding noted from right tonsillar bed; well-healed left tonsillar bed with no active bleeding\n• Pulmonary: clear breath sounds\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Extremities: warm; dry; well-perfused"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies\nObtained 9 days ago by hematologist:"
         },
         {
           "type": "table",
           "rows": [
             [
-              "Leukocyte count",
-              "7200/mm³"
+              "Blood",
+              ""
             ],
             [
-              "Serum"
+              "Hematocrit",
+              "31%"
             ],
             [
-              "Na⁺",
-              "146 mEq/L"
+              "Hemoglobin",
+              "10.9 g/dL"
             ],
             [
-              "Urea nitrogen",
-              "50 mg/dL"
+              "MCV",
+              "82 μm³"
             ],
             [
-              "Creatinine",
-              "2.2 mg/dL"
+              "WBC",
+              "12,300/mm³"
             ],
             [
-              "Uric acid",
-              "10.2 mg/dL"
+              "Neutrophils, segmented",
+              "65%"
             ],
             [
-              "Urine"
+              "Neutrophils, bands",
+              "5%"
             ],
             [
-              "Specific gravity",
-              "1.030"
+              "Lymphocytes",
+              "25%"
             ],
             [
-              "RBC",
-              "0/hpf"
+              "Monocytes",
+              "4%"
             ],
             [
-              "Protein",
-              "negative"
+              "Eosinophils",
+              "1%"
             ],
             [
-              "Na⁺",
-              "10 mEq/L"
+              "Platelet count",
+              "135,000/mm³"
             ],
             [
-              "Creatinine",
-              "19 mg/dL"
+              "PT",
+              "14 seconds"
+            ],
+            [
+              "PTT",
+              "52 seconds"
+            ],
+            [
+              "INR",
+              "1.1"
+            ],
+            [
+              "Plasma",
+              ""
+            ],
+            [
+              "Fibrinogen",
+              "335 mg/dL (N=200–393)"
+            ],
+            [
+              "Factor VIII activity",
+              "38%"
+            ],
+            [
+              "von Willebrand factor antigen",
+              "28%"
+            ],
+            [
+              "von Willebrand factor:ristocetin cofactor (RCo) assay",
+              "24%"
+            ],
+            [
+              "von Willebrand factor activity:antigen",
+              "0.85"
             ]
           ]
         },
         {
           "type": "text",
-          "text": "Which of the following is the most likely cause of the laboratory findings in this patient?"
+          "text": "Question: In addition to surgical consultation, which of the following is the most appropriate next step in management?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cryoprecipitate therapy"
+        },
+        {
+          "label": "B",
+          "text": "Desmopressin therapy"
+        },
+        {
+          "label": "C",
+          "text": "Platelet transfusion"
+        },
+        {
+          "label": "D",
+          "text": "Red blood cell transfusion"
+        },
+        {
+          "label": "E",
+          "text": "Tranexamic acid therapy"
         }
       ],
       "source": {
-        "src": "assets/source044.png",
-        "alt": "Source question, section 1, item 44"
+        "src": "assets/source028.webp",
+        "alt": "Original question 28"
+      }
+    },
+    {
+      "id": 29,
+      "stem": "A 5-year-old girl is admitted to the hospital for evaluation and treatment of a mediastinal mass that was noted on chest x-ray following a 2-week history of increasing shortness of breath. She has no history of serious illness and receives no medications. She appears anxious and is in moderate respiratory distress. Temperature is 38.0°C (100.4°F), pulse is 110/min, respirations are 28/min, and blood pressure is 120/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Examination shows subcostal and suprasternal retractions. There are multiple, 3 × 3-cm, firm, nontender, anterior cervical lymph nodes bilaterally. Liver span is 10 cm, and the spleen tip is palpated 3 cm below the left costal margin. The remainder of the examination shows no abnormalities. Results of laboratory studies are shown:\n\nIn addition to appropriate evaluation and treatment of the mass, which of the following is the most appropriate next step to prevent acute renal failure in this patient?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 5-year-old girl is admitted to the hospital for evaluation and treatment of a mediastinal mass that was noted on chest x-ray following a 2-week history of increasing shortness of breath. She has no history of serious illness and receives no medications. She appears anxious and is in moderate respiratory distress. Temperature is 38.0°C (100.4°F), pulse is 110/min, respirations are 28/min, and blood pressure is 120/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Examination shows subcostal and suprasternal retractions. There are multiple, 3 × 3-cm, firm, nontender, anterior cervical lymph nodes bilaterally. Liver span is 10 cm, and the spleen tip is palpated 3 cm below the left costal margin. The remainder of the examination shows no abnormalities. Results of laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "140 mEq/L"
+            ],
+            [
+              "K⁺",
+              "4.5 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "109 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "22 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "15 mg/dL (N=5–18)"
+            ],
+            [
+              "Creatinine",
+              "0.4 mg/dL (N=0.3–0.7)"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hemoglobin",
+              "5.5 g/dL (N=9–15.5)"
+            ],
+            [
+              "WBC",
+              "1000/mm³ (N=5500–15,500)"
+            ],
+            [
+              "Platelet count",
+              "90,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "In addition to appropriate evaluation and treatment of the mass, which of the following is the most appropriate next step to prevent acute renal failure in this patient?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Emergency mediastinal radiation therapy"
+        },
+        {
+          "label": "B",
+          "text": "Intravenous methylprednisolone therapy"
+        },
+        {
+          "label": "C",
+          "text": "Leukapheresis"
+        },
+        {
+          "label": "D",
+          "text": "Oral allopurinol therapy"
+        },
+        {
+          "label": "E",
+          "text": "Transfusion of packed red blood cells"
+        }
+      ],
+      "source": {
+        "src": "assets/source029.webp",
+        "alt": "Original question 29"
+      }
+    },
+    {
+      "id": 30,
+      "stem": "A 17-year-old boy comes to the surgery clinic with his mother for tonsillectomy evaluation. Medical history is remarkable for recurrent tonsillitis. He does not smoke cigarettes, drink alcoholic beverages, or use other substances. He has no other history of serious illness and takes no medications. The patient is a US Marine. History and physical examination are performed by a surgeon. After a discussion about the benefits and risks of the procedure, the patient agrees to sign the informed consent form. The mother says that under no circumstances would she allow the surgeon to remove her son's tonsils. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Advise the patient that he cannot go against his mother's wishes"
+        },
+        {
+          "label": "B",
+          "text": "Attempt to persuade the mother of the positive benefits the procedure will provide her son"
+        },
+        {
+          "label": "C",
+          "text": "Explain to the mother that surgery will be scheduled because the patient has provided informed consent"
+        },
+        {
+          "label": "D",
+          "text": "Recommend that the patient discuss the procedure with his mother and reschedule the visit"
+        }
+      ],
+      "source": {
+        "src": "assets/source030.webp",
+        "alt": "Original question 30"
+      }
+    },
+    {
+      "id": 31,
+      "stem": "A 59-year-old man comes to the office because of a 3-day history of progressive fever, shortness of breath, nausea, diarrhea, and cough productive of minimal sputum. His symptoms began 4 days after he returned home from a 7-day vacation at a spa resort. He has a history of chronic bronchitis and currently takes no medications. He has smoked one pack of cigarettes daily for 40 years. Temperature is 39.4°C (102.9°F), pulse is 90/min and regular, respirations are 22/min, and blood pressure is 155/85 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. Cardiopulmonary examination discloses diffuse crackles best heard at the lung bases and no murmurs, rubs, or gallops. The abdomen is soft and nontender. Gram stain of sputum shows multiple neutrophils but no bacteria. Result of a rapid polymerase chain reaction test for coronavirus is negative. Which of the following is the most appropriate pharmacotherapy for this patient at this time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amoxicillin"
+        },
+        {
+          "label": "B",
+          "text": "Ceftriaxone"
+        },
+        {
+          "label": "C",
+          "text": "Fluconazole"
+        },
+        {
+          "label": "D",
+          "text": "Levofloxacin"
+        },
+        {
+          "label": "E",
+          "text": "Rifampin"
+        }
+      ],
+      "source": {
+        "src": "assets/source031.webp",
+        "alt": "Original question 31"
+      }
+    },
+    {
+      "id": 32,
+      "stem": "A 16-year-old girl is brought to the office by her mother because of a 6-month history of increasingly severe lower abdominal cramps that begin 2 days before the start of her menstrual period and last for 4 days. She has missed a total of 10 days of school because of the pain. She otherwise is asymptomatic. Menarche was at the age of 15 years. Menses occur at regular 28-day intervals, last 5 days, and initially occurred without pain. She is not sexually active. She has no history of serious illness and takes no medications. Examination of the abdomen and external genitalia shows no abnormalities. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Abdominal and pelvic ultrasonography"
+        },
+        {
+          "label": "B",
+          "text": "Laparoscopy"
+        },
+        {
+          "label": "C",
+          "text": "Nonsteroidal anti-inflammatory drug therapy"
+        },
+        {
+          "label": "D",
+          "text": "Cervical cytology"
+        },
+        {
+          "label": "E",
+          "text": "Reassurance only"
+        }
+      ],
+      "source": {
+        "src": "assets/source032.webp",
+        "alt": "Original question 32"
+      }
+    },
+    {
+      "id": 33,
+      "stem": "A 28-year-old African American woman comes to the Veterans Affairs urgent treatment center because of a history of migraines that began after she sustained a blast injury from an improvised explosive device in Afghanistan 7 years ago. Until 1 month ago, her migraines had been well controlled for 2 years with nightly prophylactic amitriptyline, and they had occurred no more than twice monthly. When they occurred, they resolved quickly with sumatriptan. Today, the patient reports a 1-month history of daily moderate headaches on awakening that are not relieved by sumatriptan or naproxen. She says these new types of headaches have not been accompanied by sensitivity to light or sound or by the unilateral \"pounding\" sensation typical of her previous migraines. During the past week, she has had several episodes of momentary blindness and has heard a \"whooshing\" sound occurring in synchrony with her pulse. During the past 2 days, she has had constant double vision that resolves when she covers one eye. She also reports occasional nausea and vertigo that occur only after she has taken minocycline, which her dermatologist prescribed 2 months ago for acne. She does not smoke cigarettes, drink alcohol, or use other substances. She appears to be in moderate distress. She is 165 cm (5 ft 5 in) tall and weighs 72 kg (158 lb); BMI is 26 kg/m². Vital signs are within normal limits. Ocular and funduscopic examinations show the findings depicted in the photographs. The remainder of the examination discloses no abnormalities. CT scan of the head was performed prior to performing the lumbar puncture; the findings confirmed no contraindication for lumbar puncture. Cerebrospinal fluid analysis is most likely to show which of the following sets of findings?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 28-year-old African American woman comes to the Veterans Affairs urgent treatment center because of a history of migraines that began after she sustained a blast injury from an improvised explosive device in Afghanistan 7 years ago. Until 1 month ago, her migraines had been well controlled for 2 years with nightly prophylactic amitriptyline, and they had occurred no more than twice monthly. When they occurred, they resolved quickly with sumatriptan. Today, the patient reports a 1-month history of daily moderate headaches on awakening that are not relieved by sumatriptan or naproxen. She says these new types of headaches have not been accompanied by sensitivity to light or sound or by the unilateral \"pounding\" sensation typical of her previous migraines. During the past week, she has had several episodes of momentary blindness and has heard a \"whooshing\" sound occurring in synchrony with her pulse. During the past 2 days, she has had constant double vision that resolves when she covers one eye. She also reports occasional nausea and vertigo that occur only after she has taken minocycline, which her dermatologist prescribed 2 months ago for acne. She does not smoke cigarettes, drink alcohol, or use other substances. She appears to be in moderate distress. She is 165 cm (5 ft 5 in) tall and weighs 72 kg (158 lb); BMI is 26 kg/m². Vital signs are within normal limits. Ocular and funduscopic examinations show the findings depicted in the photographs. The remainder of the examination discloses no abnormalities. CT scan of the head was performed prior to performing the lumbar puncture; the findings confirmed no contraindication for lumbar puncture. Cerebrospinal fluid analysis is most likely to show which of the following sets of findings?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure033.webp",
+          "alt": "Exhibit for question 33"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure033.webp",
+          "alt": "Exhibit for question 33"
+        }
+      ],
+      "choiceHeadings": [
+        "Opening pressure (mm H₂O)",
+        "WBC (/mm³)",
+        "Differential",
+        "RBC (/mm³)",
+        "Protein (mg/dL)"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "120 / 2 / 100% lymphocytes / 0 / 27",
+          "cells": [
+            "120",
+            "2",
+            "100% lymphocytes",
+            "0",
+            "27"
+          ]
+        },
+        {
+          "label": "B",
+          "text": "120 / 80 / 97% lymphocytes, 3% monocytes / 0 / 90",
+          "cells": [
+            "120",
+            "80",
+            "97% lymphocytes, 3% monocytes",
+            "0",
+            "90"
+          ]
+        },
+        {
+          "label": "C",
+          "text": "310 / 2 / 100% lymphocytes / 0 / 27",
+          "cells": [
+            "310",
+            "2",
+            "100% lymphocytes",
+            "0",
+            "27"
+          ]
+        },
+        {
+          "label": "D",
+          "text": "310 / 80 / 3% lymphocytes, 97% neutrophils / 0 / 90",
+          "cells": [
+            "310",
+            "80",
+            "3% lymphocytes, 97% neutrophils",
+            "0",
+            "90"
+          ]
+        },
+        {
+          "label": "E",
+          "text": "310 / 80 / 97% lymphocytes, 3% monocytes / 0 / 90",
+          "cells": [
+            "310",
+            "80",
+            "97% lymphocytes, 3% monocytes",
+            "0",
+            "90"
+          ]
+        }
+      ],
+      "source": {
+        "src": "assets/source033.webp",
+        "alt": "Original question 33"
+      }
+    },
+    {
+      "id": 34,
+      "stem": "Thirty minutes after undergoing CT scan of the abdomen with intravenous contrast, a 57-year-old woman has the onset of generalized pruritus. She was admitted to the hospital for diverticulitis 2 days ago and has been receiving intravenous ampicillin-sulbactam therapy since then. Her temperature is 37.2°C (99.0°F), pulse is 100/min, respirations are 24/min, and blood pressure is 80/50 mm Hg while supine. Examination shows multiple, 2-cm, erythematous, raised lesions over the trunk and all extremities. Expiratory wheezes are heard bilaterally. Which of the following is the most appropriate initial pharmacotherapy?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Inhaled fluticasone"
+        },
+        {
+          "label": "B",
+          "text": "Intravenous gentamicin"
+        },
+        {
+          "label": "C",
+          "text": "Intravenous heparin"
+        },
+        {
+          "label": "D",
+          "text": "Intravenous hydrocortisone"
+        },
+        {
+          "label": "E",
+          "text": "Subcutaneous epinephrine"
+        }
+      ],
+      "source": {
+        "src": "assets/source034.webp",
+        "alt": "Original question 34"
+      }
+    },
+    {
+      "id": 35,
+      "stem": "A 47-year-old woman comes to the office for a follow-up evaluation of blood pressure control. At two previous visits during the past 3 months, her blood pressure was 154/94 mm Hg and 160/96 mm Hg, respectively. During the past 3 months, she has been following a low-sodium diet and a regimen of exercise and has limited her alcohol intake. She is 165 cm (5 ft 5 in) tall and weighs 60 kg (132 lb); BMI is 22 kg/m². Today, her blood pressure is 152/96 mm Hg. Physical examination shows no other abnormalities. ECG and laboratory studies show no abnormalities. In addition to advising the patient to continue her diet and exercise program and monitor her blood pressure at home, which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Prescribe an α-adrenergic blocking agent"
+        },
+        {
+          "label": "B",
+          "text": "Prescribe a β-adrenergic blocking agent"
+        },
+        {
+          "label": "C",
+          "text": "Prescribe a thiazide diuretic"
+        },
+        {
+          "label": "D",
+          "text": "No additional monitoring or treatment now; reevaluate in 2 months"
+        }
+      ],
+      "source": {
+        "src": "assets/source035.webp",
+        "alt": "Original question 35"
+      }
+    },
+    {
+      "id": 36,
+      "stem": "A 24-year-old woman comes to the clinic because of a 2-day history of right lower abdominal pain that was sudden in onset. She has not had fever, nausea, vomiting, diarrhea, or constipation. Medical history is remarkable for asthma and occasional headaches. Medications are an oral contraceptive, inhaled albuterol as needed, and ibuprofen as needed for headaches. She lives with her boyfriend of 2 years and works as a research analyst. Menses occur regularly at 28-day intervals; her last menstrual period was 1 week ago. Temperature is 36.7°C (98.0°F), pulse is 80/min, respirations are 20/min, and blood pressure is 120/66 mm Hg. The patient appears anxious. There is a fading ecchymosis over the right cheek. Cardiopulmonary examination discloses no abnormalities. Abdominal examination shows an ecchymosis over the right lower quadrant. Bowel sounds are normoactive. Abdomen is soft with tenderness to palpation in the right lower quadrant; a hematoma is palpated in the area of tenderness. There is bruising of the patient's inner thighs. Pelvic examination discloses cervical motion tenderness. The patient reluctantly confirms that her injuries were inflicted by her boyfriend and that nonconsensual intercourse occurred. In addition to discussing reporting requirements and safety with the patient and ordering a urine pregnancy test and forensic rape examination, which of the following is most appropriate to offer this patient at this time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "CT scan of the abdomen"
+        },
+        {
+          "label": "B",
+          "text": "Hepatitis C testing"
+        },
+        {
+          "label": "C",
+          "text": "HIV testing"
+        },
+        {
+          "label": "D",
+          "text": "Pelvic ultrasonography"
+        }
+      ],
+      "source": {
+        "src": "assets/source036.webp",
+        "alt": "Original question 36"
+      }
+    },
+    {
+      "id": 37,
+      "stem": "A 35-year-old woman, gravida 2, para 2, is brought to the emergency department because of a 1-day history of severe headache and photosensitivity, low-grade fever, and neck stiffness. She has not had sore throat, rash, chest or joint pain, shortness of breath, or diarrhea. She has not had any sick contacts. She has no history of serious illness or known allergies. Her only medication is ibuprofen as needed. She does not smoke cigarettes, drink alcoholic beverages, or use tobacco. She lives in a rural area of North Carolina. Two weeks ago, she spent the weekend camping and received multiple tick bites. She does not believe that any of the ticks were attached for more than 24 hours. Temperature is 38.4°C (101.1°F), pulse is 104/min and regular, respirations are 18/min, and blood pressure is 104/74 mm Hg. She appears well nourished and in moderate distress. She is shielding her eyes from light. Examination of the skin shows no rash. There is evidence of tick bites over the right shoulder. Examination of the head shows no evidence of trauma. There is no papilledema. There is mild nuchal rigidity. The remainder of neurologic examination discloses no abnormalities. Cardiopulmonary examination discloses no abnormalities. Results of laboratory studies are shown:\n\nWhich of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 35-year-old woman, gravida 2, para 2, is brought to the emergency department because of a 1-day history of severe headache and photosensitivity, low-grade fever, and neck stiffness. She has not had sore throat, rash, chest or joint pain, shortness of breath, or diarrhea. She has not had any sick contacts. She has no history of serious illness or known allergies. Her only medication is ibuprofen as needed. She does not smoke cigarettes, drink alcoholic beverages, or use tobacco. She lives in a rural area of North Carolina. Two weeks ago, she spent the weekend camping and received multiple tick bites. She does not believe that any of the ticks were attached for more than 24 hours. Temperature is 38.4°C (101.1°F), pulse is 104/min and regular, respirations are 18/min, and blood pressure is 104/74 mm Hg. She appears well nourished and in moderate distress. She is shielding her eyes from light. Examination of the skin shows no rash. There is evidence of tick bites over the right shoulder. Examination of the head shows no evidence of trauma. There is no papilledema. There is mild nuchal rigidity. The remainder of neurologic examination discloses no abnormalities. Cardiopulmonary examination discloses no abnormalities. Results of laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "131 mEq/L"
+            ],
+            [
+              "Creatinine",
+              "1.0 mg/dL"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "34%"
+            ],
+            [
+              "Hemoglobin",
+              "11.2 g/dL"
+            ],
+            [
+              "WBC",
+              "2300/mm³"
+            ],
+            [
+              "Platelet count",
+              "100,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is the most appropriate next step in management?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acyclovir therapy"
+        },
+        {
+          "label": "B",
+          "text": "Ampicillin therapy"
+        },
+        {
+          "label": "C",
+          "text": "Lumbar puncture"
+        },
+        {
+          "label": "D",
+          "text": "Serum antibodies to Rickettsia"
+        },
+        {
+          "label": "E",
+          "text": "Serum cryptococcal antigen"
+        }
+      ],
+      "source": {
+        "src": "assets/source037.webp",
+        "alt": "Original question 37"
+      }
+    },
+    {
+      "id": 38,
+      "stem": "A 63-year-old woman comes to the physician for a follow-up examination. Five years ago, she underwent a left mastectomy with adjunctive radiation therapy and chemotherapy for carcinoma of the breast. She is currently asymptomatic. Physical examination shows a well-healed mastectomy scar on the left. The most likely site of metastasis in this patient would be shown by a radionuclide scan of which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bone"
+        },
+        {
+          "label": "B",
+          "text": "Kidneys"
+        },
+        {
+          "label": "C",
+          "text": "Liver"
+        },
+        {
+          "label": "D",
+          "text": "Parotid gland"
+        },
+        {
+          "label": "E",
+          "text": "Thyroid gland"
+        }
+      ],
+      "source": {
+        "src": "assets/source038.webp",
+        "alt": "Original question 38"
+      }
+    },
+    {
+      "id": 39,
+      "stem": "A 4-year-old boy is brought to the office by his mother for a well-child examination. She is concerned that he is a picky eater because he refuses to eat any green vegetables. He has been toilet-trained during the day for 14 months but continues to wet the bed nightly; his mother uses behavior charts to reward nighttime dryness. The patient awakens from nightmares once or twice weekly. He is able to count to five and use four-word sentences. He has no history of serious illness and receives no medications. Vaccinations are up-to-date. He is at the 50th percentile for height and 40th percentile for weight. Examination discloses no abnormalities. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Enuresis"
+        },
+        {
+          "label": "B",
+          "text": "Obsessive-compulsive disorder"
+        },
+        {
+          "label": "C",
+          "text": "Oppositional defiant disorder"
+        },
+        {
+          "label": "D",
+          "text": "Sleep terror disorder"
+        },
+        {
+          "label": "E",
+          "text": "Normal development"
+        }
+      ],
+      "source": {
+        "src": "assets/source039.webp",
+        "alt": "Original question 39"
+      }
+    },
+    {
+      "id": 40,
+      "stem": "An 18-year-old primigravid woman comes to the emergency department (ED) because of a 1-day history of heavy vaginal bleeding. Her last menstrual period was 15 weeks ago. Menses previously occurred at regular 28-day intervals. Urine pregnancy test result in the ED is positive. She has no history of serious illness and takes no medications. Her father has a history of colon cancer. The patient's vital signs are within normal limits. Cardiopulmonary examination discloses no abnormalities. Pelvic examination shows normal external female genitalia and a closed cervix; there is no blood in the vaginal vault. Bimanual examination discloses a uterus consistent in size with a 20-week gestation. Pelvic ultrasonography shows a heterogeneous-appearing mass within the cavity with cystic spaces and no fetal parts. Quantitative serum β-hCG concentration is 320,000 mIU/mL. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Administration of methotrexate"
+        },
+        {
+          "label": "B",
+          "text": "Administration of misoprostol"
+        },
+        {
+          "label": "C",
+          "text": "Dilatation and curettage"
+        },
+        {
+          "label": "D",
+          "text": "Expectant management"
+        },
+        {
+          "label": "E",
+          "text": "Hysterotomy"
+        }
+      ],
+      "source": {
+        "src": "assets/source040.webp",
+        "alt": "Original question 40"
+      }
+    },
+    {
+      "id": 41,
+      "stem": "A 30-year-old man comes to the office because of a 6-month history of chronic thirst and urinary frequency. He has bipolar disorder. Current medications are lithium carbonate and a daily multivitamin. Vital signs are within normal limits. Physical and neurologic examinations show no abnormalities. Laboratory studies are most likely to show which of the following sets of findings in this patient?",
+      "choiceHeadings": [
+        "Serum Na⁺",
+        "Urine Osmolality"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increased / increased",
+          "cells": [
+            "Increased",
+            "increased"
+          ]
+        },
+        {
+          "label": "B",
+          "text": "Increased / decreased",
+          "cells": [
+            "Increased",
+            "decreased"
+          ]
+        },
+        {
+          "label": "C",
+          "text": "Decreased / increased",
+          "cells": [
+            "Decreased",
+            "increased"
+          ]
+        },
+        {
+          "label": "D",
+          "text": "Decreased / decreased",
+          "cells": [
+            "Decreased",
+            "decreased"
+          ]
+        }
+      ],
+      "source": {
+        "src": "assets/source041.webp",
+        "alt": "Original question 41"
+      }
+    },
+    {
+      "id": 42,
+      "stem": "A 34-year-old man comes to the physician because of a 3-week history of abdominal pain. He is a diesel mechanic. He has smoked 1½ packs of cigarettes daily for 15 years, drinks two cases of beer weekly, and drinks a large pot of coffee daily. Physical examination shows no abnormalities. He says that he is concerned that he might have pancreatic cancer, as one of his coworkers was recently diagnosed with this condition. Which of the following is this patient's most significant risk factor for pancreatic cancer?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Age"
+        },
+        {
+          "label": "B",
+          "text": "Alcohol intake"
+        },
+        {
+          "label": "C",
+          "text": "Cigarette smoking"
+        },
+        {
+          "label": "D",
+          "text": "Coffee consumption"
+        },
+        {
+          "label": "E",
+          "text": "Exposure to diesel fumes"
+        }
+      ],
+      "source": {
+        "src": "assets/source042.webp",
+        "alt": "Original question 42"
+      }
+    },
+    {
+      "id": 43,
+      "stem": "An 18-month-old boy is brought to the clinic because of a 1-day history of fever and foul-smelling urine. He had a febrile urinary tract infection 6 months ago. He does not receive any medications. Length is at the 75th percentile, weight is at the 90th percentile, and head circumference is at the 90th percentile. Temperature is 38.7°C (101.7°F), pulse is 98/min, respirations are 20/min, and blood pressure is 96/52 mm Hg. He appears mildly fussy. Physical examination shows no other abnormalities. Urinalysis shows 1+ blood and 3+ leukocyte esterase. Urine culture grows greater than 100,000 CFU/mL Escherichia coli. Kidney ultrasonography shows normal-size kidneys for age with no hydronephrosis, masses, or calculi. Voiding cystourethrography shows contrast in the ureter and renal pelvis without dilation on the right side, the bladder without filling defects, and urethra without dilation. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Neurogenic bladder"
+        },
+        {
+          "label": "B",
+          "text": "Posterior urethral valves"
+        },
+        {
+          "label": "C",
+          "text": "Primary vesicoureteral reflux"
+        },
+        {
+          "label": "D",
+          "text": "Ureterocele"
+        },
+        {
+          "label": "E",
+          "text": "Urethral stricture"
+        }
+      ],
+      "source": {
+        "src": "assets/source043.webp",
+        "alt": "Original question 43"
+      }
+    },
+    {
+      "id": 44,
+      "stem": "A previously healthy 47-year-old man is brought to the emergency department 45 minutes after the sudden onset of generalized weakness and \"fluttering\" in his chest. His symptoms began as he was working in a coffee shop. On arrival, he is pale, anxious, and diaphoretic. His pulse is 150/min and irregular, respirations are 22/min, and blood pressure is 100/60 mm Hg. The lungs are clear to auscultation. Cardiac examination discloses irregular tachycardia. The remainder of the examination shows no abnormalities. ECG is shown. Which of the following is the most likely cause of these findings?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A previously healthy 47-year-old man is brought to the emergency department 45 minutes after the sudden onset of generalized weakness and \"fluttering\" in his chest. His symptoms began as he was working in a coffee shop. On arrival, he is pale, anxious, and diaphoretic. His pulse is 150/min and irregular, respirations are 22/min, and blood pressure is 100/60 mm Hg. The lungs are clear to auscultation. Cardiac examination discloses irregular tachycardia. The remainder of the examination shows no abnormalities. ECG is shown. Which of the following is the most likely cause of these findings?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure044.webp",
+          "alt": "Exhibit for question 44"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure044.webp",
+          "alt": "Exhibit for question 44"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atrial fibrillation"
+        },
+        {
+          "label": "B",
+          "text": "Atrioventricular block"
+        },
+        {
+          "label": "C",
+          "text": "Junctional tachycardia"
+        },
+        {
+          "label": "D",
+          "text": "Sinus tachycardia"
+        },
+        {
+          "label": "E",
+          "text": "Ventricular tachycardia"
+        }
+      ],
+      "source": {
+        "src": "assets/source044.webp",
+        "alt": "Original question 44"
       }
     },
     {
       "id": 45,
-      "section": 1,
-      "number": 45,
-      "stem": "A 25-year-old man is brought to the emergency department because of severe abdominal pain, nausea, and vomiting for 1 hour. The pain originates in the left flank and radiates to his groin. His pulse is 100/min, respirations are 18/min, and blood pressure is 150/100 mm Hg. Physical examination shows tenderness of the left flank and the left lower quadrant of the abdomen. Bowel sounds are mildly hypoactive. Test of the stool for occult blood is negative. Which of the following best explains these findings?",
+      "stem": "A 45-year-old man has a video telemedicine visit with a physician for a routine examination. He has hypercholesterolemia and says he often feels anxious about work and his family's finances. He is employed as a business executive and has been working at home since the outbreak of a novel viral illness 9 months ago that resulted in an emergency declaration and stay-at-home orders. When asked how he is coping with the changes in his life, he says, \"My wife thinks something is wrong, but I think I'm OK. I can relax when I need to, and I never enjoyed socializing much anyway.\" He says he has always worked hard but works \"even more now,\" which he attributes to the ease of working from home and concerns about the economic future of the company. He adds, \"I don't trust some of my employees to do things the way they should be done.\" He describes spending several hours daily organizing files he has brought home from work; he says he feels he cannot stop until \"everything is in order\" in his home office. The patient says his wife may notice these behaviors more since he started working from home but \"I've always been like this.\" They have had increasingly frequent arguments about his behavior and his unwillingness to spend money on home improvements that his wife wants. He has not had difficulty sleeping. Medications are simvastatin and a multivitamin. Vital signs cannot be obtained. The patient appears fatigued. Limited physical examination discloses no abnormalities. On mental status examination, the patient describes his mood as \"anxious\"; affect is congruent. Which of the following is the most likely diagnosis?",
       "choices": [
         {
           "label": "A",
-          "text": "Colon neoplasm"
+          "text": "Adjustment disorder with anxiety"
         },
         {
           "label": "B",
-          "text": "Diverticulitis"
+          "text": "Generalized anxiety disorder"
         },
         {
           "label": "C",
-          "text": "Epididymitis"
+          "text": "Obsessive-compulsive disorder"
         },
         {
           "label": "D",
-          "text": "Renal infarction"
+          "text": "Obsessive-compulsive personality disorder"
         },
         {
           "label": "E",
-          "text": "Torsion of the testis"
+          "text": "Schizoid personality disorder"
         },
         {
           "label": "F",
-          "text": "Ureteral calculus"
+          "text": "Normal response to stress"
         }
       ],
       "source": {
-        "src": "assets/source045.png",
-        "alt": "Source question, section 1, item 45"
+        "src": "assets/source045.webp",
+        "alt": "Original question 45"
       }
     },
     {
       "id": 46,
-      "section": 1,
-      "number": 46,
-      "stem": "A 4-month-old boy is brought to the physician because of recurrent sinopulmonary infections since birth. Physical examination shows hypopigmentation of the skin, eyes, and hair and numerous ecchymoses over the trunk and extremities. A peripheral blood smear shows giant granules in neutrophils and eosinophils. Which of the following is the most likely underlying cause of these findings?",
+      "stem": "A 5-year-old girl is brought to the physician by her mother because of a 3-day history of an increasingly severe rash on her face. Physical examination shows a 6-cm, honey-colored crusting lesion over the right cheek. A Gram stain of the exudate shows gram-positive cocci in chains. This patient is at increased risk for developing which of the following complications?",
       "choices": [
         {
           "label": "A",
-          "text": "Acute myeloblastic leukemia"
+          "text": "Erythema marginatum"
         },
         {
           "label": "B",
-          "text": "Ataxia telangiectasia"
+          "text": "Glomerulonephritis"
         },
         {
           "label": "C",
-          "text": "Chédiak-Higashi syndrome"
+          "text": "Migratory polyarthritis"
         },
         {
           "label": "D",
-          "text": "Leukocyte adhesion deficiency"
+          "text": "Myocarditis"
         },
         {
           "label": "E",
-          "text": "Sézary syndrome"
+          "text": "Sydenham chorea"
         }
       ],
       "source": {
-        "src": "assets/source046.png",
-        "alt": "Source question, section 1, item 46"
+        "src": "assets/source046.webp",
+        "alt": "Original question 46"
       }
     },
     {
       "id": 47,
-      "section": 1,
-      "number": 47,
-      "stem": "A 32-year-old woman, gravida 4, para 0, aborta 3, delivers a female newborn at term with dysmorphic features and numerous organ anomalies. The mother has had multiple spontaneous abortions, and this is her first liveborn child. Which of the following is the most likely explanation for the abnormalities seen in this newborn?",
+      "stem": "A 52-year-old woman is evaluated in an ambulatory surgical center because of rectal bleeding. Two hours ago, she underwent screening colonoscopy; a 1.5-cm pedunculated polyp was removed from the descending colon. She felt well after the procedure but then noticed that she had some bright red blood per rectum. She has not had dizziness or shortness of breath. Vital signs are within normal limits. Rectal examination discloses bright red blood. On repeat colonoscopy, blood is noted to be oozing from the site of the polypectomy. Cautery is applied, and the bleeding stops. Repeat complete blood count shows a stable hemoglobin concentration. When communicating information about this event to the patient, which of the following is the most appropriate initial course of action?",
       "choices": [
         {
           "label": "A",
-          "text": "Autosomal dominant inheritance"
+          "text": "Contact the malpractice insurance carrier"
         },
         {
           "label": "B",
-          "text": "Autosomal recessive inheritance"
+          "text": "Explain how the bleeding happened and apologize"
         },
         {
           "label": "C",
-          "text": "Gonadal mosaicism"
+          "text": "Reassure the patient that this was a minor complication and that the blood loss was not significant"
         },
         {
           "label": "D",
-          "text": "Submicroscopic deletion"
+          "text": "Remind the patient that she was told that bleeding is a known potential complication of colonoscopy"
         },
         {
           "label": "E",
-          "text": "Unbalanced chromosome rearrangement"
+          "text": "Review the patient's consent form with her"
         }
       ],
       "source": {
-        "src": "assets/source047.png",
-        "alt": "Source question, section 1, item 47"
+        "src": "assets/source047.webp",
+        "alt": "Original question 47"
       }
     },
     {
       "id": 48,
-      "section": 1,
-      "number": 48,
-      "stem": "A 70-year-old woman is found to have persistent fever despite intravenous broad-spectrum antibiotic therapy 3 days after undergoing operative excision of the anterior pelvic organs for recurrent cervical carcinoma. Her temperature is 38.5°C (101.3°F). Physical examination shows the presence of a central venous catheter that was placed on the day of the operation. There is also a well-healing abdominal wound without erythema and with two drains in place. Blood cultures and cultures of the tip of the central catheter on a sheep blood agar plate grow the organism shown in the photograph. A Gram stain of one of the colonies shows 4-µm, elliptical, purple, budding organisms. Which of the following is the most likely causal organism?",
+      "stem": "A 60-year-old man comes to the office for a health maintenance examination. He has a 3-month history of progressive fatigue but otherwise feels well. There is no family history of cancer. The patient has no known occupational exposures and does not smoke cigarettes or drink alcoholic beverages. He is 178 cm (5 ft 10 in) tall and weighs 75 kg (165 lb); BMI is 24 kg/m². Temperature is 37.0°C (98.6°F), pulse is 75/min, and blood pressure is 130/80 mm Hg. Physical examination shows conjunctival pallor. There is no lymphadenopathy. Cardiopulmonary examination discloses no abnormalities. Abdominal examination shows hepatosplenomegaly. Results of blood laboratory studies are shown:\n\nWhich of the following is the most appropriate next step in diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 60-year-old man comes to the office for a health maintenance examination. He has a 3-month history of progressive fatigue but otherwise feels well. There is no family history of cancer. The patient has no known occupational exposures and does not smoke cigarettes or drink alcoholic beverages. He is 178 cm (5 ft 10 in) tall and weighs 75 kg (165 lb); BMI is 24 kg/m². Temperature is 37.0°C (98.6°F), pulse is 75/min, and blood pressure is 130/80 mm Hg. Physical examination shows conjunctival pallor. There is no lymphadenopathy. Cardiopulmonary examination discloses no abnormalities. Abdominal examination shows hepatosplenomegaly. Results of blood laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Hematocrit",
+              "30%"
+            ],
+            [
+              "Hemoglobin",
+              "10 g/dL"
+            ],
+            [
+              "WBC",
+              "40,000/mm³"
+            ],
+            [
+              "Neutrophils, segmented",
+              "27%"
+            ],
+            [
+              "Lymphocytes",
+              "73%"
+            ],
+            [
+              "Platelet count",
+              "150,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is the most appropriate next step in diagnosis?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bone marrow biopsy"
+        },
+        {
+          "label": "B",
+          "text": "Chromosomal analysis"
+        },
+        {
+          "label": "C",
+          "text": "Flow cytometry"
+        },
+        {
+          "label": "D",
+          "text": "Serum leukocyte alkaline phosphatase activity"
+        }
+      ],
+      "source": {
+        "src": "assets/source048.webp",
+        "alt": "Original question 48"
+      }
+    },
+    {
+      "id": 49,
+      "stem": "A 15-year-old boy is brought to the emergency department because of a 2-day history of moderate chest pain. He also has a cough that began 1 week ago when he was diagnosed with mycoplasma pneumonia. The cough is worse at night and has not improved with azithromycin therapy. He adds that, since he was diagnosed, when he plays basketball, he begins coughing, his chest feels tight, and he feels unable to breathe. His temperature is 37°C (98.6°F), pulse is 74/min, respirations are 18/min, and blood pressure is 110/68 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Examination shows no abnormalities. Pulmonary function testing shows:\n\nThe flow volume loop is shown. Which of the following best describes this patient's airway mechanics?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 15-year-old boy is brought to the emergency department because of a 2-day history of moderate chest pain. He also has a cough that began 1 week ago when he was diagnosed with mycoplasma pneumonia. The cough is worse at night and has not improved with azithromycin therapy. He adds that, since he was diagnosed, when he plays basketball, he begins coughing, his chest feels tight, and he feels unable to breathe. His temperature is 37°C (98.6°F), pulse is 74/min, respirations are 18/min, and blood pressure is 110/68 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Examination shows no abnormalities. Pulmonary function testing shows:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "FEV₁",
+              "78% of predicted"
+            ],
+            [
+              "FVC",
+              "96% of predicted"
+            ],
+            [
+              "FEV₁:FVC ratio",
+              "79%"
+            ],
+            [
+              "Forced expiratory flow₂₅%–₇₅%",
+              "66% of predicted"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The flow volume loop is shown. Which of the following best describes this patient's airway mechanics?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure049.webp",
+          "alt": "Exhibit for question 49"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure049.webp",
+          "alt": "Exhibit for question 49"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Airflow obstruction only"
+        },
+        {
+          "label": "B",
+          "text": "Incomplete effort resulting in invalid measurements"
+        },
+        {
+          "label": "C",
+          "text": "Pulmonary restriction and airway obstruction"
+        },
+        {
+          "label": "D",
+          "text": "Pulmonary restriction only"
+        },
+        {
+          "label": "E",
+          "text": "Normal"
+        }
+      ],
+      "source": {
+        "src": "assets/source049.webp",
+        "alt": "Original question 49"
+      }
+    },
+    {
+      "id": 50,
+      "stem": "A previously healthy 5-year-old girl is brought to the physician by her parents because they are concerned about her height. Records show that her growth had proceeded at a normal velocity, along the 50th percentile for age. During the past year, she has grown only 1 cm (0.5 in) but has continued to gain weight. She has a good appetite and eats a variety of foods. She frequently has constipation and says she often feels cold. She has not had fever, vision problems, headache, nausea, diarrhea, or change in urination. She is now at the 3rd percentile for height and 75th percentile for weight. Her temperature is 37°C (98.6°F), pulse is 65/min, respirations are 20/min, and blood pressure is 80/60 mm Hg. The skin is cool and dry. The neck is supple, and there is no lymphadenopathy. The thyroid gland is symmetric and normal in size. Cardiopulmonary examination shows no abnormalities. Patellar and Achilles tendon reflexes are 2+ bilaterally with a slow return phase. The remainder of the examination shows no abnormalities. A complete blood count and urinalysis show no abnormalities. Serum studies show a free thyroxine concentration of 0.2 ng/dL (N=0.8–2.2) and thyroid-stimulating hormone concentration of 150 mIU/L (N=0.7–6.4). Which of the following is the most likely explanation for this patient's findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Autoimmune-mediated thyroiditis"
+        },
+        {
+          "label": "B",
+          "text": "Destructive mass in the sella turcica"
+        },
+        {
+          "label": "C",
+          "text": "Iodine deficiency"
+        },
+        {
+          "label": "D",
+          "text": "Nonfunctioning thyroid nodule"
+        },
+        {
+          "label": "E",
+          "text": "Thyroid dysgenesis"
+        }
+      ],
+      "source": {
+        "src": "assets/source050.webp",
+        "alt": "Original question 50"
+      }
+    },
+    {
+      "id": 51,
+      "stem": "A 44-year-old woman comes to the clinic because of a 3-day history of \"painful sores near my vagina.\" She has no history of serious illness or similar symptoms and takes no medications. She identifies as heterosexual and reports regular unprotected vaginal intercourse with her husband of 20 years. She is 157 cm (5 ft 2 in) tall and weighs 60 kg (133 lb); BMI is 24 kg/m². Temperature is 37.4°C (99.3°F), pulse is 90/min, respirations are 18/min, and blood pressure is 140/88 mm Hg. She appears moderately uncomfortable. Examination discloses vulvar ulcers. There is one enlarged and tender inguinal lymph node. One of the labial lesions is swabbed and submitted for further testing. Which of the following infectious agents is the most likely cause of this patient's condition?",
       "choices": [
         {
           "label": "A",
@@ -2034,421 +2294,102 @@ window.EXAM_DATA = {
         },
         {
           "label": "B",
-          "text": "Cryptococcus neoformans"
+          "text": "Chlamydia trachomatis"
         },
         {
           "label": "C",
-          "text": "Escherichia coli"
+          "text": "Haemophilus ducreyi"
         },
         {
           "label": "D",
-          "text": "Sporothrix schenckii"
+          "text": "Herpes simplex virus"
         },
         {
           "label": "E",
-          "text": "Staphylococcus aureus"
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure048.png",
-          "alt": "Photograph of a sheep blood agar plate"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 70-year-old woman is found to have persistent fever despite intravenous broad-spectrum antibiotic therapy 3 days after undergoing operative excision of the anterior pelvic organs for recurrent cervical carcinoma. Her temperature is 38.5°C (101.3°F). Physical examination shows the presence of a central venous catheter that was placed on the day of the operation. There is also a well-healing abdominal wound without erythema and with two drains in place. Blood cultures and cultures of the tip of the central catheter on a sheep blood agar plate grow the organism shown in the photograph. A Gram stain of one of the colonies shows 4-µm, elliptical, purple, budding organisms. Which of the following is the most likely causal organism?"
-        },
-        {
-          "type": "figure",
-          "src": "assets/figure048.png",
-          "alt": "Photograph of a sheep blood agar plate"
-        }
-      ],
-      "source": {
-        "src": "assets/source048.png",
-        "alt": "Source question, section 1, item 48"
-      }
-    },
-    {
-      "id": 49,
-      "section": 1,
-      "number": 49,
-      "stem": "An otherwise healthy 60-year-old man comes to the physician for a follow-up examination 2 weeks after he was found to have a serum prostate-specific antigen concentration of 5.3 ng/mL (N<4). A biopsy specimen of the prostate shows evidence of adenocarcinoma. A CT scan of the spine shows osteoblastic lesions at L1. The patient undergoes bilateral orchiectomy. Five months later, he dies suddenly of a massive myocardial infarction. At autopsy, which of the following microscopic changes in the prostate resulting from the orchiectomy is most likely present?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Corpora amylacea"
-        },
-        {
-          "label": "B",
-          "text": "Edema"
-        },
-        {
-          "label": "C",
-          "text": "Hypertrophied cells"
-        },
-        {
-          "label": "D",
-          "text": "Necrosis of the blood vessel walls"
-        },
-        {
-          "label": "E",
-          "text": "Scattered shrunken cells"
+          "text": "Neisseria gonorrhoeae"
         },
         {
           "label": "F",
-          "text": "Widespread necrosis"
+          "text": "Treponema pallidum"
         }
       ],
       "source": {
-        "src": "assets/source049.png",
-        "alt": "Source question, section 1, item 49"
-      }
-    },
-    {
-      "id": 50,
-      "section": 1,
-      "number": 50,
-      "stem": "A 56-year-old man is scheduled for repair of an inguinal hernia under spinal anesthesia. If the spinal needle is inserted posteriorly between the L-3 and L-4 vertebral arches, which of the following ligaments must be traversed to reach the spinal canal?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Anterior longitudinal"
-        },
-        {
-          "label": "B",
-          "text": "Costotransverse"
-        },
-        {
-          "label": "C",
-          "text": "Denticulate"
-        },
-        {
-          "label": "D",
-          "text": "Ligamentum flavum"
-        },
-        {
-          "label": "E",
-          "text": "Posterior longitudinal"
-        }
-      ],
-      "source": {
-        "src": "assets/source050.png",
-        "alt": "Source question, section 1, item 50"
-      }
-    },
-    {
-      "id": 51,
-      "section": 2,
-      "number": 1,
-      "stem": "A 25-year-old man comes to the physician 8 hours after the onset of severe pain of his low back that radiates down his left leg. He started a weight-lifting regimen earlier in the day during which he tried to lift a bar loaded with 91 kg (200 lb) from the ground to over his head. The pain began almost immediately after this attempt. Which of the following is the most likely cause of this patient's pain?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "A fracture of a lumbar vertebra"
-        },
-        {
-          "label": "B",
-          "text": "Rupture of the deltoid tendon"
-        },
-        {
-          "label": "C",
-          "text": "Rupture of an intervertebral disc"
-        },
-        {
-          "label": "D",
-          "text": "A tear in the sciatic nerve"
-        },
-        {
-          "label": "E",
-          "text": "A torn muscle in the low back"
-        }
-      ],
-      "source": {
-        "src": "assets/source051.png",
-        "alt": "Source question, section 2, item 1"
+        "src": "assets/source051.webp",
+        "alt": "Original question 51"
       }
     },
     {
       "id": 52,
-      "section": 2,
-      "number": 2,
-      "stem": "A 5-year-old boy is brought to the physician because of an 8-month history of recurrent middle ear and upper respiratory tract infections. He has a history of impaired motor and cognitive function. Physical examination shows hepatosplenomegaly. Analysis of cultured skin fibroblasts shows the presence of inclusion bodies and a deficiency in the activity of N-acetylglucosamine-1-phosphotransferase. The cells secrete abnormally large amounts of acid hydrolases into the culture medium. These enzymes are unable to target which of the following organelles in this patient?",
+      "stem": "A 26-year-old woman comes to the office because of a 6-month history of an increase in facial hair and occasional breakouts of acne. She has no history of serious illness. Menses have occurred at irregular 45- to 60-day intervals since menarche at the age of 8 years. Ultrasonography of the ovary 1 month ago showed no abnormalities. She takes no medications. She is 160 cm (5 ft 3 in) tall and weighs 70 kg (155 lb); BMI is 28 kg/m². Vital signs are within normal limits. Physical examination shows increased facial and body hair, increased sebaceous secretions, and moderate clitoral enlargement. Serum studies are most likely to show an increase in which of the following?",
       "choices": [
         {
           "label": "A",
-          "text": "Endoplasmic reticulum"
+          "text": "Aldosterone"
         },
         {
           "label": "B",
-          "text": "Lysosomes"
+          "text": "Cortisol"
         },
         {
           "label": "C",
-          "text": "Mitochondria"
+          "text": "11-Deoxycorticosterone"
         },
         {
           "label": "D",
-          "text": "Nucleus"
+          "text": "11-Deoxycortisol"
         },
         {
           "label": "E",
-          "text": "Peroxisomes"
+          "text": "17-Hydroxyprogesterone"
+        },
+        {
+          "label": "F",
+          "text": "Pregnenolone"
         }
       ],
       "source": {
-        "src": "assets/source052.png",
-        "alt": "Source question, section 2, item 2"
+        "src": "assets/source052.webp",
+        "alt": "Original question 52"
       }
     },
     {
       "id": 53,
-      "section": 2,
-      "number": 3,
-      "stem": "A 7-year-old girl is brought to the emergency department 30 minutes after being hit in the mouth with a basketball. She says she feels that something is stuck in her throat. Oral examination shows that a part of one tooth is missing. A lateral x-ray of the neck and chest is shown; the arrow shows the part of the tooth. This patient is at greatest risk for aspiration of the tooth into which of the following lobes of the lung?",
+      "stem": "A 47-year-old man comes to the office for a follow-up examination 6 weeks after testing positive for hepatitis C during laboratory screening for life insurance. He has a history of osteoarthritis of the knees and takes ibuprofen, one tablet, twice daily. He does not smoke cigarettes and drinks one glass of wine four to five times weekly. He does not use intravenous drugs and has had no blood transfusions. He is sexually active and monogamous with his wife. Vital signs are within normal limits. The patient appears well. Examination shows no abnormalities. Results of liver function tests, complete blood count, and serum studies, including measurement of total cholesterol concentration, are within the reference ranges. In addition to serologic testing for hepatitis A and B, which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "Left upper"
+          "text": "Administration of meningococcal vaccine"
         },
         {
           "label": "B",
-          "text": "Lingula"
+          "text": "Administration of varicella-zoster vaccine"
         },
         {
           "label": "C",
-          "text": "Left lower"
+          "text": "Measurement of serum cryoglobulin concentration"
         },
         {
           "label": "D",
-          "text": "Right upper"
+          "text": "Recommendation for alcohol cessation"
         },
         {
           "label": "E",
-          "text": "Right lower"
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure053.png",
-          "alt": "Lateral x-ray of the neck and chest"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 7-year-old girl is brought to the emergency department 30 minutes after being hit in the mouth with a basketball. She says she feels that something is stuck in her throat. Oral examination shows that a part of one tooth is missing. A lateral x-ray of the neck and chest is shown; the arrow shows the part of the tooth. This patient is at greatest risk for aspiration of the tooth into which of the following lobes of the lung?"
-        },
-        {
-          "type": "figure",
-          "src": "assets/figure053.png",
-          "alt": "Lateral x-ray of the neck and chest"
+          "text": "Recommendation for ibuprofen cessation"
         }
       ],
       "source": {
-        "src": "assets/source053.png",
-        "alt": "Source question, section 2, item 3"
+        "src": "assets/source053.webp",
+        "alt": "Original question 53"
       }
     },
     {
       "id": 54,
-      "section": 2,
-      "number": 4,
-      "stem": "A 62-year-old man with unstable angina pectoris undergoes coronary catheterization. In order to visualize the anterior interventricular (left anterior descending) artery, the tip of the angiographic catheter would need to be placed into the orifice of which of the following arteries?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Circumflex"
-        },
-        {
-          "label": "B",
-          "text": "Left coronary"
-        },
-        {
-          "label": "C",
-          "text": "Left marginal"
-        },
-        {
-          "label": "D",
-          "text": "Right coronary"
-        },
-        {
-          "label": "E",
-          "text": "Right marginal"
-        }
+      "stem": "A 25-year-old woman comes to the office 1 week after she received an increased blood pressure reading at a health fair. She says that she also has had episodes of cramping of her legs and occasional headaches during the past 9 months. She takes no medications. Pulse is 80/min, and blood pressure is 160/98 mm Hg in the left upper extremity and 162/100 mm Hg in the right upper extremity. A bruit is heard over the left side of the abdomen. Cardiopulmonary examination shows no abnormalities. Ultrasonography of the kidneys with Doppler flow shows decreased blood flow to the left kidney. Which of the following sets of findings is most likely in this patient?",
+      "choiceHeadings": [
+        "Right Renal Vein Renin",
+        "Serum Aldosterone",
+        "Serum Potassium"
       ],
-      "source": {
-        "src": "assets/source054.png",
-        "alt": "Source question, section 2, item 4"
-      }
-    },
-    {
-      "id": 55,
-      "section": 2,
-      "number": 5,
-      "stem": "A 64-year-old man with a 25-year history of alcoholism is brought to the emergency department by his wife because of a 1-day history of confusion. He is disoriented and disheveled. His pulse is 110/min, respirations are 20/min, and blood pressure is 100/64 mm Hg. Physical examination shows signs of dehydration and jaundice, and spider angiomata over the face and chest. There is a flapping, up-and-down motion of the hands when the upper extremities are outstretched horizontally. Abdominal examination shows distention with bulging flanks and shifting dullness. In addition to other appropriate pharmacotherapy, administration of oral neomycin is begun. Which of the following primary mechanisms of action is most likely to occur in this patient as a result of this drug treatment?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Binding of ammonia and other hepatically cleared toxins in the gut"
-        },
-        {
-          "label": "B",
-          "text": "Blockade of new protein synthesis by the liver"
-        },
-        {
-          "label": "C",
-          "text": "Blockade of two successive steps in the metabolism of folic acid"
-        },
-        {
-          "label": "D",
-          "text": "Increased endotoxin production where bacterial overgrowth occurs in the gut"
-        },
-        {
-          "label": "E",
-          "text": "Killing of bacteria in the gut that generate ammonia"
-        }
-      ],
-      "source": {
-        "src": "assets/source055.png",
-        "alt": "Source question, section 2, item 5"
-      }
-    },
-    {
-      "id": 56,
-      "section": 2,
-      "number": 6,
-      "stem": "A 2-year-old boy is brought to the physician because of developmental delay. There is a history of hearing loss in his mother and delayed speech in his older sister. His maternal uncle had stroke-like episodes at the age of 25 years. Physical examination shows ophthalmoplegia and hypotonia. His serum lactic acid concentration is increased. Which of the following best explains the findings in this family?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Autosomal dominant inheritance"
-        },
-        {
-          "label": "B",
-          "text": "Decreased penetrance"
-        },
-        {
-          "label": "C",
-          "text": "Heteroplasmy"
-        },
-        {
-          "label": "D",
-          "text": "Imprinting"
-        },
-        {
-          "label": "E",
-          "text": "X-linked recessive inheritance"
-        }
-      ],
-      "source": {
-        "src": "assets/source056.png",
-        "alt": "Source question, section 2, item 6"
-      }
-    },
-    {
-      "id": 57,
-      "section": 2,
-      "number": 7,
-      "stem": "A 44-year-old man comes to the physician because of a 2-month history of abdominal pain and diarrhea. The pain is temporarily relieved after eating and by the use of antacids. Physical examination shows epigastric tenderness. Laboratory studies show a serum gastrin concentration of 500 pg/mL (N=50–100) and gastric acid secretion of 80 mEq/h (N=6–40). Which of the following is the most definitive treatment at this time to decrease this patient's risk for complications?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Low-protein diet"
-        },
-        {
-          "label": "B",
-          "text": "Oral antibiotic therapy"
-        },
-        {
-          "label": "C",
-          "text": "Oral antihistamine therapy"
-        },
-        {
-          "label": "D",
-          "text": "Sectioning the vagus nerve to the stomach"
-        },
-        {
-          "label": "E",
-          "text": "Surgical removal of the suspected tumor"
-        }
-      ],
-      "source": {
-        "src": "assets/source057.png",
-        "alt": "Source question, section 2, item 7"
-      }
-    },
-    {
-      "id": 58,
-      "section": 2,
-      "number": 8,
-      "stem": "A 67-year-old man comes to the physician because of a 2-month history of unexplained weight loss. He has a 50-year history of type 1 diabetes mellitus. He underwent gallstone removal 12 years ago. He has smoked 1 pack of cigarettes daily for 45 years. He is 188 cm (6 ft 2 in) tall and weighs 120 kg (265 lb); BMI is 34 kg/m². Physical examination shows no other abnormalities. Serum studies show a calcium concentration of 11 mg/dL. An abdominal CT scan shows a pancreatic mass. A biopsy specimen of the mass shows pancreatic adenocarcinoma. Which of the following is the strongest predisposing risk factor for pancreatic cancer in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "BMI of 34 kg/m²"
-        },
-        {
-          "label": "B",
-          "text": "Cigarette smoking"
-        },
-        {
-          "label": "C",
-          "text": "History of gallstone disease"
-        },
-        {
-          "label": "D",
-          "text": "Hypercalcemia"
-        },
-        {
-          "label": "E",
-          "text": "Type 1 diabetes mellitus"
-        }
-      ],
-      "source": {
-        "src": "assets/source058.png",
-        "alt": "Source question, section 2, item 8"
-      }
-    },
-    {
-      "id": 59,
-      "section": 2,
-      "number": 9,
-      "stem": "A 69-year-old African American woman has moderate hypertension and type 2 diabetes mellitus. She is 168 cm (5 ft 6 in) tall and weighs 87 kg (192 lb); BMI is 31 kg/m². In addition to lifestyle changes, her treatment regimen includes hydrochlorothiazide. However, her blood pressure has averaged 140/90 mm Hg. Laboratory studies show evidence of microalbuminuria. It is most appropriate to add which of the following drugs to this patient's current regimen?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Amlodipine"
-        },
-        {
-          "label": "B",
-          "text": "Clonidine"
-        },
-        {
-          "label": "C",
-          "text": "Irbesartan"
-        },
-        {
-          "label": "D",
-          "text": "Propranolol"
-        },
-        {
-          "label": "E",
-          "text": "Terazosin"
-        }
-      ],
-      "source": {
-        "src": "assets/source059.png",
-        "alt": "Source question, section 2, item 9"
-      }
-    },
-    {
-      "id": 60,
-      "section": 2,
-      "number": 10,
-      "stem": "An animal study is conducted to assess the effects of smoking on pulmonary defense and maintenance mechanisms. For 1 week, normal male rats are exposed to levels of cigarette smoke comparable to those encountered by humans who smoke cigarettes. Results of pulmonary testing are compared with baseline levels obtained the week before the smoke exposure. Which of the following sets of changes is most likely to be observed?",
       "choices": [
         {
           "label": "A",
@@ -2470,6 +2411,15 @@ window.EXAM_DATA = {
         },
         {
           "label": "C",
+          "text": "↑ / ↓ / ↑",
+          "cells": [
+            "↑",
+            "↓",
+            "↑"
+          ]
+        },
+        {
+          "label": "D",
           "text": "↑ / ↓ / ↓",
           "cells": [
             "↑",
@@ -2478,7 +2428,7 @@ window.EXAM_DATA = {
           ]
         },
         {
-          "label": "D",
+          "label": "E",
           "text": "↓ / ↑ / ↑",
           "cells": [
             "↓",
@@ -2487,7 +2437,16 @@ window.EXAM_DATA = {
           ]
         },
         {
-          "label": "E",
+          "label": "F",
+          "text": "↓ / ↑ / ↓",
+          "cells": [
+            "↓",
+            "↑",
+            "↓"
+          ]
+        },
+        {
+          "label": "G",
           "text": "↓ / ↓ / ↑",
           "cells": [
             "↓",
@@ -2496,7 +2455,7 @@ window.EXAM_DATA = {
           ]
         },
         {
-          "label": "F",
+          "label": "H",
           "text": "↓ / ↓ / ↓",
           "cells": [
             "↓",
@@ -2505,1771 +2464,891 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "choiceHeadings": [
-        "Mucus Production and Secretion",
-        "Activity of Airway Cilia",
-        "Alveolar Macrophage Function"
+      "source": {
+        "src": "assets/source054.webp",
+        "alt": "Original question 54"
+      }
+    },
+    {
+      "id": 55,
+      "stem": "A 10-month-old boy is brought to the office by his parents for a well-child examination. His parents say they are concerned because people have told them his head seems too large for his body. He eats a variety of table foods and is able to feed himself soft foods with his hands. He drinks approximately 16 oz of breast milk by bottle daily and is breast-fed nightly. He crawls and takes steps holding onto his parents' hands. He babbles and laughs. Medical history is unremarkable and he receives no medications. The patient's growth charts are shown. Vital signs are within normal limits. Physical examination discloses no abnormalities. Which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 10-month-old boy is brought to the office by his parents for a well-child examination. His parents say they are concerned because people have told them his head seems too large for his body. He eats a variety of table foods and is able to feed himself soft foods with his hands. He drinks approximately 16 oz of breast milk by bottle daily and is breast-fed nightly. He crawls and takes steps holding onto his parents' hands. He babbles and laughs. Medical history is unremarkable and he receives no medications. The patient's growth charts are shown. Vital signs are within normal limits. Physical examination discloses no abnormalities. Which of the following is the most appropriate next step in management?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure055.webp",
+          "alt": "Exhibit for question 55"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure055.webp",
+          "alt": "Exhibit for question 55"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Measure the parents' head circumferences"
+        },
+        {
+          "label": "B",
+          "text": "Obtain cranial ultrasonography"
+        },
+        {
+          "label": "C",
+          "text": "Obtain lumbar puncture to measure opening pressure"
+        },
+        {
+          "label": "D",
+          "text": "Obtain MRI of the brain"
+        },
+        {
+          "label": "E",
+          "text": "Report to child protective services"
+        }
       ],
       "source": {
-        "src": "assets/source060.png",
-        "alt": "Source question, section 2, item 10"
+        "src": "assets/source055.webp",
+        "alt": "Original question 55"
+      }
+    },
+    {
+      "id": 56,
+      "stem": "A 60-year-old woman comes to the ambulatory surgical center to undergo a cardiac ablation. She has a history of six episodes of paroxysmal atrial fibrillation in the past 4 years. She has had four prior successful electrical cardioversions and spontaneously converted twice. Her only medication is rivaroxaban daily, which was prescribed 1 month ago. She is 160 cm (5 ft 3 in) tall and weighs 46 kg (101 lb); BMI is 18 kg/m². Temperature is 37.0°C (98.6°F), pulse is 72/min and regular, respirations are 14/min, and blood pressure is 110/75 mm Hg. Physical examination shows no abnormalities. It is most appropriate for this patient to undergo a transesophageal echocardiography prior to the ablation procedure for the detection of which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atrial thrombus"
+        },
+        {
+          "label": "B",
+          "text": "Cardiac ejection fraction"
+        },
+        {
+          "label": "C",
+          "text": "Pulmonary embolism"
+        },
+        {
+          "label": "D",
+          "text": "Size of the right and left atria"
+        },
+        {
+          "label": "E",
+          "text": "Valvular disease"
+        }
+      ],
+      "source": {
+        "src": "assets/source056.webp",
+        "alt": "Original question 56"
+      }
+    },
+    {
+      "id": 57,
+      "stem": "A 54-year-old man comes to the office for a routine health maintenance examination. Medical history is remarkable for well-controlled hypertension. Medications are hydrochlorothiazide and lisinopril. The patient's wife died of breast cancer 2 years ago. During the past 9 months, he has had unprotected sexual intercourse with three female partners. Temperature is 37.6°C (99.7°F), pulse is 70/min, respirations are 16/min, and blood pressure is 128/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. Physical examination shows no abnormalities. HIV antibody/antigen testing is positive. CD4+ T-lymphocyte count is 800/mm³. Results of testing for hepatitis B, hepatitis C, and syphilis are negative. A PPD skin test shows 7 mm of induration at 48 hours. Chest x-ray shows no abnormalities. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Culture of sputum for tuberculosis"
+        },
+        {
+          "label": "B",
+          "text": "Interferon-gamma release assay"
+        },
+        {
+          "label": "C",
+          "text": "Isoniazid therapy"
+        },
+        {
+          "label": "D",
+          "text": "Repeat PPD skin test in 3 months"
+        },
+        {
+          "label": "E",
+          "text": "Repeat PPD skin test in 1 year"
+        }
+      ],
+      "source": {
+        "src": "assets/source057.webp",
+        "alt": "Original question 57"
+      }
+    },
+    {
+      "id": 58,
+      "stem": "A 1-month-old boy is brought to the physician by his 17-year-old mother for a well-child examination. He is at the 30th percentile for length and 25th percentile for weight. During the examination, his mother reports that she is feeling stressed by the demands of motherhood. She and her son are living with her parents, and she does not get along well with them. She also notes that she is becoming increasingly irritable with her son whom she frequently finds difficult to soothe. She is breast-feeding but finds the process difficult and frustrating. She says that she is not depressed but has feelings of sadness and inadequacy. She still takes pleasure in activities she typically enjoys. She has not had suicidal ideation. Her sleep is disrupted by her newborn at night, but she is learning to nap when her baby sleeps. Observation of the mother-newborn dyad shows difficulty with reading the newborn's cues. The mother appears distracted during an attempt to feed her son. Which of the following is the most appropriate recommendation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Discuss the importance of letting the baby cry at night"
+        },
+        {
+          "label": "B",
+          "text": "Switch the newborn to a cow milk-based formula"
+        },
+        {
+          "label": "C",
+          "text": "Recommend a teen-parent education and support program"
+        },
+        {
+          "label": "D",
+          "text": "Begin individual psychotherapy for the mother"
+        },
+        {
+          "label": "E",
+          "text": "Begin a trial of fluoxetine for the mother"
+        }
+      ],
+      "source": {
+        "src": "assets/source058.webp",
+        "alt": "Original question 58"
+      }
+    },
+    {
+      "id": 59,
+      "stem": "A 10-month-old girl is brought to the physician because of a 5-day history of a rash over the cheeks and diaper area that she constantly rubs. Her mother says that for the past 24 hours, her daughter has been unwilling to stand. She is afebrile and otherwise healthy. Her mother and 6-year-old brother have asthma. A photograph of the face is shown; a similar rash is noted over the diaper area. Which of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 10-month-old girl is brought to the physician because of a 5-day history of a rash over the cheeks and diaper area that she constantly rubs. Her mother says that for the past 24 hours, her daughter has been unwilling to stand. She is afebrile and otherwise healthy. Her mother and 6-year-old brother have asthma. A photograph of the face is shown; a similar rash is noted over the diaper area. Which of the following is the most likely diagnosis?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure059.webp",
+          "alt": "Exhibit for question 59"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure059.webp",
+          "alt": "Exhibit for question 59"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atopic dermatitis"
+        },
+        {
+          "label": "B",
+          "text": "Candidiasis"
+        },
+        {
+          "label": "C",
+          "text": "Food allergy"
+        },
+        {
+          "label": "D",
+          "text": "Tinea corporis"
+        },
+        {
+          "label": "E",
+          "text": "Toxic epidermal necrolysis"
+        }
+      ],
+      "source": {
+        "src": "assets/source059.webp",
+        "alt": "Original question 59"
+      }
+    },
+    {
+      "id": 60,
+      "stem": "A 72-year-old woman calls the clinic because of a 3-day history of frequent urination, urinary urgency, and pain with urination. She is currently visiting her daughter in a different state and has limited access to health care; she requests a prescription for antibiotics for a bladder infection be sent to a local pharmacy. The patient says that the only treatment that has improved her symptoms in the past is nitrofurantoin macrocrystals taken every 6 hours. The clinic nurse enters a prescription in the patient's electronic health record (EHR) for the physician to sign; the prescription includes the correct medication but incorrect dosing instructions. The physician does not notice the error and signs the prescription to be sent to the pharmacy. When the physician is notified of the error by the pharmacist, the physician realizes that the nurse had chosen dosing for a similar antibiotic, nitrofurantoin monohydrate/macrocrystals, which is dosed twice daily. Which of the following interventions is most likely to prevent this error from recurring?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Asking the nurse to disclose her role in the error at the next clinic meeting for staff training purposes"
+        },
+        {
+          "label": "B",
+          "text": "Autopopulating correct dosing instructions for this medication in the EHR"
+        },
+        {
+          "label": "C",
+          "text": "Creating a policy requiring this medication be phoned into the pharmacy rather than entered into the EHR"
+        },
+        {
+          "label": "D",
+          "text": "Flagging all antibiotics in the EHR with an alert reminding practitioners to pause and review dosing instructions"
+        },
+        {
+          "label": "E",
+          "text": "Requiring the physician to undergo medication safety training"
+        }
+      ],
+      "source": {
+        "src": "assets/source060.webp",
+        "alt": "Original question 60"
       }
     },
     {
       "id": 61,
-      "section": 2,
-      "number": 11,
-      "stem": "A 16-year-old girl with cystic fibrosis is brought to the physician because of a 3-week history of generalized weakness, numbness and tingling of her arms and legs, and difficulty walking. She has not adhered to her medication regimen during the past 6 months. She appears alert and oriented. Her vital signs are within normal limits. Physical examination shows bilateral weakness and decreased deep tendon reflexes in the upper and lower extremities. She walks with an ataxic gait. The most likely cause of these findings is a deficiency of which of the following?",
+      "stem": "Item 1 of 2\n\nWhich of the following is the most appropriate next step in diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Item 1 of 2"
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is the most appropriate next step in diagnosis?"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Folic acid"
+          "text": "X-ray of the chest"
         },
         {
           "label": "B",
-          "text": "Vitamin A"
+          "text": "CT scan of the chest"
         },
         {
           "label": "C",
-          "text": "Vitamin B₆ (pyridoxine)"
+          "text": "Bone scan"
         },
         {
           "label": "D",
-          "text": "Vitamin D"
+          "text": "Bone marrow biopsy"
         },
         {
           "label": "E",
-          "text": "Vitamin E"
+          "text": "No further testing is indicated"
         }
       ],
       "source": {
-        "src": "assets/source061.png",
-        "alt": "Source question, section 2, item 11"
+        "src": "assets/source061.webp",
+        "alt": "Original question 61"
       }
     },
     {
       "id": 62,
-      "section": 2,
-      "number": 12,
-      "stem": "A 52-year-old man comes to the physician because of a 3-week history of increased thirst and urinary frequency; he has had a 4.5-kg (10-lb) weight loss during this period. He has hypertension and hyperlipidemia treated with pravastatin and metoprolol. He appears mildly ill. He is 180 cm (5 ft 11 in) tall and weighs 109 kg (240 lb); BMI is 34 kg/m². His pulse is 94/min, respirations are 16/min, and blood pressure is 130/80 mm Hg. Examination shows no other abnormalities. Which of the following is most likely to be increased in this patient?",
+      "stem": "Item 2 of 2\n\nA chest x-ray shows small bilateral basilar infiltrates. Treatment with supplemental oxygen, intravenous antibiotics, and intravenous fluids is begun. Three days later, the patient's shortness of breath is more severe. Pulse oximetry on 4 L/min of oxygen via nasal cannula shows an oxygen saturation of 94%. A chest x-ray shows increased infiltrates. Which of the following is the most appropriate next step in management?\n\nEnd of Set",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Item 2 of 2"
+        },
+        {
+          "type": "text",
+          "text": "A chest x-ray shows small bilateral basilar infiltrates. Treatment with supplemental oxygen, intravenous antibiotics, and intravenous fluids is begun. Three days later, the patient's shortness of breath is more severe. Pulse oximetry on 4 L/min of oxygen via nasal cannula shows an oxygen saturation of 94%. A chest x-ray shows increased infiltrates. Which of the following is the most appropriate next step in management?"
+        },
+        {
+          "type": "text",
+          "text": "End of Set"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Fasting serum glucose concentration"
+          "text": "Noninvasive positive pressure ventilation"
         },
         {
           "label": "B",
-          "text": "Glycogen synthesis in muscle"
+          "text": "Exchange transfusion"
         },
         {
           "label": "C",
-          "text": "Insulin-mediated glucose disposal rate"
+          "text": "Heparin therapy"
         },
         {
           "label": "D",
-          "text": "Serum calcium concentration"
+          "text": "Hydroxyurea therapy"
         },
         {
           "label": "E",
-          "text": "Serum HDL-cholesterol concentration"
+          "text": "Plasmapheresis"
         },
         {
           "label": "F",
-          "text": "Urine sodium concentration"
+          "text": "Intubation and mechanical ventilation"
         }
       ],
       "source": {
-        "src": "assets/source062.png",
-        "alt": "Source question, section 2, item 12"
+        "src": "assets/source062.webp",
+        "alt": "Original question 62"
       }
     },
     {
       "id": 63,
-      "section": 2,
-      "number": 13,
-      "stem": "A 67-year-old woman comes to the physician for a health maintenance examination. Her brother and mother have a history of colon cancer. The physician recommends colonoscopy, but the patient says that she would prefer only for her stool to be tested for blood. The physician explains that testing the stool for occult blood is not appropriate in this case. The physician is most likely concerned about which of the following regarding this test?",
+      "stem": "A 17-year-old patient, gravida 1, para 0, aborta 1, is brought to the emergency department because of progressive vaginal bleeding and severe low abdominal pain since pregnancy ended in spontaneous abortion at 14 weeks' gestation at home 2 hours ago. Pregnancy previously had been uncomplicated. She has hypothyroidism and takes levothyroxine and a prenatal vitamin. Temperature is 37.0°C (98.6°F), pulse is 100/min, respirations are 14/min, and blood pressure is 90/50 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 96%. She appears to be in mild distress. Pelvic examination shows a dilated cervix and active bleeding from the cervical os. Intravenous administration of fluids and morphine is begun, and laboratory studies are ordered. In addition to pelvic ultrasonography, which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "Low sensitivity"
+          "text": "Bedside manual exploration of the uterus"
         },
         {
           "label": "B",
-          "text": "Low specificity"
+          "text": "Dilatation and curettage"
         },
         {
           "label": "C",
-          "text": "Potential for a false-positive result"
+          "text": "Rectal administration of misoprostol"
         },
         {
           "label": "D",
-          "text": "Uncertain negative predictive value"
+          "text": "Transfusion of packed red blood cells"
         },
         {
           "label": "E",
-          "text": "Uncertain positive predictive value"
+          "text": "Observation only"
         }
       ],
       "source": {
-        "src": "assets/source063.png",
-        "alt": "Source question, section 2, item 13"
+        "src": "assets/source063.webp",
+        "alt": "Original question 63"
       }
     },
     {
       "id": 64,
-      "section": 2,
-      "number": 14,
-      "stem": "A 5-year-old boy with mental retardation is grossly obese and has facial features of Prader-Willi syndrome (PWS). Karyotyping and fluorescent in situ hybridization studies do not show deletion in the usual site on chromosome 15. Which of the following findings is most likely to confirm PWS in this child?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Deletion in the short arm of chromosome 15"
-        },
-        {
-          "label": "B",
-          "text": "Duplication within chromosome 15"
-        },
-        {
-          "label": "C",
-          "text": "Large trinucleotide repeat expansion in the PWS area of chromosome 15"
-        },
-        {
-          "label": "D",
-          "text": "Maternal origin of both chromosomes 15"
-        },
-        {
-          "label": "E",
-          "text": "Translocation in the short arm of chromosome 15"
-        }
-      ],
-      "source": {
-        "src": "assets/source064.png",
-        "alt": "Source question, section 2, item 14"
-      }
-    },
-    {
-      "id": 65,
-      "section": 2,
-      "number": 15,
-      "stem": "A 58-year-old African American man with congestive heart failure comes to the physician for a follow-up examination. Cardiac examination shows an S₃. Echocardiography shows a left ventricular ejection fraction of 30%. Treatment is initiated with hydralazine and isosorbide dinitrate. Which of the following medications is contraindicated in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Amiodarone"
-        },
-        {
-          "label": "B",
-          "text": "Diltiazem"
-        },
-        {
-          "label": "C",
-          "text": "Lisinopril"
-        },
-        {
-          "label": "D",
-          "text": "Metoprolol"
-        },
-        {
-          "label": "E",
-          "text": "Sildenafil"
-        }
-      ],
-      "source": {
-        "src": "assets/source065.png",
-        "alt": "Source question, section 2, item 15"
-      }
-    },
-    {
-      "id": 66,
-      "section": 2,
-      "number": 16,
-      "stem": "A 48-year old man is referred for evaluation of possible hypertension. On the basis of ten measurements, the patient's average diastolic blood pressure is 113 mm Hg, and the standard deviation is 8 mm Hg. If four rather than ten measurements of the mean blood pressure are made, which of the following is the expected impact on the size of the 95% confidence interval about the mean blood pressure?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Change, but the direction cannot be predicted"
-        },
-        {
-          "label": "B",
-          "text": "Decrease in width"
-        },
-        {
-          "label": "C",
-          "text": "Increase in width"
-        },
-        {
-          "label": "D",
-          "text": "Remain the same"
-        }
-      ],
-      "source": {
-        "src": "assets/source066.png",
-        "alt": "Source question, section 2, item 16"
-      }
-    },
-    {
-      "id": 67,
-      "section": 2,
-      "number": 17,
-      "stem": "A 56-year-old man is scheduled for physical therapy 3 days following a right shoulder operation. As part of a regimen to strengthen his right rotator cuff muscles, he begins therapy to strengthen the infraspinatus and teres minor muscles. Which of the following movements of the arm should this patient perform against resistance?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Abduction"
-        },
-        {
-          "label": "B",
-          "text": "Adduction"
-        },
-        {
-          "label": "C",
-          "text": "Extension"
-        },
-        {
-          "label": "D",
-          "text": "Lateral (external) rotation"
-        },
-        {
-          "label": "E",
-          "text": "Medial (internal) rotation"
-        }
-      ],
-      "source": {
-        "src": "assets/source067.png",
-        "alt": "Source question, section 2, item 17"
-      }
-    },
-    {
-      "id": 68,
-      "section": 2,
-      "number": 18,
-      "stem": "An 83-year-old man from Puerto Rico is admitted to the hospital because of abdominal pain and blood in his stool for 1 month. He has had an 11-kg (25-Ib) weight loss during this period. The patient speaks little English and is accompanied by his children and extended family. The physician wishes to evaluate the patient for possible colon cancer, including ordering a colonoscopy. The patient's family requests that he not be told any bad news and that they be allowed to make the decisions about his treatment. Which of the following is the most appropriate next step by the physician?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Have the family present when the diagnosis is shared with the patient, and allow them to participate in treatment planning"
-        },
-        {
-          "label": "B",
-          "text": "Inform the family that HIPAA requires that the patient receive this information and make his own decisions regarding his care"
-        },
-        {
-          "label": "C",
-          "text": "Refer the matter to the hospital's legal counsel to have a power of attorney appointed to a family member"
-        },
-        {
-          "label": "D",
-          "text": "Respect the wishes of the family and do not share the diagnosis or treatment plan with the patient"
-        },
-        {
-          "label": "E",
-          "text": "Use a Spanish-speaking interpreter to determine how much the patient wishes to know about diagnosis and treatment"
-        }
-      ],
-      "source": {
-        "src": "assets/source068.png",
-        "alt": "Source question, section 2, item 18"
-      }
-    },
-    {
-      "id": 69,
-      "section": 2,
-      "number": 19,
-      "stem": "A 30-year-old woman with Li-Fraumeni syndrome is found to have adenocarcinoma of the breast. Her family history includes osteosarcoma. Which of the following mechanisms most likely underlies this condition?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Activated proto-oncogenes"
-        },
-        {
-          "label": "B",
-          "text": "Defective detoxification enzymes"
-        },
-        {
-          "label": "C",
-          "text": "Defective DNA repair enzymes"
-        },
-        {
-          "label": "D",
-          "text": "Impaired regulation of apoptosis"
-        },
-        {
-          "label": "E",
-          "text": "Impaired signal transduction"
-        }
-      ],
-      "source": {
-        "src": "assets/source069.png",
-        "alt": "Source question, section 2, item 19"
-      }
-    },
-    {
-      "id": 70,
-      "section": 2,
-      "number": 20,
-      "stem": "A 66-year-old man has a surgical excision of a brain mass; a photomicrograph of excised tissue is shown. He has smoked 1 pack of cigarettes daily for the past 50 years. His blood pressure is 130/90 mm Hg. Laboratory studies show polycythemia, hypercalcemia, and microscopic hematuria. Immunostaining of the tissue is positive for epithelial membrane antigen and negative for carcinoembryonic antigen. Which of the following is the most likely site of the primary neoplasm?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Colon"
-        },
-        {
-          "label": "B",
-          "text": "Kidney"
-        },
-        {
-          "label": "C",
-          "text": "Liver"
-        },
-        {
-          "label": "D",
-          "text": "Lung"
-        },
-        {
-          "label": "E",
-          "text": "Lymph node"
-        },
-        {
-          "label": "F",
-          "text": "Prostate"
-        },
-        {
-          "label": "G",
-          "text": "Testis"
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure070.png",
-          "alt": "Photomicrograph of the excised tissue"
-        }
-      ],
+      "stem": "Patient Information\nAge: 68 years\nGender: M, self-identified\nRace/Ethnicity: unspecified\nSite of Care: intensive care unit (ICU)\n\nHistory\nReason for Visit/Chief Concern: \"I've been vomiting blood.\"\nHistory of Present Illness:\n• 8-hour history of abdominal discomfort, with six episodes of bright red emesis and two episodes of melena\n• reports weakness and light-headedness\nPast Medical History:\n• hypertension\n• hypercholesterolemia\n• gastroesophageal reflux disease\nMedications:\n• none\nAllergies:\n• no known drug allergies\nPsychosocial History:\n• drinks six beers weekly\n• does not smoke cigarettes or use other substances\n\nPhysical Examination\n\n• Appearance: fatigued; pale; awake and alert\n• Skin: pale; cool to touch; dry\n• HEENT: PERRL; no active bleeding from nares\n• Pulmonary: clear; no wheezing\n• Cardiac: tachycardic; no murmurs, rubs, or gallops\n• Abdominal: hyperactive bowel sounds; soft; nondistended; no masses noted\n• Extremities: no clubbing, cyanosis, or edema\n• Neurologic: responds appropriately to questions; no focal deficits\n\nDiagnostic Studies\n\nQuestion: The physicians responsible for the patient's care discuss the risks of transfusing the patient with packed red blood cells with him and his family. Following consent and administration of two units of packed RBCs, which of the following is the most likely complication of blood transfusion in this patient?",
       "blocks": [
         {
           "type": "text",
-          "text": "A 66-year-old man has a surgical excision of a brain mass; a photomicrograph of excised tissue is shown. He has smoked 1 pack of cigarettes daily for the past 50 years. His blood pressure is 130/90 mm Hg. Laboratory studies show polycythemia, hypercalcemia, and microscopic hematuria. Immunostaining of the tissue is positive for epithelial membrane antigen and negative for carcinoembryonic antigen. Which of the following is the most likely site of the primary neoplasm?"
+          "text": "Patient Information\nAge: 68 years\nGender: M, self-identified\nRace/Ethnicity: unspecified\nSite of Care: intensive care unit (ICU)"
         },
-        {
-          "type": "figure",
-          "src": "assets/figure070.png",
-          "alt": "Photomicrograph of the excised tissue"
-        }
-      ],
-      "source": {
-        "src": "assets/source070.png",
-        "alt": "Source question, section 2, item 20"
-      }
-    },
-    {
-      "id": 71,
-      "section": 2,
-      "number": 21,
-      "stem": "A 33-year-old man comes to the physician because of a 3-month history of muscle weakness and cramping. He says that the symptoms appear shortly after he begins exercising. Physical examination shows no abnormalities. Serum creatine kinase concentration is increased. After the forearm muscles are exercised, venous blood obtained from the antecubital vein shows that lactate concentrations do not increase compared with preexercise values. This patient most likely has a deficiency in the activity of which of the following enzymes in muscle?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Carnitine palmitoyltransferase-1"
-        },
-        {
-          "label": "B",
-          "text": "Fumarase"
-        },
-        {
-          "label": "C",
-          "text": "Glucose 6-phosphatase"
-        },
-        {
-          "label": "D",
-          "text": "Glycogen phosphorylase"
-        },
-        {
-          "label": "E",
-          "text": "Succinate dehydrogenase"
-        }
-      ],
-      "source": {
-        "src": "assets/source071.png",
-        "alt": "Source question, section 2, item 21"
-      }
-    },
-    {
-      "id": 72,
-      "section": 2,
-      "number": 22,
-      "stem": "A 29-year-old woman comes to the physician for advice on losing weight. She has been taking thyroxine for several months in an attempt to lose weight. She obtained the thyroxine from a friend who had a prescription. Her thyroid function is normal. Which of the following findings is most likely on histopathologic examination of the thyroid gland?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "C cell hypoplasia"
-        },
-        {
-          "label": "B",
-          "text": "Columnar metaplasia"
-        },
-        {
-          "label": "C",
-          "text": "Follicular atrophy"
-        },
-        {
-          "label": "D",
-          "text": "Glandular hypertrophy"
-        },
-        {
-          "label": "E",
-          "text": "Squamous metaplasia"
-        }
-      ],
-      "source": {
-        "src": "assets/source072.png",
-        "alt": "Source question, section 2, item 22"
-      }
-    },
-    {
-      "id": 73,
-      "section": 2,
-      "number": 23,
-      "stem": "A 70-year-old African American woman comes to the physician 1 day after the sudden onset of back pain. She has worked part time as a cashier for 30 years, and she has a low income. She has smoked one-half pack of cigarettes daily for 50 years and drinks three caffeinated beverages daily. Her vital signs are within normal limits. Physical examination shows tenderness to palpation over the spine in the low back. X-rays of the spine show a vertebral compression fracture of L3. Bone densitometry shows decreased bone mineral density. Which of the following is the greatest predisposing risk factor for this patient's condition?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Ethnicity"
-        },
-        {
-          "label": "B",
-          "text": "Gender"
-        },
-        {
-          "label": "C",
-          "text": "Occupation"
-        },
-        {
-          "label": "D",
-          "text": "Smoking"
-        },
-        {
-          "label": "E",
-          "text": "Socioeconomic status"
-        }
-      ],
-      "source": {
-        "src": "assets/source073.png",
-        "alt": "Source question, section 2, item 23"
-      }
-    },
-    {
-      "id": 74,
-      "section": 2,
-      "number": 24,
-      "stem": "A 31-year-old woman is diagnosed with invasive squamous cell carcinoma of the cervix. A biopsy specimen of the cervix shows that the tumor cells express human papillomavirus, type 16 antigens. Which of the following cell types most likely plays a role in recognizing and killing these virus-infected tumor cells?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Dendritic cells"
-        },
-        {
-          "label": "B",
-          "text": "Macrophages"
-        },
-        {
-          "label": "C",
-          "text": "Myeloid precursors"
-        },
-        {
-          "label": "D",
-          "text": "Plasma cells"
-        },
-        {
-          "label": "E",
-          "text": "Tlymphocytes"
-        }
-      ],
-      "source": {
-        "src": "assets/source074.png",
-        "alt": "Source question, section 2, item 24"
-      }
-    },
-    {
-      "id": 75,
-      "section": 2,
-      "number": 25,
-      "stem": "A 66-year-old man comes to the physician because of a 6-month history of decreased exercise tolerance and shortness of breath with exertion. His pulse is 92/min, respirations are 22/min, and blood pressure is 120/80 mm Hg. Auscultation of the chest shows bilateral basilar crackles. Cardiac examination shows an S₃ gallop. A grade 2/6 holosystolic murmur is heard best at the apex. The apical impulse is palpated at the anterior axillary line at the sixth intercostal space. Echocardiography shows left and right ventricular enlargement, with a global decrease in systolic function. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aortic valve stenosis"
-        },
-        {
-          "label": "B",
-          "text": "Coronary artery disease"
-        },
-        {
-          "label": "C",
-          "text": "Dilated cardiomyopathy"
-        },
-        {
-          "label": "D",
-          "text": "Hypertensive heart disease"
-        },
-        {
-          "label": "E",
-          "text": "Pericardial tamponade"
-        }
-      ],
-      "source": {
-        "src": "assets/source075.png",
-        "alt": "Source question, section 2, item 25"
-      }
-    },
-    {
-      "id": 76,
-      "section": 2,
-      "number": 26,
-      "stem": "A 57-year-old man comes to the physician because of a 6-month history of progressive constipation and a feeling of rectal fullness. Digital rectal examination shows no palpable lesion. Test of the stool for occult blood is positive. Colonoscopy shows a mass in the sigmoid colon. A biopsy specimen of the mass shows adenocarcinoma. Metastases from this mass will most likely spread via which of the following lymph nodes?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Inferior mesenteric"
-        },
-        {
-          "label": "B",
-          "text": "Internal iliac"
-        },
-        {
-          "label": "C",
-          "text": "Left colic"
-        },
-        {
-          "label": "D",
-          "text": "Pararectal"
-        },
-        {
-          "label": "E",
-          "text": "Superficial inguinal"
-        }
-      ],
-      "source": {
-        "src": "assets/source076.png",
-        "alt": "Source question, section 2, item 26"
-      }
-    },
-    {
-      "id": 77,
-      "section": 2,
-      "number": 27,
-      "stem": "A 35-year-old man comes to the physician because of a 3-year history of an enlarging nose, coarsening of his facial features, muscle weakness, and increased hand and foot size. Physical examination shows a large fleshy nose and prognathism. Serum studies show an increased insulin-like growth factor-I concentration. An MRI of the brain shows a pituitary adenoma. Morphologic analysis of a biopsy specimen of the tumor shows a densely granulated somatotroph adenoma. Further studies show that the Gαₛ subunit of G proteins in the tumor lack GTPase activity. The tumor cells in this patient most likely have an increased activity of which of the following enzymes?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Adenylyl cyclase"
-        },
-        {
-          "label": "B",
-          "text": "Guanylyl cyclase"
-        },
-        {
-          "label": "C",
-          "text": "Janus kinase"
-        },
-        {
-          "label": "D",
-          "text": "Phospholipase C"
-        },
-        {
-          "label": "E",
-          "text": "Tyrosine kinase"
-        }
-      ],
-      "source": {
-        "src": "assets/source077.png",
-        "alt": "Source question, section 2, item 27"
-      }
-    },
-    {
-      "id": 78,
-      "section": 2,
-      "number": 28,
-      "stem": "A 20-year-old woman who works as a secretary comes to the physician because of an 8-year history of intermittent headaches. They begin with flashing lights in her right visual field, followed 20 minutes later by a unilateral throbbing headache accompanied by nausea and vomiting. They occur around the time of her menses. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Cluster headache"
-        },
-        {
-          "label": "B",
-          "text": "Intracranial mass"
-        },
-        {
-          "label": "C",
-          "text": "Migraine"
-        },
-        {
-          "label": "D",
-          "text": "Tension-type headache"
-        }
-      ],
-      "source": {
-        "src": "assets/source078.png",
-        "alt": "Source question, section 2, item 28"
-      }
-    },
-    {
-      "id": 79,
-      "section": 2,
-      "number": 29,
-      "stem": "A 56-year-old woman has frequently burned herself while cooking over the past several months. Examination shows loss of pain and temperature sensation in both upper extremities and in a portion of her trunk from the clavicles to just below the nipples. Touch, vibratory sensation, and proprioception are normal. There is some wasting of the small muscles of her hands. Which of the following findings is most likely on MRI of the head and spine?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Dilated third ventricle causing damage to both sides of the thalamus"
-        },
-        {
-          "label": "B",
-          "text": "Edema in the postcentral gyri on both sides secondary to multiple strokes"
-        },
-        {
-          "label": "C",
-          "text": "Sclerotic plaques bilaterally in the anterolateral white matter of the spinal cord"
-        },
-        {
-          "label": "D",
-          "text": "Syrinx of the central region of the spinal cord from C-4 to T-5"
-        },
-        {
-          "label": "E",
-          "text": "Tumors compressing the lateral funiculi of the spinal cord at C-4"
-        }
-      ],
-      "source": {
-        "src": "assets/source079.png",
-        "alt": "Source question, section 2, item 29"
-      }
-    },
-    {
-      "id": 80,
-      "section": 2,
-      "number": 30,
-      "stem": "A 28-year-old woman comes to the physician because of a 1-week history of fever and chills. She also has had a 4.5-kg (10-lb) weight loss during this period. She has a 5-year history of chronic sinusitis and has undergone multiple operations for sinus obstruction. She appears mildly distressed. She is 165 cm (5 ft 5 in) tall and weighs 50 kg (110 lb); BMI is 18 kg/m². Her temperature is 39°C (102.2°F). Physical examination shows markedly diminished nasal septa. A chest x-ray shows multiple pulmonary nodules. Serologic studies show the presence of antibodies against proteinase 3. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Goodpasture syndrome"
-        },
-        {
-          "label": "B",
-          "text": "Nasopharyngeal cancer"
-        },
-        {
-          "label": "C",
-          "text": "Rheumatoid arthritis"
-        },
-        {
-          "label": "D",
-          "text": "Systemic lupus erythematosus"
-        },
-        {
-          "label": "E",
-          "text": "Wegener granulomatosis"
-        }
-      ],
-      "source": {
-        "src": "assets/source080.png",
-        "alt": "Source question, section 2, item 30"
-      }
-    },
-    {
-      "id": 81,
-      "section": 2,
-      "number": 31,
-      "stem": "A 1400-g (3-lb 2-oz) female newborn is delivered to a 33-year-old primigravid woman at 37 weeks' gestation. Apgar scores are 6 and 8 at 1 and 5 minutes, respectively. Cardiac examination shows a rough, grade 2/6, continuous, machine-like murmur along the left sternal border, as well as increased precordial activity and bounding peripheral pulses. The most appropriate treatment will inhibit the activity of which of the following enzymes in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Angiotensin-converting enzyme"
-        },
-        {
-          "label": "B",
-          "text": "Cyclooxygenase"
-        },
-        {
-          "label": "C",
-          "text": "Guanylyl cyclase"
-        },
-        {
-          "label": "D",
-          "text": "Nitric oxide synthase"
-        },
-        {
-          "label": "E",
-          "text": "Phospholipase A₂"
-        }
-      ],
-      "source": {
-        "src": "assets/source081.png",
-        "alt": "Source question, section 2, item 31"
-      }
-    },
-    {
-      "id": 82,
-      "section": 2,
-      "number": 32,
-      "stem": "An 85-year-old woman is diagnosed with a fracture of the right femur and begins treatment with morphine by patient-controlled analgesic pump. Three days later, her respirations are 6/min. Physical examination shows pinpoint pupils. Her serum creatinine concentration is 1.8 mg/dL. Which of the following best explains this patient's clinical deterioration after the initiation of morphine therapy?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Chronic dosing of morphine decreases its bioavailability"
-        },
-        {
-          "label": "B",
-          "text": "Morphine bioavailability increases with chronic dosing"
-        },
-        {
-          "label": "C",
-          "text": "Morphine downregulates µ-opioid receptors with chronic dosing"
-        },
-        {
-          "label": "D",
-          "text": "Morphine inhibits its own metabolism"
-        },
-        {
-          "label": "E",
-          "text": "Morphine is metabolized to active metabolites that accumulate"
-        }
-      ],
-      "source": {
-        "src": "assets/source082.png",
-        "alt": "Source question, section 2, item 32"
-      }
-    },
-    {
-      "id": 83,
-      "section": 2,
-      "number": 33,
-      "stem": "A male newborn delivered at 28 weeks' gestation is tachypneic and hypoxemic. Which of the following altered structure changes in the type II pneumocytes is the most likely cause of this patient's condition?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Abundant rough endoplasmic reticulum"
-        },
-        {
-          "label": "B",
-          "text": "Decreased numbers of lamellar bodies"
-        },
-        {
-          "label": "C",
-          "text": "Distinct junctional complexes with adjacent type I pneumocytes"
-        },
-        {
-          "label": "D",
-          "text": "Numerous microvilli"
-        },
-        {
-          "label": "E",
-          "text": "Reticular fibers"
-        }
-      ],
-      "source": {
-        "src": "assets/source083.png",
-        "alt": "Source question, section 2, item 33"
-      }
-    },
-    {
-      "id": 84,
-      "section": 2,
-      "number": 34,
-      "stem": "A 35-year-old woman comes to the physician because of intermittent sharp chest pain that develops suddenly, is sometimes exacerbated by deep breathing, and can be decreased by leaning forward. She has a 2-month history of pain and swelling in her hands and knees accompanied by morning stiffness that usually lasts 1 hour. Vital signs are normal. Pulsus paradoxus is less than 10mm Hg. Auscultation of the chest shows a harsh scratchy sound that is present in both systole and diastole. There is warmth, swelling, and tenderness of the metacarpophalangeal joints and knees. Which of the following is most likely responsible for the chest pain in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Costochondritis"
-        },
-        {
-          "label": "B",
-          "text": "Ischemic heart disease"
-        },
-        {
-          "label": "C",
-          "text": "Mitral valve prolapse"
-        },
-        {
-          "label": "D",
-          "text": "Pericarditis"
-        },
-        {
-          "label": "E",
-          "text": "Pulmonary fibrosis"
-        }
-      ],
-      "source": {
-        "src": "assets/source084.png",
-        "alt": "Source question, section 2, item 34"
-      }
-    },
-    {
-      "id": 85,
-      "section": 2,
-      "number": 35,
-      "stem": "A 36-year-old man comes to the physician because of a 2-hour history of pain and swelling of his right calf. He has had no shortness of breath or chest pain. He completed an 18-hour airplane trip 4 hours ago. Noninvasive vascular studies show an occlusion of the right femoral vein. The most appropriate immediate therapy includes a drug with which of the following mechanisms of action?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Activation of antithrombin III"
-        },
-        {
-          "label": "B",
-          "text": "Activation of cyclooxygenase"
-        },
-        {
-          "label": "C",
-          "text": "Activation of ferrochelatase"
-        },
-        {
-          "label": "D",
-          "text": "Inhibition of glycoprotein IIb/IIIa-receptor expression"
-        },
-        {
-          "label": "E",
-          "text": "Inhibition of vitamin K reductase"
-        }
-      ],
-      "source": {
-        "src": "assets/source085.png",
-        "alt": "Source question, section 2, item 35"
-      }
-    },
-    {
-      "id": 86,
-      "section": 2,
-      "number": 36,
-      "stem": "During an experimental study of oxygen consumption in the kidney, experimental animals are ventilated with 100% nitrogen. Cells from which of the following areas of the kidney are most likely to show the first signs of anoxic injury?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Bowman capsule"
-        },
-        {
-          "label": "B",
-          "text": "Distal convoluted tubule"
-        },
-        {
-          "label": "C",
-          "text": "Efferent arteriole"
-        },
-        {
-          "label": "D",
-          "text": "Glomerulus"
-        },
-        {
-          "label": "E",
-          "text": "Proximal tubule"
-        }
-      ],
-      "source": {
-        "src": "assets/source086.png",
-        "alt": "Source question, section 2, item 36"
-      }
-    },
-    {
-      "id": 87,
-      "section": 2,
-      "number": 37,
-      "stem": "A 38-year-old woman undergoes laparoscopic cholecystectomy with general anesthesia. After she awakens postoperatively, she is nauseated and vomits three times in 20 minutes. Which of the following is the most appropriate treatment for the nausea and vomiting in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Diphenhydramine"
-        },
-        {
-          "label": "B",
-          "text": "Dronabinol"
-        },
-        {
-          "label": "C",
-          "text": "Loperamide"
-        },
-        {
-          "label": "D",
-          "text": "Ondansetron"
-        },
-        {
-          "label": "E",
-          "text": "Scopolamine"
-        }
-      ],
-      "source": {
-        "src": "assets/source087.png",
-        "alt": "Source question, section 2, item 37"
-      }
-    },
-    {
-      "id": 88,
-      "section": 2,
-      "number": 38,
-      "stem": "A healthy 24-year-old woman participates in a study to determine the role of ghrelin in appetite. She is given free access to food during the study. The graph shows plasma concentrations of ghrelin in the woman during the study period. Which of the following labeled points on the curve most likely represents the consumption of a meal?",
-      "choices": [
-        {
-          "label": "A",
-          "text": ""
-        },
-        {
-          "label": "B",
-          "text": ""
-        },
-        {
-          "label": "C",
-          "text": ""
-        },
-        {
-          "label": "D",
-          "text": ""
-        },
-        {
-          "label": "E",
-          "text": ""
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure088.png",
-          "alt": "Graph of plasma ghrelin concentration over time with points labeled A through E"
-        }
-      ],
-      "blocks": [
         {
           "type": "text",
-          "text": "A healthy 24-year-old woman participates in a study to determine the role of ghrelin in appetite. She is given free access to food during the study. The graph shows plasma concentrations of ghrelin in the woman during the study period. Which of the following labeled points on the curve most likely represents the consumption of a meal?"
+          "text": "History\nReason for Visit/Chief Concern: \"I've been vomiting blood.\"\nHistory of Present Illness:\n• 8-hour history of abdominal discomfort, with six episodes of bright red emesis and two episodes of melena\n• reports weakness and light-headedness\nPast Medical History:\n• hypertension\n• hypercholesterolemia\n• gastroesophageal reflux disease\nMedications:\n• none\nAllergies:\n• no known drug allergies\nPsychosocial History:\n• drinks six beers weekly\n• does not smoke cigarettes or use other substances"
         },
-        {
-          "type": "figure",
-          "src": "assets/figure088.png",
-          "alt": "Graph of plasma ghrelin concentration over time with points labeled A through E"
-        }
-      ],
-      "source": {
-        "src": "assets/source088.png",
-        "alt": "Source question, section 2, item 38"
-      }
-    },
-    {
-      "id": 89,
-      "section": 2,
-      "number": 39,
-      "stem": "A 21-year-old woman comes to the physician because of a 2-week history of blood-tinged vomiting. She has a 2-year history of self-induced vomiting at least three times weekly after gorging on food. She is 160 cm (5 ft 3 in) tall and weighs 62 kg (137 lb); BMI is 24 kg/m². In addition to cognitive behavioral therapy, administration of which of the following drugs is the most appropriate treatment for this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Fluoxetine"
-        },
-        {
-          "label": "B",
-          "text": "Haloperidol"
-        },
-        {
-          "label": "C",
-          "text": "Lorazepam"
-        },
-        {
-          "label": "D",
-          "text": "Medroxyprogesterone acetate"
-        },
-        {
-          "label": "E",
-          "text": "Sibutramine"
-        }
-      ],
-      "source": {
-        "src": "assets/source089.png",
-        "alt": "Source question, section 2, item 39"
-      }
-    },
-    {
-      "id": 90,
-      "section": 2,
-      "number": 40,
-      "stem": "A 53-year-old man is brought to the emergency department 1 hour after the sudden onset of right-sided weakness. Neurologic examination shows a right perioral droop. Muscle strength is 4/5 on the right. Babinski sign is present on the right. A CT scan of the head shows no abnormalities. One week later, a repeat CT scan shows a small area of hypodensity involving the left internal capsule consistent with loss of tissue. Which of the following cell types is most likely to have cleared necrotic tissue in this area?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Astrocytes"
-        },
-        {
-          "label": "B",
-          "text": "Microglial cells"
-        },
-        {
-          "label": "C",
-          "text": "Neurons"
-        },
-        {
-          "label": "D",
-          "text": "Oligodendrocytes"
-        },
-        {
-          "label": "E",
-          "text": "Satellite cells"
-        }
-      ],
-      "source": {
-        "src": "assets/source090.png",
-        "alt": "Source question, section 2, item 40"
-      }
-    },
-    {
-      "id": 91,
-      "section": 2,
-      "number": 41,
-      "stem": "A 60-year-old man comes to the physician for a routine health maintenance examination. A systolic murmur is heard, which is loudest at the point indicated by the X on the diagram shown. Which of the following cardiac abnormalities is the most likely cause of the murmur in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aortic valve regurgitation"
-        },
-        {
-          "label": "B",
-          "text": "Aortic valve stenosis"
-        },
-        {
-          "label": "C",
-          "text": "Mitral valve regurgitation"
-        },
-        {
-          "label": "D",
-          "text": "Mitral valve stenosis"
-        },
-        {
-          "label": "E",
-          "text": "Pulmonic valve regurgitation"
-        },
-        {
-          "label": "F",
-          "text": "Pulmonic valve stenosis"
-        },
-        {
-          "label": "G",
-          "text": "Tricuspid valve regurgitation"
-        },
-        {
-          "label": "H",
-          "text": "Tricuspid valve stenosis"
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure091.png",
-          "alt": "Diagram with the point in question indicated by X"
-        }
-      ],
-      "blocks": [
         {
           "type": "text",
-          "text": "A 60-year-old man comes to the physician for a routine health maintenance examination. A systolic murmur is heard, which is loudest at the point indicated by the X on the diagram shown. Which of the following cardiac abnormalities is the most likely cause of the murmur in this patient?"
-        },
-        {
-          "type": "figure",
-          "src": "assets/figure091.png",
-          "alt": "Diagram with the point in question indicated by X"
-        }
-      ],
-      "source": {
-        "src": "assets/source091.png",
-        "alt": "Source question, section 2, item 41"
-      }
-    },
-    {
-      "id": 92,
-      "section": 2,
-      "number": 42,
-      "stem": "A 48-year-old woman comes to the physician because of a 6-month history of irregular menstrual periods and hot flashes. Her last menstrual period was 35 days ago, and she had scant blood flow. Menses had previously occurred at regular 28-day intervals. Physical examination shows mild thinning of the vaginal tissue. Laboratory studies are most likely to show which of the following serum concentrations in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Decreased adrenocorticotropic hormone"
-        },
-        {
-          "label": "B",
-          "text": "Decreased luteinizing hormone"
-        },
-        {
-          "label": "C",
-          "text": "Decreased thyroid-stimulating hormone"
-        },
-        {
-          "label": "D",
-          "text": "Increased follicle-stimulating hormone"
-        },
-        {
-          "label": "E",
-          "text": "Increased prolactin"
-        }
-      ],
-      "source": {
-        "src": "assets/source092.png",
-        "alt": "Source question, section 2, item 42"
-      }
-    },
-    {
-      "id": 93,
-      "section": 2,
-      "number": 43,
-      "stem": "A 38-year-old woman comes to the physician for a pre-employment examination. She has no history of serious illness. She takes no medications. Her vital signs are normal. Physical examination shows no abnormalities. Laboratory studies show:\n\nWhich of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aplastic anemia"
-        },
-        {
-          "label": "B",
-          "text": "Iron deficiency anemia"
-        },
-        {
-          "label": "C",
-          "text": "Sickle cell disease"
-        },
-        {
-          "label": "D",
-          "text": "β-Thalassemia minor"
-        },
-        {
-          "label": "E",
-          "text": "Vitamin B₁₂ (cobalamin) deficiency"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 38-year-old woman comes to the physician for a pre-employment examination. She has no history of serious illness. She takes no medications. Her vital signs are normal. Physical examination shows no abnormalities. Laboratory studies show:"
+          "text": "Physical Examination"
         },
         {
           "type": "table",
+          "headerRows": 1,
           "rows": [
             [
-              "Hemoglobin",
-              "8.2 g/dL"
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
             ],
             [
-              "Hematocrit",
-              "25%"
-            ],
-            [
-              "Mean corpuscular volume",
-              "69 µm³"
-            ],
-            [
-              "Leukocyte count",
-              "5900/mm³"
-            ],
-            [
-              "Reticulocyte count",
-              "0.8% of red cells"
-            ],
-            [
-              "Platelet count",
-              "350,000/mm³"
+              "37.0°C\n(98.6°F)",
+              "105/min",
+              "16/min",
+              "92/36 mm Hg",
+              "99%\non RA",
+              "178 cm\n(5 ft 10 in)",
+              "82 kg\n(180 lb)",
+              "26 kg/m²"
             ]
           ]
         },
         {
           "type": "text",
-          "text": "Which of the following is the most likely diagnosis?"
-        }
-      ],
-      "source": {
-        "src": "assets/source093.png",
-        "alt": "Source question, section 2, item 43"
-      }
-    },
-    {
-      "id": 94,
-      "section": 2,
-      "number": 44,
-      "stem": "A 1-year-old boy is brought to the physician for a well-child examination. The mother is concerned because her son's fine, pale hair has not changed color since birth. His eyes are blue. During ophthalmologic examination, the patient turns away from the flashlight and starts crying. Which of the following is the most likely cause of the pale skin color in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aberrant migration of neural crest cells"
-        },
-        {
-          "label": "B",
-          "text": "Decreased number of epidermal melanocytes"
-        },
-        {
-          "label": "C",
-          "text": "Immune destruction of melanocytes"
-        },
-        {
-          "label": "D",
-          "text": "Inability to produce melanin"
-        },
-        {
-          "label": "E",
-          "text": "Melanin dropout to the dermis"
-        }
-      ],
-      "source": {
-        "src": "assets/source094.png",
-        "alt": "Source question, section 2, item 44"
-      }
-    },
-    {
-      "id": 95,
-      "section": 2,
-      "number": 45,
-      "stem": "A 27-year-old man with acute myelocytic leukemia receives high-dose cyclophosphamide in preparation for hematopoietic stem cell transplantation. The administration of which of the following is most likely to decrease the toxicity from this chemotherapy regimen?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Acetylcysteine"
-        },
-        {
-          "label": "B",
-          "text": "Activated charcoal"
-        },
-        {
-          "label": "C",
-          "text": "Deferoxamine"
-        },
-        {
-          "label": "D",
-          "text": "Mesna"
-        },
-        {
-          "label": "E",
-          "text": "Sodium bicarbonate"
-        }
-      ],
-      "source": {
-        "src": "assets/source095.png",
-        "alt": "Source question, section 2, item 45"
-      }
-    },
-    {
-      "id": 96,
-      "section": 2,
-      "number": 46,
-      "stem": "A 30-year-old man develops hemoptysis, dyspnea, weakness, and hematuria. Bronchoscopy shows diffuse pulmonary hemorrhages bilaterally. A renal biopsy shows focal glomerular necrosis with crescent formation and linear deposition of IgG and C3 in glomerular capillary loops. Which of the following pathogenic mechanisms is most likely responsible for his disease?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Autoantibodies against host cell basement membranes"
-        },
-        {
-          "label": "B",
-          "text": "Deposition of immunoglobulin light chains and amyloid in endothelial cells"
-        },
-        {
-          "label": "C",
-          "text": "Glomerular and alveolar injury due to circulating immune complexes"
-        },
-        {
-          "label": "D",
-          "text": "Mutations in the genes encoding type IV collagen in the lung and kidney"
-        },
-        {
-          "label": "E",
-          "text": "Polyclonal activation of CD8+ T lymphocytes and natural killer cells"
-        }
-      ],
-      "source": {
-        "src": "assets/source096.png",
-        "alt": "Source question, section 2, item 46"
-      }
-    },
-    {
-      "id": 97,
-      "section": 2,
-      "number": 47,
-      "stem": "A 43-year-old man comes to the physician because of a 6-week history of sharp, stabbing pain on the left side of his face that occurs when he touches it. He first noticed the pain when shaving. Touching the face just lateral to the left nasal ala reproduces the pain. The nerve supplying this area of the face exits the skull through which of the following foramina?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Lacerum"
-        },
-        {
-          "label": "B",
-          "text": "Magnum"
-        },
-        {
-          "label": "C",
-          "text": "Ovale"
-        },
-        {
-          "label": "D",
-          "text": "Rotundum"
-        },
-        {
-          "label": "E",
-          "text": "Spinosum"
-        }
-      ],
-      "source": {
-        "src": "assets/source097.png",
-        "alt": "Source question, section 2, item 47"
-      }
-    },
-    {
-      "id": 98,
-      "section": 2,
-      "number": 48,
-      "stem": "A 56-year-old man with a palpable hard nodule on the prostate has an increased serum prostate-specific antigen concentration. A fine-needle biopsy specimen shows adenocarcinoma. The patient undergoes radical prostatectomy. Which of the following structures is at greatest risk for injury during removal of the prostate?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Dome of the bladder"
-        },
-        {
-          "label": "B",
-          "text": "Obturator nerves"
-        },
-        {
-          "label": "C",
-          "text": "Pelvic parasympathetic nerves"
-        },
-        {
-          "label": "D",
-          "text": "Penile urethra"
-        },
-        {
-          "label": "E",
-          "text": "Ureterovesical junction"
-        }
-      ],
-      "source": {
-        "src": "assets/source098.png",
-        "alt": "Source question, section 2, item 48"
-      }
-    },
-    {
-      "id": 99,
-      "section": 2,
-      "number": 49,
-      "stem": "Poliovirus mRNA lacks a 5′ m⁷G cap but is translated efficiently by cellular ribosomes. Which of the following additional structural features of poliovirus mRNA is the most likely cause of its ability to be translated in the absence of a cap?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Absence of a 3' untranslated region (UTR)"
-        },
-        {
-          "label": "B",
-          "text": "Absence of a 5'UTR"
-        },
-        {
-          "label": "C",
-          "text": "Absence of a poly(A) tail"
-        },
-        {
-          "label": "D",
-          "text": "Presence of an internal ribosome entry site"
-        },
-        {
-          "label": "E",
-          "text": "Very short open reading frame"
-        }
-      ],
-      "source": {
-        "src": "assets/source099.png",
-        "alt": "Source question, section 2, item 49"
-      }
-    },
-    {
-      "id": 100,
-      "section": 2,
-      "number": 50,
-      "stem": "A 50-year-old man comes to the physician because of a progressive bulge in his abdomen during the past 6 months. He has had no changes in bowel habits. Physical examination shows a midline hernia above the umbilicus that cannot be reduced by gently pushing on it. Operative repair of the hernia is initiated. Which of the following extracellular matrix components is required to increase the tensile strength of this patient's postoperative abdominal incision?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Collagen"
-        },
-        {
-          "label": "B",
-          "text": "Elastin"
-        },
-        {
-          "label": "C",
-          "text": "Fibronectin"
-        },
-        {
-          "label": "D",
-          "text": "Hyaluronan"
-        },
-        {
-          "label": "E",
-          "text": "Laminin"
-        }
-      ],
-      "source": {
-        "src": "assets/source100.png",
-        "alt": "Source question, section 2, item 50"
-      }
-    },
-    {
-      "id": 101,
-      "section": 3,
-      "number": 1,
-      "stem": "A 12-year-old girl is brought to the physician by her father because of progressive fatigue and generalized weakness during the past 5 months. Physical examination shows an erythematous, maculopapular rash over both elbows and proximal muscle weakness. She has difficulty lifting her upper extremities, but she can move her fingers with precision. She has trouble standing from a seated position. Serum studies show an increased creatine kinase activity; a serum antinuclear antibody assay is positive. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Dermatomyositis"
-        },
-        {
-          "label": "B",
-          "text": "Juvenile rheumatoid arthritis"
-        },
-        {
-          "label": "C",
-          "text": "Mucocutaneous lymph node (Kawasaki) syndrome"
-        },
-        {
-          "label": "D",
-          "text": "Muscular dystrophy"
-        },
-        {
-          "label": "E",
-          "text": "Systemic lupus erythematosus"
-        },
-        {
-          "label": "F",
-          "text": "Viral cardiomyopathy and failure"
-        }
-      ],
-      "source": {
-        "src": "assets/source101.png",
-        "alt": "Source question, section 3, item 1"
-      }
-    },
-    {
-      "id": 102,
-      "section": 3,
-      "number": 2,
-      "stem": "A 55-year-old woman develops a headache, temperatures to 40°C (104°F), a stiff neck, and confusion. Her spleen was removed due to injuries sustained in a motor vehicle collision 7 months ago. Which of the following organisms is most likely to be cultured from the patient's cerebrospinal fluid?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Borrelia burgdorferi"
-        },
-        {
-          "label": "B",
-          "text": "Cryptococcus neoformans"
-        },
-        {
-          "label": "C",
-          "text": "Haemophilus influenzae"
-        },
-        {
-          "label": "D",
-          "text": "Mycobacterium tuberculosis"
-        },
-        {
-          "label": "E",
-          "text": "Streptococcus pneumoniae"
-        }
-      ],
-      "source": {
-        "src": "assets/source102.png",
-        "alt": "Source question, section 3, item 2"
-      }
-    },
-    {
-      "id": 103,
-      "section": 3,
-      "number": 3,
-      "stem": "A 25-year-old man is brought to the emergency department because of a 2-hour history of nausea, vomiting, abdominal cramping, and difficulty passing flatus. Examination of the face shows the lesions in the photograph; similar lesions are seen on the fingers and toes. Laboratory studies show hypochromic microcytic anemia. Test of the stool for occult blood is positive. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Cowden disease"
-        },
-        {
-          "label": "B",
-          "text": "Gardner syndrome"
-        },
-        {
-          "label": "C",
-          "text": "Muir-Torre syndrome"
-        },
-        {
-          "label": "D",
-          "text": "Neurofibromatosis"
-        },
-        {
-          "label": "E",
-          "text": "Peutz-Jeghers syndrome"
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure103.png",
-          "alt": "Photograph of facial findings"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "figure",
-          "src": "assets/figure103.png",
-          "alt": "Photograph of facial findings"
+          "text": "• Appearance: fatigued; pale; awake and alert\n• Skin: pale; cool to touch; dry\n• HEENT: PERRL; no active bleeding from nares\n• Pulmonary: clear; no wheezing\n• Cardiac: tachycardic; no murmurs, rubs, or gallops\n• Abdominal: hyperactive bowel sounds; soft; nondistended; no masses noted\n• Extremities: no clubbing, cyanosis, or edema\n• Neurologic: responds appropriately to questions; no focal deficits"
         },
         {
           "type": "text",
-          "text": "A 25-year-old man is brought to the emergency department because of a 2-hour history of nausea, vomiting, abdominal cramping, and difficulty passing flatus. Examination of the face shows the lesions in the photograph; similar lesions are seen on the fingers and toes. Laboratory studies show hypochromic microcytic anemia. Test of the stool for occult blood is positive. Which of the following is the most likely diagnosis?"
+          "text": "Diagnostic Studies"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "142 mEq/L"
+            ],
+            [
+              "K⁺",
+              "4.0 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "104 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "26 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "14 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "0.8 mg/dL"
+            ],
+            [
+              "Glucose, nonfasting",
+              "129 mg/dL"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "20.3%"
+            ],
+            [
+              "Hemoglobin",
+              "6.2 g/dL"
+            ],
+            [
+              "WBC",
+              "10,800/mm³"
+            ],
+            [
+              "Platelet count",
+              "307,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Question: The physicians responsible for the patient's care discuss the risks of transfusing the patient with packed red blood cells with him and his family. Following consent and administration of two units of packed RBCs, which of the following is the most likely complication of blood transfusion in this patient?"
         }
       ],
-      "source": {
-        "src": "assets/source103.png",
-        "alt": "Source question, section 3, item 3"
-      }
-    },
-    {
-      "id": 104,
-      "section": 3,
-      "number": 4,
-      "stem": "A 20-year-old man is brought to the physician because of a 4-hour history of abdominal pain, nausea, and vomiting. He says that he had been drinking ethanol heavily all weekend, and he took three doses of acetaminophen within 2 hours after the onset of a severe headache Monday morning. This patient is at increased risk for liver injury because of which of the following actions of ethanol?",
       "choices": [
         {
           "label": "A",
-          "text": "Activation of IgE-mediated mast cell degranulation"
+          "text": "Febrile nonhemolytic transfusion reaction"
         },
         {
           "label": "B",
-          "text": "Decreased acetaminophen clearance via glucuronidation"
+          "text": "Graft-versus-host disease"
         },
         {
           "label": "C",
-          "text": "Increased bioavailability of acetaminophen"
+          "text": "Transfusion-associated acute lung injury"
         },
         {
           "label": "D",
-          "text": "Induction of cytochrome P450 enzymes that activate acetaminophen to a hepatotoxic metabolite"
+          "text": "Transfusion-associated circulatory overload"
         },
         {
           "label": "E",
-          "text": "Metabolic acidosis due to an increased NADH:NAD⁺ ratio"
+          "text": "Transfusion-associated sepsis"
         }
       ],
       "source": {
-        "src": "assets/source104.png",
-        "alt": "Source question, section 3, item 4"
+        "src": "assets/source064.webp",
+        "alt": "Original question 64"
       }
     },
     {
-      "id": 105,
-      "section": 3,
-      "number": 5,
-      "stem": "A 25-year-old woman comes to the physician because of a 6-month history of irregular menstrual periods and progressive acne. Menses have occurred at irregular 25- to 42-day intervals. She is 170 cm (5 ft 7 in) tall and weighs 100 kg (220 lb); BMI is 35 kg/m². Her voice is deep. Physical examination shows dark hair over the upper lip and chin, and open and closed comedones over the face, chest, and back. Serum studies are most likely to show which of the following in this patient?",
+      "id": 65,
+      "stem": "A 24-year-old nulligravid woman comes to the office because of a 6-month history of urinary urgency and moderate pain with urination and sexual intercourse. She has been avoiding intercourse with her partner during this time because of the pain. She has major depressive disorder and irritable bowel syndrome. Her only medication is bupropion. The patient has had no recent changes to her diet or bowel movements, except for occasional loose stools. She does not smoke cigarettes or drink alcoholic beverages. She is 174 cm (5 ft 7 in) tall and weighs 66 kg (145 lb); BMI is 23 kg/m². Pulse is 82/min, and blood pressure is 127/85 mm Hg. The abdomen is soft and nontender. Bladder palpation reproduces discomfort similar to her pain. There is no cervical motion tenderness or discharge. Urine β-hCG testing, urine culture, and sexually transmitted infection screening are negative. Cystoscopy shows punctate hemorrhages in the bladder mucosa. The patient has temporary pain relief after saline distention of the bladder. Biopsy specimen of the bladder shows granulation across the mucosa, lamina propria, and muscularis layers and prominent mast cells. Which of the following is the most likely diagnosis?",
       "choices": [
         {
           "label": "A",
-          "text": "Increased / increased / increased",
-          "cells": [
-            "Increased",
-            "increased",
-            "increased"
-          ]
+          "text": "Bladder carcinoma"
         },
         {
           "label": "B",
-          "text": "Increased / increased / decreased",
-          "cells": [
-            "Increased",
-            "increased",
-            "decreased"
-          ]
+          "text": "Bladder diverticulum"
         },
         {
           "label": "C",
-          "text": "Increased / decreased / increased",
-          "cells": [
-            "Increased",
-            "decreased",
-            "increased"
-          ]
+          "text": "Endometriosis"
         },
         {
           "label": "D",
-          "text": "Decreased / increased / increased",
-          "cells": [
-            "Decreased",
-            "increased",
-            "increased"
-          ]
+          "text": "Interstitial cystitis"
         },
         {
           "label": "E",
-          "text": "Decreased / increased / decreased",
-          "cells": [
-            "Decreased",
-            "increased",
-            "decreased"
-          ]
+          "text": "Vestibulodynia"
+        }
+      ],
+      "source": {
+        "src": "assets/source065.webp",
+        "alt": "Original question 65"
+      }
+    },
+    {
+      "id": 66,
+      "stem": "A 76-year-old man is admitted to the hospital for management of severe dehydration. He says he is \"fine\" and has not felt like drinking much water lately. He was hospitalized 3 months ago following a cerebral infarction, which resulted in left-sided weakness. At that time, he was discharged to the care of his daughter. At discharge, he weighed 84 kg (186 lb). He has hyperlipidemia, hypertension, and benign prostatic hyperplasia. His medications are atorvastatin, enalapril, finasteride, and aspirin. On questioning, he says his daughter is away most of the time and sometimes forgets to buy groceries. He last saw her 3 days ago. He says he would like to live with his son. Today, the patient is 178 cm (5 ft 10 in) tall and weighs 73 kg (162 lb); BMI is 23 kg/m². Pulse is 80/min, and blood pressure is 100/66 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. Examination shows decreased skin turgor. Muscle strength is 3/5 in the left extremities. On mental status examination, he describes his mood as \"fine\" and has a distant affect. There is no evidence of suicidal ideation. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Arrange for the patient to live with his son"
+        },
+        {
+          "label": "B",
+          "text": "Contact adult protective services"
+        },
+        {
+          "label": "C",
+          "text": "Discharge the patient to a nursing care facility"
+        },
+        {
+          "label": "D",
+          "text": "Request assistance from a home health agency"
+        },
+        {
+          "label": "E",
+          "text": "Talk with the patient's daughter about the care of her father"
+        }
+      ],
+      "source": {
+        "src": "assets/source066.webp",
+        "alt": "Original question 66"
+      }
+    },
+    {
+      "id": 67,
+      "stem": "A 32-year-old woman, gravida 2, para 2, comes to the office for a routine health maintenance examination. She feels well. She has no history of serious illness. Her only medication is a contraceptive ring, which she started 6 weeks ago. Her mother received the diagnosis of breast cancer 1 week ago at the age of 68 years, and her paternal aunt died of breast cancer at the age of 61 years. The patient does not smoke cigarettes. She is 168 cm (5 ft 6 in) tall and weighs 87 kg (191 lb); BMI is 31 kg/m². Blood pressure is 150/90 mm Hg. Examination shows no other abnormalities. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "β-Adrenergic blocking agent therapy"
+        },
+        {
+          "label": "B",
+          "text": "Aspirin therapy"
+        },
+        {
+          "label": "C",
+          "text": "Discontinuation of contraceptive ring"
+        },
+        {
+          "label": "D",
+          "text": "Genetic testing for BRCA1 and BRCA2 mutations"
+        },
+        {
+          "label": "E",
+          "text": "MRI of the breasts"
         },
         {
           "label": "F",
-          "text": "Decreased / decreased / decreased",
-          "cells": [
-            "Decreased",
-            "decreased",
-            "decreased"
+          "text": "Second breast examination in 6 months"
+        },
+        {
+          "label": "G",
+          "text": "Ultrasonography of the breasts"
+        }
+      ],
+      "source": {
+        "src": "assets/source067.webp",
+        "alt": "Original question 67"
+      }
+    },
+    {
+      "id": 68,
+      "stem": "A 65-year-old woman comes to the office because of a 3-month history of mild abdominal discomfort and bloating. She has not had vaginal bleeding. Medical history is unremarkable, and she does not use any medications or other substances. She is 165 cm (5 ft 4 in) tall and weighs 82 kg (181 lb); BMI is 30 kg/m². Vital signs are within normal limits. Physical examination discloses no abnormalities. Pelvic examination discloses a large right adnexal mass. Ultrasonography confirms the presence of a complex solid and cystic mass. Oophorectomy is done; resection results show a 10-cm cystic ovary with solid papillary excrescences composed of a highly atypical cellular proliferation with fibrovascular cores and epithelial tufting. There are also numerous nodules measuring up to 1 cm in diameter on the omentum. Recurrence of disease in this patient should be monitored periodically with which of the following serum concentration studies?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "CA 125"
+        },
+        {
+          "label": "B",
+          "text": "Carcinoembryonic antigen"
+        },
+        {
+          "label": "C",
+          "text": "α-Fetoprotein"
+        },
+        {
+          "label": "D",
+          "text": "β-hCG"
+        },
+        {
+          "label": "E",
+          "text": "Lactate dehydrogenase"
+        }
+      ],
+      "source": {
+        "src": "assets/source068.webp",
+        "alt": "Original question 68"
+      }
+    },
+    {
+      "id": 69,
+      "stem": "A 57-year-old woman comes to the physician because of a 1-week history of decreased vision in her right eye. Four months ago, she began topiramate therapy for seizure disorder. She has no other history of serious illness and takes no other medications. Examination of the right eye shows an injected conjunctiva and a steamy cornea. Dilated funduscopic examination is limited and shows a good red reflex. The left pupil is 4 mm and reactive to light; the right pupil is 4 mm and nonreactive to light. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chemical conjunctivitis"
+        },
+        {
+          "label": "B",
+          "text": "Endophthalmitis"
+        },
+        {
+          "label": "C",
+          "text": "Glaucoma"
+        },
+        {
+          "label": "D",
+          "text": "Retinal detachment"
+        },
+        {
+          "label": "E",
+          "text": "Uveitis"
+        }
+      ],
+      "source": {
+        "src": "assets/source069.webp",
+        "alt": "Original question 69"
+      }
+    },
+    {
+      "id": 70,
+      "stem": "Patient Information\nAge: 78 years\nGender: F, self-identified\nRace/Ethnicity: unspecified\nSite of Care: acute rehabilitation facility\n\nHistory\nReason for Admission/Chief Concern: day 5 of admission following surgical nailing of intertrochanteric fracture\nHistory of Present Illness:\n• sustained left intertrochanteric fracture in motor vehicle collision 10 days ago\n• underwent uncomplicated emergent left intramedullary nailing of the fracture\n• began physical therapy immediately after the procedure and has progressed well\n• admitted to the acute rehabilitation facility for strengthening and gait training\n• 5-day history of nausea, since admission to the facility\n• patient reports that she still \"feels weak\"\nPast Medical History:\n• hypertension\n• type 2 diabetes mellitus\n• gastroesophageal reflux disease\nMedications:\n• metformin\n• lisinopril\n• amlodipine\n• metoclopramide, prn for nausea\n• promethazine, prn for nausea\n• acetaminophen, prn for pain\n• furosemide, prn for edema\nAllergies:\n• no known drug allergies\n\nPhysical Examination\n\n• Appearance: uncomfortable; no acute distress\n• Pulmonary: unlabored breathing; clear to auscultation\n• Cardiac: regular rhythm; no murmurs\n• Abdominal: normoactive bowel sounds; soft, nontender to palpation\n• Extremities: grade 1+ bilateral lower extremity edema; no cyanosis\n• Neurologic: resting tremors on both distal upper extremities at a rate of 6 Hz\n\nDiagnostic Studies\n\nQuestion: Which of the following is the most likely complication of this patient's current condition?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 78 years\nGender: F, self-identified\nRace/Ethnicity: unspecified\nSite of Care: acute rehabilitation facility"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Admission/Chief Concern: day 5 of admission following surgical nailing of intertrochanteric fracture\nHistory of Present Illness:\n• sustained left intertrochanteric fracture in motor vehicle collision 10 days ago\n• underwent uncomplicated emergent left intramedullary nailing of the fracture\n• began physical therapy immediately after the procedure and has progressed well\n• admitted to the acute rehabilitation facility for strengthening and gait training\n• 5-day history of nausea, since admission to the facility\n• patient reports that she still \"feels weak\"\nPast Medical History:\n• hypertension\n• type 2 diabetes mellitus\n• gastroesophageal reflux disease\nMedications:\n• metformin\n• lisinopril\n• amlodipine\n• metoclopramide, prn for nausea\n• promethazine, prn for nausea\n• acetaminophen, prn for pain\n• furosemide, prn for edema\nAllergies:\n• no known drug allergies"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "36.7°C\n(98.0°F)",
+              "72/min",
+              "15/min",
+              "100/70 mm Hg",
+              "93%\non RA",
+              "173 cm\n(5 ft 8 in)",
+              "82 kg\n(180 lb)",
+              "27 kg/m²"
+            ]
           ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: uncomfortable; no acute distress\n• Pulmonary: unlabored breathing; clear to auscultation\n• Cardiac: regular rhythm; no murmurs\n• Abdominal: normoactive bowel sounds; soft, nontender to palpation\n• Extremities: grade 1+ bilateral lower extremity edema; no cyanosis\n• Neurologic: resting tremors on both distal upper extremities at a rate of 6 Hz"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "135 mEq/L"
+            ],
+            [
+              "K⁺",
+              "4.8 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "94 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "24 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "12 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "1.0 mg/dL"
+            ],
+            [
+              "Glucose, nonfasting",
+              "130 mg/dL"
+            ],
+            [
+              "Calcium",
+              "10.0 mg/dL"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "37%"
+            ],
+            [
+              "Hemoglobin",
+              "12.5 g/dL"
+            ],
+            [
+              "WBC",
+              "5500/mm³"
+            ],
+            [
+              "Neutrophils, segmented",
+              "64%"
+            ],
+            [
+              "Lymphocytes",
+              "36%"
+            ],
+            [
+              "Platelet count",
+              "300,000/mm³"
+            ],
+            [
+              "Hemoglobin A₁c",
+              "7.2%"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most likely complication of this patient's current condition?"
         }
       ],
-      "choiceHeadings": [
-        "Fasting Insulin",
-        "Testosterone",
-        "Luteinizing Hormone"
-      ],
-      "source": {
-        "src": "assets/source105.png",
-        "alt": "Source question, section 3, item 5"
-      }
-    },
-    {
-      "id": 106,
-      "section": 3,
-      "number": 6,
-      "stem": "A 54-year-old woman who works as a nurse comes to the physician for routine tuberculosis screening. A sample of her whole blood is incubated with a mixture of synthetic peptides representing two proteins of the suspected pathogen. Three days later, supernatant is collected for evaluation. Measurement of which of the following cytokine concentrations is most likely to indicate a positive result?",
       "choices": [
         {
           "label": "A",
-          "text": "Granulocyte-macrophage colony-stimulating factor"
+          "text": "Falls"
         },
         {
           "label": "B",
-          "text": "Interferon alpha"
+          "text": "Hypovolemic shock"
         },
         {
           "label": "C",
-          "text": "Interferon gamma"
+          "text": "Ischemic stroke"
         },
         {
           "label": "D",
-          "text": "Interleukin-4 (IL-4)"
+          "text": "Progression to dementia"
         },
         {
           "label": "E",
-          "text": "IL-10"
-        },
-        {
-          "label": "F",
-          "text": "Transforming growth factor-β"
+          "text": "Type 2 diabetes mellitus"
         }
       ],
       "source": {
-        "src": "assets/source106.png",
-        "alt": "Source question, section 3, item 6"
+        "src": "assets/source070.webp",
+        "alt": "Original question 70"
       }
     },
     {
-      "id": 107,
-      "section": 3,
-      "number": 7,
-      "stem": "A 12-year-old girl is brought to the physician for a follow-up examination. Three months ago, she sustained a complex fracture of the left tibia, which required cast immobilization. The cast is removed. Examination of the left calf shows that it is smaller than the right calf. Which of the following processes in this patient's myocytes is the most likely cause of these findings?",
+      "id": 71,
+      "stem": "A 3-year-old boy is brought to the office by his father because of a 2-month history of intermittently bloody stools. The father describes the stools as hard balls and says that there are often streaks of blood on the outside. The patient has a bowel movement every 1 to 2 days. He is fully toilet trained for urine but refuses to use the toilet to stool. During the past week, his appetite has decreased, and he has only been picking at foods. He eats the same meals as his family but does not like most vegetables. The only fruits he eats are bananas and grapes. He drinks 24 to 28 oz of low-fat cow milk daily. His father reports no changes to his urination. Medical history is unremarkable and he receives no medications. Vaccinations are up-to-date. He is 90 cm (2 ft 11 in; 10th percentile) tall and weighs 12.5 kg (27.5 lb; 10th percentile); BMI is 15.4 kg/m² (30th percentile). Temperature is 37.6°C (99.7°F), pulse is 120/min, respirations are 22/min, and blood pressure is 90/64 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Bowel sounds are normoactive. There is diffuse mild tenderness to palpation of the abdomen with no rebound tenderness or guarding. The remainder of the physical examination discloses no abnormalities. Which of the following is the most likely diagnosis?",
       "choices": [
         {
           "label": "A",
-          "text": "Anaerobic glycolysis"
+          "text": "Congenital megacolon (Hirschsprung disease)"
         },
         {
           "label": "B",
-          "text": "Fatty acid degradation"
+          "text": "Functional constipation"
         },
         {
           "label": "C",
-          "text": "Glycogenolysis"
+          "text": "Meckel diverticulum"
         },
         {
           "label": "D",
-          "text": "Oxidative phosphorylation"
+          "text": "Milk protein allergy"
         },
         {
           "label": "E",
-          "text": "Polyubiquitination"
+          "text": "Ulcerative colitis"
         }
       ],
       "source": {
-        "src": "assets/source107.png",
-        "alt": "Source question, section 3, item 7"
+        "src": "assets/source071.webp",
+        "alt": "Original question 71"
       }
     },
     {
-      "id": 108,
-      "section": 3,
-      "number": 8,
-      "stem": "A 15-year-old girl is brought to the emergency department 12 hours after she ingested an entire bottle (100 capsules) of vitamin D in a suicide attempt. The patient says that she is not in any pain. Physical examination shows no abnormalities. Laboratory studies are within the reference ranges. At a follow-up visit 1 month later, her serum calcium concentration is 10.4 mg/dL. Which of the following mechanisms is the most likely cause of the increased serum calcium concentration in this patient?",
-      "choices": [
+      "id": 72,
+      "stem": "A 47-year-old woman comes to the office because of a 3-day history of fever, fatigue, and loss of appetite. Five weeks ago, she underwent uncomplicated kidney transplant for end-stage kidney disease caused by type 2 diabetes mellitus. Her postoperative course had been uncomplicated and stable with her current immunosuppression therapy. Medical history is also remarkable for hypercholesterolemia and essential hypertension. Medications are insulin, prednisone, cyclosporine, mycophenolate mofetil, atorvastatin, and irbesartan. Temperature is 38.0°C (100.4°F), pulse is 100/min, respirations are 16/min, and blood pressure is 146/90 mm Hg. Abdominal examination shows a well-healing incision and tenderness to palpation over the right lower quadrant at the transplant site. There is 1+ pedal edema. Results of laboratory studies are shown:\n\nWhich of the following is the most likely explanation for these findings?",
+      "blocks": [
         {
-          "label": "A",
-          "text": "Decreased excretion of calcium from the gastrointestinal tract"
+          "type": "text",
+          "text": "A 47-year-old woman comes to the office because of a 3-day history of fever, fatigue, and loss of appetite. Five weeks ago, she underwent uncomplicated kidney transplant for end-stage kidney disease caused by type 2 diabetes mellitus. Her postoperative course had been uncomplicated and stable with her current immunosuppression therapy. Medical history is also remarkable for hypercholesterolemia and essential hypertension. Medications are insulin, prednisone, cyclosporine, mycophenolate mofetil, atorvastatin, and irbesartan. Temperature is 38.0°C (100.4°F), pulse is 100/min, respirations are 16/min, and blood pressure is 146/90 mm Hg. Abdominal examination shows a well-healing incision and tenderness to palpation over the right lower quadrant at the transplant site. There is 1+ pedal edema. Results of laboratory studies are shown:"
         },
         {
-          "label": "B",
-          "text": "Decreased osteoclast activity in bone"
+          "type": "table",
+          "rows": [
+            [
+              "Leukocyte count",
+              "4500/mm³"
+            ],
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "130 mEq/L"
+            ],
+            [
+              "K⁺",
+              "5.5 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "92 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "20 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "34 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "3.1 mg/dL"
+            ],
+            [
+              "Glucose",
+              "180 mg/dL"
+            ]
+          ]
         },
         {
-          "label": "C",
-          "text": "Increased absorption of calcium in the gastrointestinal tract"
-        },
-        {
-          "label": "D",
-          "text": "Increased 1-hydroxylase activity in the kidney"
-        },
-        {
-          "label": "E",
-          "text": "Increased osteoblast activity in bone"
+          "type": "text",
+          "text": "Which of the following is the most likely explanation for these findings?"
         }
       ],
-      "source": {
-        "src": "assets/source108.png",
-        "alt": "Source question, section 3, item 8"
-      }
-    },
-    {
-      "id": 109,
-      "section": 3,
-      "number": 9,
-      "stem": "A 6-month-old girl is brought to the physician by her mother 3 days after she noticed that her daughter's smile seemed lopsided. She is at the 50th percentile for length and weight. Her vital signs are within normal limits. Physical examination shows left-sided facial weakness and decreased hearing in the left ear. A high-resolution CT scan of the head shows stenosis of the internal acoustic meatus on the left. This patient most likely has a developmental anomaly involving which of the following cranial nerves?",
       "choices": [
         {
           "label": "A",
-          "text": "Oculomotor"
+          "text": "Compressive lymphocele"
         },
         {
           "label": "B",
-          "text": "Trochlear"
+          "text": "Cyclosporine toxicity"
         },
         {
           "label": "C",
-          "text": "Trigeminal"
-        },
-        {
-          "label": "D",
-          "text": "Abducens"
-        },
-        {
-          "label": "E",
-          "text": "Facial"
-        }
-      ],
-      "source": {
-        "src": "assets/source109.png",
-        "alt": "Source question, section 3, item 9"
-      }
-    },
-    {
-      "id": 110,
-      "section": 3,
-      "number": 10,
-      "stem": "A 20-year-old woman is found to have a blood pressure of 140/100 mm Hg at a routine annual examination. Fasting serum studies show a urea nitrogen concentration of 50 mg/dL, and glucose concentration of 90 mg/dL. Urinalysis shows numerous WBCs and WBC casts; protein excretion is 3000 mg/24 h (N<150). The estimated glomerular filtration rate is 20% of normal. Ultrasonography shows small asymmetric kidneys with broad scars and blunted calyces, and voiding cystourethrography shows a vesicoureteral reflux. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Acute glomerulonephritis"
-        },
-        {
-          "label": "B",
-          "text": "Bilateral hydronephrosis"
-        },
-        {
-          "label": "C",
-          "text": "Chronic pyelonephritis"
+          "text": "Cytomegalovirus infection"
         },
         {
           "label": "D",
@@ -4277,1416 +3356,248 @@ window.EXAM_DATA = {
         },
         {
           "label": "E",
-          "text": "Renal amyloidosis"
+          "text": "Transplant rejection"
         }
       ],
       "source": {
-        "src": "assets/source110.png",
-        "alt": "Source question, section 3, item 10"
+        "src": "assets/source072.webp",
+        "alt": "Original question 72"
       }
     },
     {
-      "id": 111,
-      "section": 3,
-      "number": 11,
-      "stem": "An investigator is studying strains of Streptococcus pneumoniae to monitor the effect of a conjugate polysaccharide vaccine on the expression of different capsule types. Several strains that express a capsular type previously found only in strains of Streptococcus mitis are identified. After laboratory incubation of a nonencapsulated strain of S. pneumoniae with the lysate from heat-killed S. mitis, colonies of S. pneumoniae expressing the new capsular type are identified. However, no colonies of S. pneumoniae expressing this capsule are isolated after the addition of DNase to the lysate. Which of the following mechanisms is the most likely cause of the transfer of the genes encoding the new capsular type?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Bacteriophage transduction"
-        },
-        {
-          "label": "B",
-          "text": "Natural transformation"
-        },
-        {
-          "label": "C",
-          "text": "Plasmid transfer"
-        },
-        {
-          "label": "D",
-          "text": "Point mutations in the capsule genes"
-        },
-        {
-          "label": "E",
-          "text": "Slipped strand mispairing"
-        }
-      ],
-      "source": {
-        "src": "assets/source111.png",
-        "alt": "Source question, section 3, item 11"
-      }
-    },
-    {
-      "id": 112,
-      "section": 3,
-      "number": 12,
-      "stem": "A 45-year-old man has fever, chills, dysuria, and a tender, enlarged prostate. Which of the following is the most likely causal organism?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Adenovirus"
-        },
-        {
-          "label": "B",
-          "text": "Chlamydia trachomatis"
-        },
-        {
-          "label": "C",
-          "text": "Escherichia coli"
-        },
-        {
-          "label": "D",
-          "text": "Pseudomonas aeruginosa"
-        },
-        {
-          "label": "E",
-          "text": "Ureaplasma urealyticum"
-        }
-      ],
-      "source": {
-        "src": "assets/source112.png",
-        "alt": "Source question, section 3, item 12"
-      }
-    },
-    {
-      "id": 113,
-      "section": 3,
-      "number": 13,
-      "stem": "A 49-year-old woman with breast cancer develops increased numbness of both hands and feet during the 3-week interval between her third and fourth rounds of chemotherapy. Sensation to pinprick and fine touch is decreased over the hands, wrists, ankles, and feet. The physician suspects that this distribution of sensory loss is most likely an adverse effect of chemotherapeutic agents. Which of the following is most likely disrupted in this patient as a result of the chemotherapy?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Microtubules for axonal transport"
-        },
-        {
-          "label": "B",
-          "text": "Myelin sheaths for saltatory conduction of action potentials"
-        },
-        {
-          "label": "C",
-          "text": "Neurofilaments for structural support of axons"
-        },
-        {
-          "label": "D",
-          "text": "Sodium channels for membrane depolarization"
-        },
-        {
-          "label": "E",
-          "text": "Synaptic vesicles for synaptic transmission"
-        }
-      ],
-      "source": {
-        "src": "assets/source113.png",
-        "alt": "Source question, section 3, item 13"
-      }
-    },
-    {
-      "id": 114,
-      "section": 3,
-      "number": 14,
-      "stem": "Hantavirus strain A grows poorly at a temperature of 39°C (102.2°F), whereas hantavirus strain B displays normal growth at that temperature. Hantaviruses contain a genome consisting of three RNA segments termed large (L), medium (M), and small (S). To identify viral genes that segregate with the growth differences of hantavirus A and hantavirus B at 39°C (102.2°F), hantavirus A x hantavirus B reassortant viruses are isolated by coinfecting cells with both virus strains. Growth of each of the reassortant viruses at 39°C (102.2°F) is shown in the table.\n\nWhich of the following viral gene segments is associated with the temperature-sensitive phenotype of hantavirus strain A?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "L"
-        },
-        {
-          "label": "B",
-          "text": "M"
-        },
-        {
-          "label": "C",
-          "text": "S"
-        },
-        {
-          "label": "D",
-          "text": "All three gene segments contribute to temperature sensitivity"
-        },
-        {
-          "label": "E",
-          "text": "None of the gene segments contributes to temperature sensitivity"
-        }
-      ],
+      "id": 73,
+      "stem": "A 27-year-old man comes to the office because of a 2-day history of moderate chest pain and shortness of breath. He also has a 1-week history of a cough and low-grade fever that have not improved. He has no personal or family history of major medical illness. Temperature is 38.0°C (100.4°F), pulse is 92/min, respirations are 20/min, and blood pressure is 95/65 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. The lungs are clear to auscultation. Distant heart sounds are heard, and an anterior friction rub is heard and palpated. Results of laboratory studies, including complete blood count, and serum concentrations of electrolytes, urea nitrogen, and creatinine, are within the reference ranges. CT scan of the chest is shown. Which of the following is the most likely cause of these findings?",
       "blocks": [
         {
           "type": "text",
-          "text": "Hantavirus strain A grows poorly at a temperature of 39°C (102.2°F), whereas hantavirus strain B displays normal growth at that temperature. Hantaviruses contain a genome consisting of three RNA segments termed large (L), medium (M), and small (S). To identify viral genes that segregate with the growth differences of hantavirus A and hantavirus B at 39°C (102.2°F), hantavirus A x hantavirus B reassortant viruses are isolated by coinfecting cells with both virus strains. Growth of each of the reassortant viruses at 39°C (102.2°F) is shown in the table."
+          "text": "A 27-year-old man comes to the office because of a 2-day history of moderate chest pain and shortness of breath. He also has a 1-week history of a cough and low-grade fever that have not improved. He has no personal or family history of major medical illness. Temperature is 38.0°C (100.4°F), pulse is 92/min, respirations are 20/min, and blood pressure is 95/65 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. The lungs are clear to auscultation. Distant heart sounds are heard, and an anterior friction rub is heard and palpated. Results of laboratory studies, including complete blood count, and serum concentrations of electrolytes, urea nitrogen, and creatinine, are within the reference ranges. CT scan of the chest is shown. Which of the following is the most likely cause of these findings?"
         },
         {
-          "type": "table",
-          "rows": [
-            [
-              "Virus Strain",
-              "Gene Segment",
-              "",
-              "",
-              "Viral Growth at 39°C (102.2°F)"
-            ],
-            [
-              "",
-              "L",
-              "M",
-              "S",
-              ""
-            ],
-            [
-              "Parental",
-              "",
-              "",
-              "",
-              ""
-            ],
-            [
-              "A",
-              "A",
-              "A",
-              "A",
-              "−"
-            ],
-            [
-              "B",
-              "B",
-              "B",
-              "B",
-              "+"
-            ],
-            [
-              "Reassortant",
-              "",
-              "",
-              "",
-              ""
-            ],
-            [
-              "1",
-              "A",
-              "B",
-              "A",
-              "−"
-            ],
-            [
-              "2",
-              "B",
-              "B",
-              "A",
-              "+"
-            ],
-            [
-              "3",
-              "B",
-              "A",
-              "A",
-              "+"
-            ],
-            [
-              "4",
-              "A",
-              "A",
-              "B",
-              "−"
-            ],
-            [
-              "5",
-              "B",
-              "A",
-              "B",
-              "+"
-            ],
-            [
-              "6",
-              "A",
-              "B",
-              "B",
-              "−"
-            ]
-          ],
-          "caption": "Titer of Hantavirus A × Hantavirus B Reassortant Viruses After Growth at 39°C (102.2°F)",
-          "headerRows": 2,
-          "header": true
-        },
-        {
-          "type": "text",
-          "text": "Which of the following viral gene segments is associated with the temperature-sensitive phenotype of hantavirus strain A?"
-        }
-      ],
-      "source": {
-        "src": "assets/source114.png",
-        "alt": "Source question, section 3, item 14"
-      }
-    },
-    {
-      "id": 115,
-      "section": 3,
-      "number": 15,
-      "stem": "A 19-year-old man who plays college basketball comes to the physician because of a 3-week history of shortness of breath with exertion. He says that he has been unable to complete his daily practice sessions. He also has had intermittent dizziness during this period. His pulse is 60/min, respirations are 18/min, and blood pressure is 100/60 mm Hg. Physical examination shows no abnormalities. Echocardiography shows a heterogeneous pedunculated mass in the left atrium. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Hemangiopericytoma"
-        },
-        {
-          "label": "B",
-          "text": "Lipoma"
-        },
-        {
-          "label": "C",
-          "text": "Myxoma"
-        },
-        {
-          "label": "D",
-          "text": "Rhabdomyosarcoma"
-        },
-        {
-          "label": "E",
-          "text": "Teratoma"
-        }
-      ],
-      "source": {
-        "src": "assets/source115.png",
-        "alt": "Source question, section 3, item 15"
-      }
-    },
-    {
-      "id": 116,
-      "section": 3,
-      "number": 16,
-      "stem": "A 10-year-old girl has fatigue and appears pale. Her father underwent splenectomy as a youth for \"low blood\" and recently had a cholecystectomy. Her complete blood count shows:\n\nA peripheral blood smear is shown. Which of the following is the most common underlying abnormality that accounts for these clinical manifestations?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Abnormal hemoglobin structure"
-        },
-        {
-          "label": "B",
-          "text": "Abnormal iron absorption"
-        },
-        {
-          "label": "C",
-          "text": "Deficiency of erythrocyte spectrin"
-        },
-        {
-          "label": "D",
-          "text": "Impaired oxidative enzyme function"
-        },
-        {
-          "label": "E",
-          "text": "Inadequate erythropoietin production"
+          "type": "figure",
+          "src": "assets/figure073.webp",
+          "alt": "Exhibit for question 73"
         }
       ],
       "figures": [
         {
-          "src": "assets/figure116.png",
-          "alt": "Peripheral blood smear"
+          "src": "assets/figure073.webp",
+          "alt": "Exhibit for question 73"
         }
       ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 10-year-old girl has fatigue and appears pale. Her father underwent splenectomy as a youth for \"low blood\" and recently had a cholecystectomy. Her complete blood count shows:"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "Hemoglobin",
-              "6.4 g/dL (N = 11.9-15 g/dL)"
-            ],
-            [
-              "Mean corpuscular volume",
-              "90.2 µm³(N = 76-90 µm³)"
-            ],
-            [
-              "Leukocyte count",
-              "6000/mm³ (N = 4500-13,500/mm³)"
-            ],
-            [
-              "Neutrophils",
-              "58%"
-            ],
-            [
-              "Eosinophils",
-              "2%"
-            ],
-            [
-              "Lymphocytes",
-              "35%"
-            ],
-            [
-              "Monocytes",
-              "5%"
-            ],
-            [
-              "Platelet count",
-              "188,000/mm³ (N = 150,000-400,000/mm³)"
-            ],
-            [
-              "Reticulocyte count",
-              "9% of red cells (N = 0.5-1.5% of red cells)"
-            ]
-          ]
-        },
-        {
-          "type": "text",
-          "text": "A peripheral blood smear is shown. Which of the following is the most common underlying abnormality that accounts for these clinical manifestations?"
-        },
-        {
-          "type": "figure",
-          "src": "assets/figure116.png",
-          "alt": "Peripheral blood smear"
-        }
-      ],
-      "source": {
-        "src": "assets/source116.png",
-        "alt": "Source question, section 3, item 16"
-      }
-    },
-    {
-      "id": 117,
-      "section": 3,
-      "number": 17,
-      "stem": "A 46-year-old man comes to the physician because of a 6-month history of sleep disturbances, difficulty walking, and pain of his extremities. He now is having trouble getting dressed. He is a retired professional boxer. Physical examination shows mask-like features, stooped posture, slow and rigid movements, shuffling gait, and resting tremor. The most likely cause of this condition is which of the following alterations in this patient's brain?",
       "choices": [
         {
           "label": "A",
-          "text": "Amyloid angiopathy"
+          "text": "Autoimmune pericarditis"
         },
         {
           "label": "B",
-          "text": "Disruption of astrocyte-endothelial association"
+          "text": "Chronic uremia"
         },
         {
           "label": "C",
-          "text": "Increased interstitial fibrosis"
+          "text": "Coxsackievirus infection"
         },
         {
           "label": "D",
-          "text": "Loss of Schwann cell myelin"
+          "text": "Sarcoidosis"
         },
         {
           "label": "E",
-          "text": "Neuronal degeneration"
+          "text": "Tuberculosis"
         }
       ],
       "source": {
-        "src": "assets/source117.png",
-        "alt": "Source question, section 3, item 17"
+        "src": "assets/source073.webp",
+        "alt": "Original question 73"
       }
     },
     {
-      "id": 118,
-      "section": 3,
-      "number": 18,
-      "stem": "A 15-year-old Native American boy is brought to the emergency department 1 hour after he ingested a broth made from jimsonweed. He has hallucinations. His pulse is 128/min. Physical examination shows flushing and dry mouth. He is disoriented to person, place, and time. The pharmacologic antidote must be carefully titrated to avoid potential cardiac effects. Which of the following drugs is the most appropriate antidote?",
+      "id": 74,
+      "stem": "A 12-year-old boy is brought to the physician for a routine examination. He has a history of aortic root enlargement, mitral valve prolapse, and lens dislocation that was surgically repaired at 2 years of age. His father and one of his three siblings have similar histories and physical findings. He is at the 95th percentile for height and 25th percentile for weight. Examination shows long fingers and toes, hyperextensible joints, pectus excavatum, and scoliosis. Which of the following best describes the mode of inheritance of this patient's condition?",
       "choices": [
         {
           "label": "A",
-          "text": "Carbachol"
+          "text": "Autosomal dominant"
         },
         {
           "label": "B",
-          "text": "Neostigmine"
+          "text": "Autosomal recessive"
         },
         {
           "label": "C",
-          "text": "Physostigmine"
+          "text": "Multifactorial"
         },
         {
           "label": "D",
-          "text": "Pilocarpine"
+          "text": "X-linked dominant"
         },
         {
           "label": "E",
-          "text": "Trimethaphan"
-        }
-      ],
-      "source": {
-        "src": "assets/source118.png",
-        "alt": "Source question, section 3, item 18"
-      }
-    },
-    {
-      "id": 119,
-      "section": 3,
-      "number": 19,
-      "stem": "A study is conducted to assess 32 patients in a community of 1000 who have developed drug-resistant tuberculosis during a 1-year period. These patients are removed from the community for treatment. Assuming that the risk for infection and susceptibility to the disease is constant, which of the following best represents the number of individuals most likely to develop subsequent drug-resistant tuberculosis during the next year?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "27"
-        },
-        {
-          "label": "B",
-          "text": "29"
-        },
-        {
-          "label": "C",
-          "text": "31"
-        },
-        {
-          "label": "D",
-          "text": "32"
-        },
-        {
-          "label": "E",
-          "text": "33"
-        }
-      ],
-      "source": {
-        "src": "assets/source119.png",
-        "alt": "Source question, section 3, item 19"
-      }
-    },
-    {
-      "id": 120,
-      "section": 3,
-      "number": 20,
-      "stem": "A 68-year-old man comes to the physician because of a 2-hour episode of loss of vision in his right eye 2 days ago. He underwent a left femoral-popliteal bypass 3 months ago for peripheral vascular disease. His vital signs are normal. Funduscopic examination shows cholesterol emboli. The most likely cause of his condition is an embolus in which of the following arteries?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Abdominal aorta"
-        },
-        {
-          "label": "B",
-          "text": "Left common carotid"
-        },
-        {
-          "label": "C",
-          "text": "Right anterior cerebral"
-        },
-        {
-          "label": "D",
-          "text": "Right middle cerebral"
-        },
-        {
-          "label": "E",
-          "text": "Right ophthalmic"
-        }
-      ],
-      "source": {
-        "src": "assets/source120.png",
-        "alt": "Source question, section 3, item 20"
-      }
-    },
-    {
-      "id": 121,
-      "section": 3,
-      "number": 21,
-      "stem": "A healthy 25-year-old man lives at 10,000 feet above sea level for 4 weeks. Two weeks after returning to sea level, ventilation has returned to normal, but oxygen delivery to muscles is greater than before acclimatization. An increase in which of the following best explains the oxygen delivery finding in this man?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Arterial pH"
-        },
-        {
-          "label": "B",
-          "text": "Arterial Po₂"
-        },
-        {
-          "label": "C",
-          "text": "Cardiac output"
-        },
-        {
-          "label": "D",
-          "text": "Hematocrit"
-        },
-        {
-          "label": "E",
-          "text": "Pulmonary artery pressure"
-        }
-      ],
-      "source": {
-        "src": "assets/source121.png",
-        "alt": "Source question, section 3, item 21"
-      }
-    },
-    {
-      "id": 122,
-      "section": 3,
-      "number": 22,
-      "stem": "A 65-year-old woman with hypertension comes to the emergency department because of a 3-hour history of headache, chest pain, and shortness of breath. Current medications are aspirin, furosemide, and lisinopril. Her respirations are 20/min, and blood pressure is 230/110 mm Hg. The physician plans to initiate treatment with a nonselective antagonist that blocks a - and B-adrenoreceptors. Which of the following drugs is most appropriate?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Hydralazine"
-        },
-        {
-          "label": "B",
-          "text": "Labetalol"
-        },
-        {
-          "label": "C",
-          "text": "Phenoxybenzamine"
-        },
-        {
-          "label": "D",
-          "text": "Phentolamine"
-        },
-        {
-          "label": "E",
-          "text": "Trimethaphan"
-        }
-      ],
-      "source": {
-        "src": "assets/source122.png",
-        "alt": "Source question, section 3, item 22"
-      }
-    },
-    {
-      "id": 123,
-      "section": 3,
-      "number": 23,
-      "stem": "A 25-year-old man develops a temperature of 38.6°C (101.5°F) after running his first 10-kilometer (6.2-mile) race. This man's temperature is most likely to return to normal because of which of the following mechanisms?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Central arteriolar vasodilation"
-        },
-        {
-          "label": "B",
-          "text": "Evaporation of sweat"
-        },
-        {
-          "label": "C",
-          "text": "Increased minute ventilation"
-        },
-        {
-          "label": "D",
-          "text": "Increased muscle tone"
-        },
-        {
-          "label": "E",
-          "text": "Peripheral arteriolar vasoconstriction"
+          "text": "X-linked recessive"
         },
         {
           "label": "F",
-          "text": "Peripheral venous vasoconstriction"
+          "text": "No genetic component"
         }
       ],
       "source": {
-        "src": "assets/source123.png",
-        "alt": "Source question, section 3, item 23"
+        "src": "assets/source074.webp",
+        "alt": "Original question 74"
       }
     },
     {
-      "id": 124,
-      "section": 3,
-      "number": 24,
-      "stem": "A 22-year-old man comes to the physician because of infertility. The photomicrograph shows tissue obtained on biopsy of the scrotal testes. Which of the following is the most likely genetic abnormality?",
+      "id": 75,
+      "stem": "A 19-year-old man comes to the emergency department because of a 3-hour history of severe chest pain below the sternum. The pain is described as sharp and pleuritic and radiates to his back. He also reports pain with swallowing and shortness of breath. He says he \"drank a lot of alcohol\" at a party yesterday evening and had several episodes of nonbloody vomiting this morning; his current symptoms began 1 hour later. He has gastroesophageal reflux disease and generalized anxiety disorder. Medications are omeprazole and escitalopram. The patient has no known allergies. He drinks alcoholic beverages \"heavily\" on weekends; he does not smoke cigarettes or use any other substances. He is 178 cm (5 ft 10 in) tall and weighs 77 kg (170 lb); BMI is 24 kg/m². Temperature is 37.6°C (99.6°F), pulse is 138/min, respirations are 20/min, and blood pressure is 87/40 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. The patient appears confused but is in no respiratory distress. Pulmonary examination discloses tachypnea with shallow inspirations. Cardiac examination discloses tachycardia and normal S₁ and S₂. There is tenderness to palpation of the anterior chest wall. Bowel sounds are normal. Abdomen is diffusely tender to palpation. The remainder of the physical examination discloses no abnormalities. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "45,X/46,XY"
+          "text": "Broad-spectrum antibiotic therapy"
         },
         {
           "label": "B",
-          "text": "46,XX"
+          "text": "CT scan of the abdomen"
         },
         {
           "label": "C",
-          "text": "46,XY"
+          "text": "ECG"
         },
         {
           "label": "D",
-          "text": "47,XXX"
+          "text": "0.9% Saline therapy"
+        }
+      ],
+      "source": {
+        "src": "assets/source075.webp",
+        "alt": "Original question 75"
+      }
+    },
+    {
+      "id": 76,
+      "stem": "A 25-year-old woman comes to the office because of a 1-month history of a lump in her neck. The lump has remained unchanged in size during this time. She has not had pain, difficulty swallowing, or difficulty breathing. Medical history is remarkable for generalized anxiety disorder diagnosed 5 years ago. Her only medication is an oral contraceptive. She had been receiving care from a mental health counselor for 3 years but discontinued seeing the counselor 3 months ago because of financial difficulties. Family history is remarkable for papillary thyroid cancer in the patient's mother. The patient is 173 cm (5 ft 8 in) tall and weighs 57 kg (125 lb); BMI is 19 kg/m². Temperature is 37.1°C (98.7°F), pulse is 88/min, respirations are 17/min, and blood pressure is 101/72 mm Hg. Palpation of the neck discloses a firm, 2-cm nodule in the right lobe of the thyroid gland. There is a mild tremor in both hands. Results of laboratory studies show a serum TSH concentration of 3.5 μU/mL and free T₄ concentration of 1.2 ng/dL. Ultrasonography of the thyroid gland shows a 2-cm hypoechoic nodule in the right inferior lobe. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Discontinuation of oral contraceptive followed by repeat laboratory studies in 3 months"
+        },
+        {
+          "label": "B",
+          "text": "Fine-needle aspiration of the nodule"
+        },
+        {
+          "label": "C",
+          "text": "Prophylactic right lobectomy of the thyroid gland"
+        },
+        {
+          "label": "D",
+          "text": "Radioactive iodine uptake and scan"
         },
         {
           "label": "E",
-          "text": "47,XXY"
+          "text": "Serum free triiodothyronine (free T₃) concentration"
+        }
+      ],
+      "source": {
+        "src": "assets/source076.webp",
+        "alt": "Original question 76"
+      }
+    },
+    {
+      "id": 77,
+      "stem": "A 5-minute-old boy is admitted to the neonatal intensive care unit because of absent breath sounds on the left, significant respiratory distress with increased work of breathing, and profound hypoxia that developed 5 minutes after birth. The patient was born at 36 weeks' gestation to a 21-year-old primigravid woman via normal spontaneous vaginal delivery. The pregnancy was uncomplicated despite no prenatal care. The newborn's temperature is 37.2°C (99.0°F), pulse is 170/min, and respirations are 40/min. Pulse oximetry on room air shows an oxygen saturation of 82%. The patient is intubated. Physical examination discloses fair breath sounds on the right and absent breath sounds on the left. Bowel sounds are auscultated in the left hemithorax. The remainder of the physical examination, including abdominal examination, discloses no abnormalities. Chest x-ray is shown. Which of the following anatomic abnormalities is most likely to be found in this patient?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 5-minute-old boy is admitted to the neonatal intensive care unit because of absent breath sounds on the left, significant respiratory distress with increased work of breathing, and profound hypoxia that developed 5 minutes after birth. The patient was born at 36 weeks' gestation to a 21-year-old primigravid woman via normal spontaneous vaginal delivery. The pregnancy was uncomplicated despite no prenatal care. The newborn's temperature is 37.2°C (99.0°F), pulse is 170/min, and respirations are 40/min. Pulse oximetry on room air shows an oxygen saturation of 82%. The patient is intubated. Physical examination discloses fair breath sounds on the right and absent breath sounds on the left. Bowel sounds are auscultated in the left hemithorax. The remainder of the physical examination, including abdominal examination, discloses no abnormalities. Chest x-ray is shown. Which of the following anatomic abnormalities is most likely to be found in this patient?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure077.webp",
+          "alt": "Exhibit for question 77"
         }
       ],
       "figures": [
         {
-          "src": "assets/figure124.png",
-          "alt": "Photomicrograph of tissue from a testis biopsy"
+          "src": "assets/figure077.webp",
+          "alt": "Exhibit for question 77"
         }
       ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bronchogenic cyst"
+        },
+        {
+          "label": "B",
+          "text": "Congenital pulmonary airway malformation"
+        },
+        {
+          "label": "C",
+          "text": "Duodenal atresia"
+        },
+        {
+          "label": "D",
+          "text": "Intestinal malrotation"
+        },
+        {
+          "label": "E",
+          "text": "Pulmonary hypoplasia"
+        }
+      ],
+      "source": {
+        "src": "assets/source077.webp",
+        "alt": "Original question 77"
+      }
+    },
+    {
+      "id": 78,
+      "stem": "An 80-year-old man comes to the office for a routine examination. He says he fell in the grocery store last week but feels well overall. He did not have light-headedness, palpitations, or chest pain before the fall, and he did not hit his head or have loss of consciousness. He has no history of other falls during the past year. He sustained a pulmonary embolism 2 months ago. He has hypertension, stage 2 chronic kidney disease, and osteoarthritis. Medications are amlodipine, lisinopril, dabigatran, and acetaminophen. Temperature is 37.6°C (99.7°F), pulse is 70/min, respirations are 16/min, and blood pressure is 140/80 mm Hg while sitting. Within 2 minutes after standing, pulse is 70/min, and blood pressure is 135/80 mm Hg. He appears well. Examination shows a large ecchymosis on the right upper extremity. Cardiopulmonary examination discloses no abnormalities. He performs a Timed Up and Go test in 30 seconds, indicating he is at increased fall risk. Which of the following is the most appropriate recommendation at this time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Avoiding leaving home unaccompanied"
+        },
+        {
+          "label": "B",
+          "text": "Discontinuation of amlodipine"
+        },
+        {
+          "label": "C",
+          "text": "Discontinuation of dabigatran"
+        },
+        {
+          "label": "D",
+          "text": "Participation in a strength and balance exercise program"
+        },
+        {
+          "label": "E",
+          "text": "Use of a walker for ambulation"
+        }
+      ],
+      "source": {
+        "src": "assets/source078.webp",
+        "alt": "Original question 78"
+      }
+    },
+    {
+      "id": 79,
+      "stem": "A 15-year-old girl is brought to the emergency department 1 hour after she fell onto her outstretched right arm while playing soccer. She experienced immediate pain. She says she did not think the injury was serious and was able to finish the game. She has not had weakness, numbness, or any other symptoms in her right hand and wrist. On arrival, she is in no distress. Her pulse is 60/min, respirations are 12/min, and blood pressure is 110/60 mm Hg. Examination of the right upper extremity shows moderate tenderness over the distal radius. There is no swelling, erythema, or deformity. Capillary refill time in the fingers of the right hand is 2 seconds. An x-ray of the right wrist is shown. Which of the following is the most appropriate next step in management?",
       "blocks": [
         {
           "type": "text",
-          "text": "A 22-year-old man comes to the physician because of infertility. The photomicrograph shows tissue obtained on biopsy of the scrotal testes. Which of the following is the most likely genetic abnormality?"
+          "text": "A 15-year-old girl is brought to the emergency department 1 hour after she fell onto her outstretched right arm while playing soccer. She experienced immediate pain. She says she did not think the injury was serious and was able to finish the game. She has not had weakness, numbness, or any other symptoms in her right hand and wrist. On arrival, she is in no distress. Her pulse is 60/min, respirations are 12/min, and blood pressure is 110/60 mm Hg. Examination of the right upper extremity shows moderate tenderness over the distal radius. There is no swelling, erythema, or deformity. Capillary refill time in the fingers of the right hand is 2 seconds. An x-ray of the right wrist is shown. Which of the following is the most appropriate next step in management?"
         },
         {
           "type": "figure",
-          "src": "assets/figure124.png",
-          "alt": "Photomicrograph of tissue from a testis biopsy"
-        }
-      ],
-      "source": {
-        "src": "assets/source124.png",
-        "alt": "Source question, section 3, item 24"
-      }
-    },
-    {
-      "id": 125,
-      "section": 3,
-      "number": 25,
-      "stem": "A 9-year-old boy is brought to the physician by his mother because of a 1-year history of cough productive of mucoid sputum, wheezing, and shortness of breath with exertion. He has a history of recurrent upper respiratory tract and sinus infections since birth. He is at the 25th percentile for height and weight. The mother says that his younger sibling is beginning to develop similar problems. Physical examination shows mild clubbing of the fingers. Laboratory studies show markedly increased sweat chloride and sodium concentrations. A defect of which of the following in this patient's bronchial epithelium is most likely causing these symptoms?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Adrenoreceptors"
-        },
-        {
-          "label": "B",
-          "text": "Membrane receptors"
-        },
-        {
-          "label": "C",
-          "text": "Nuclear receptors"
-        },
-        {
-          "label": "D",
-          "text": "Protein regulation"
-        },
-        {
-          "label": "E",
-          "text": "Protein structure"
-        }
-      ],
-      "source": {
-        "src": "assets/source125.png",
-        "alt": "Source question, section 3, item 25"
-      }
-    },
-    {
-      "id": 126,
-      "section": 3,
-      "number": 26,
-      "stem": "A study is designed to evaluate the relationship between ambient noise and hearing loss in an automobile manufacturing plant. Different locations in the manufacturing plant have strikingly different levels of ambient noise. Each employee is given a test for hearing acuity, and then the ambient noise level is measured at his or her workstation. Which of the following best describes this study design?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Case series"
-        },
-        {
-          "label": "B",
-          "text": "Cohort"
-        },
-        {
-          "label": "C",
-          "text": "Crossover"
-        },
-        {
-          "label": "D",
-          "text": "Cross-sectional"
-        },
-        {
-          "label": "E",
-          "text": "Randomized clinical trial"
-        }
-      ],
-      "source": {
-        "src": "assets/source126.png",
-        "alt": "Source question, section 3, item 26"
-      }
-    },
-    {
-      "id": 127,
-      "section": 3,
-      "number": 27,
-      "stem": "A 53-year-old homeless man with alcoholism is brought to the emergency department by police shortly after he was found collapsed and coughing on a park bench. He appears cachectic. His temperature is 39°C (102.2°F), pulse is 90/min, respirations are 18/min, and blood pressure is 112/78 mm Hg. Physical examination shows clubbing of the digits. Oral examination shows severe halitosis, several missing teeth, and numerous dental caries. Chest examination shows increased fremitus, dullness to percussion, and tubular breath sounds over the right lower lung field. His leukocyte count is 11,400/mm³. Examination of a sputum sample shows gross purulence, gram-positive cocci in chains, and gram-negative bacilli. A chest x-ray shows cavitation in the right lower lung lobe with a surrounding infiltrate. Sputum cultures will most likely grow which of the following organisms?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Chlamydophila pneumoniae"
-        },
-        {
-          "label": "B",
-          "text": "Haemophilus influenzae"
-        },
-        {
-          "label": "C",
-          "text": "Mycoplasma pneumoniae"
-        },
-        {
-          "label": "D",
-          "text": "Streptococcus pyogenes (group A)"
-        },
-        {
-          "label": "E",
-          "text": "Normal oral flora"
-        }
-      ],
-      "source": {
-        "src": "assets/source127.png",
-        "alt": "Source question, section 3, item 27"
-      }
-    },
-    {
-      "id": 128,
-      "section": 3,
-      "number": 28,
-      "stem": "A 45-year-old man is admitted to the hospital because of congestive heart failure. Two first-degree relatives died in their 40s with dilated cardiomyopathy and cirrhosis. Physical examination shows cardiac enlargement and generalized hyperpigmentation. His serum glucose concentration is 320 mg/dL. Histologic examination of endomyocardial tissue is most likely to show an excess of which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Amyloid"
-        },
-        {
-          "label": "B",
-          "text": "a,-Antitrypsin"
-        },
-        {
-          "label": "C",
-          "text": "Cerebroside"
-        },
-        {
-          "label": "D",
-          "text": "Copper"
-        },
-        {
-          "label": "E",
-          "text": "Eosinophils"
-        },
-        {
-          "label": "F",
-          "text": "Iron"
-        },
-        {
-          "label": "G",
-          "text": "Lysosomal glycogen"
-        },
-        {
-          "label": "H",
-          "text": "Mucopolysaccharide"
-        }
-      ],
-      "source": {
-        "src": "assets/source128.png",
-        "alt": "Source question, section 3, item 28"
-      }
-    },
-    {
-      "id": 129,
-      "section": 3,
-      "number": 29,
-      "stem": "A 62-year-old woman with recurrent non-small cell carcinoma of the lung is treated with a chemotherapy combination regimen that includes vincristine. Which of the following intracellular targets is most likely affected by this drug?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "bcl-2"
-        },
-        {
-          "label": "B",
-          "text": "Cyclin D₁"
-        },
-        {
-          "label": "C",
-          "text": "Dihydrofolate reductase"
-        },
-        {
-          "label": "D",
-          "text": "Dihydroorotate dehydrogenase"
-        },
-        {
-          "label": "E",
-          "text": "DNA polymerase α"
-        },
-        {
-          "label": "F",
-          "text": "DNA polymerase β"
-        },
-        {
-          "label": "G",
-          "text": "DNA topoisomerase I"
-        },
-        {
-          "label": "H",
-          "text": "DNA topoisomerase II"
-        },
-        {
-          "label": "I",
-          "text": "Ribonucleotide reductase"
-        },
-        {
-          "label": "J",
-          "text": "Tubulin"
-        }
-      ],
-      "source": {
-        "src": "assets/source129.png",
-        "alt": "Source question, section 3, item 29"
-      }
-    },
-    {
-      "id": 130,
-      "section": 3,
-      "number": 30,
-      "stem": "A 27-year-old nulligravid woman comes to the physician because of the inability to conceive for 2 years. Menses have occurred at 3- to 4-month intervals since menarche at the age of 14 years. Physical and pelvic examinations show no abnormalities. Her serum follicle-stimulating hormone, luteinizing hormone, and estrogen concentrations are within the reference ranges. Which of the following is the most appropriate pharmacotherapy for this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Clomiphene"
-        },
-        {
-          "label": "B",
-          "text": "Low-dose estrogen"
-        },
-        {
-          "label": "C",
-          "text": "Medroxyprogesterone"
-        },
-        {
-          "label": "D",
-          "text": "Metformin"
-        },
-        {
-          "label": "E",
-          "text": "Tamoxifen"
-        }
-      ],
-      "source": {
-        "src": "assets/source130.png",
-        "alt": "Source question, section 3, item 30"
-      }
-    },
-    {
-      "id": 131,
-      "section": 3,
-      "number": 31,
-      "stem": "Two days after admission to the hospital because of a sickle cell disease crisis, a 24-year-old man suddenly develops blood in his urine and flank pain. Laboratory studies at the time of admission showed that his hematocrit was decreased to 11% from his normal baseline of 25%. Urinalysis shows gross blood, rare WBCs, and no WBC casts. Which of the following is the most likely cause of the hematuria in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Glomerulonephritis"
-        },
-        {
-          "label": "B",
-          "text": "Nephrolithiasis"
-        },
-        {
-          "label": "C",
-          "text": "Prostatitis"
-        },
-        {
-          "label": "D",
-          "text": "Renal papillary necrosis"
-        },
-        {
-          "label": "E",
-          "text": "Transitional cell carcinoma"
-        }
-      ],
-      "source": {
-        "src": "assets/source131.png",
-        "alt": "Source question, section 3, item 31"
-      }
-    },
-    {
-      "id": 132,
-      "section": 3,
-      "number": 32,
-      "stem": "A Gram stain is performed on a sputum specimen. Pink rods and blue cocci are observed. Which of the following features is characteristic only of the pink rods?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Endoplasmic reticulum"
-        },
-        {
-          "label": "B",
-          "text": "Growth inhibition by ciprofloxacin"
-        },
-        {
-          "label": "C",
-          "text": "Outer membrane"
-        },
-        {
-          "label": "D",
-          "text": "Peptidoglycan cell wall"
-        },
-        {
-          "label": "E",
-          "text": "Polysaccharide capsule"
-        }
-      ],
-      "source": {
-        "src": "assets/source132.png",
-        "alt": "Source question, section 3, item 32"
-      }
-    },
-    {
-      "id": 133,
-      "section": 3,
-      "number": 33,
-      "stem": "A 20-year-old man comes to the physician because of a 6-month history of diarrhea and a 16-kg (35-lb) weight loss. He is 186 cm (6 ft 1 in) tall and now weighs 75 kg (166 lb); BMI is 22 kg/m². Physical examination shows pallor and pitting edema of the lower extremities. Laboratory studies show microcytic hypochromic anemia, hypoalbuminemia, and an increased fat concentration in stool. Serum anti-endomysium IgA and anti-tissue transglutaminase IgA antibodies are positive. A biopsy specimen of the small intestine is most likely to show which of the following in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Eosinophil infiltration of lamina propria and mucosa"
-        },
-        {
-          "label": "B",
-          "text": "Granulomas in bowel wall and serosa"
-        },
-        {
-          "label": "C",
-          "text": "Loss of villi and increased number of intraepithelial lymphocytes"
-        },
-        {
-          "label": "D",
-          "text": "Macrophages containing periodic acid-Schiff-positive bacilli in lamina propria"
-        },
-        {
-          "label": "E",
-          "text": "Normal villi with epithelial cells vacuolated with fat"
-        }
-      ],
-      "source": {
-        "src": "assets/source133.png",
-        "alt": "Source question, section 3, item 33"
-      }
-    },
-    {
-      "id": 134,
-      "section": 3,
-      "number": 34,
-      "stem": "A female newborn is delivered at term to a 35-year-old primigravid woman. Pregnancy was complicated by untreated maternal Graves disease. Her respirations are 66/min. Physical examination shows stridor, nasal flaring, intercostal retractions, and an asymmetric neck mass. Which of the following is the most likely cause of the newborn's stridor?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Cystic hygroma"
-        },
-        {
-          "label": "B",
-          "text": "Enlarged thyroid gland"
-        },
-        {
-          "label": "C",
-          "text": "Thyroglossal duct cyst"
-        },
-        {
-          "label": "D",
-          "text": "Tracheomalacia"
-        },
-        {
-          "label": "E",
-          "text": "Vascular ring"
-        }
-      ],
-      "source": {
-        "src": "assets/source134.png",
-        "alt": "Source question, section 3, item 34"
-      }
-    },
-    {
-      "id": 135,
-      "section": 3,
-      "number": 35,
-      "stem": "A 43-year-old woman who has been diagnosed with immune thrombocytopenic purpura resistant to corticosteroid treatment will undergo an operation to improve this condition. Removal of which of the following labeled organs in the CT scan shown is most likely to be helpful?",
-      "choices": [
-        {
-          "label": "A",
-          "text": ""
-        },
-        {
-          "label": "B",
-          "text": ""
-        },
-        {
-          "label": "C",
-          "text": ""
-        },
-        {
-          "label": "D",
-          "text": ""
-        },
-        {
-          "label": "E",
-          "text": ""
+          "src": "assets/figure079.webp",
+          "alt": "Exhibit for question 79"
         }
       ],
       "figures": [
         {
-          "src": "assets/figure135.png",
-          "alt": "CT scan with organs labeled A through E"
+          "src": "assets/figure079.webp",
+          "alt": "Exhibit for question 79"
         }
       ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "A 43-year-old woman who has been diagnosed with immune thrombocytopenic purpura resistant to corticosteroid treatment will undergo an operation to improve this condition. Removal of which of the following labeled organs in the CT scan shown is most likely to be helpful?"
-        },
-        {
-          "type": "figure",
-          "src": "assets/figure135.png",
-          "alt": "CT scan with organs labeled A through E"
-        }
-      ],
-      "source": {
-        "src": "assets/source135.png",
-        "alt": "Source question, section 3, item 35"
-      }
-    },
-    {
-      "id": 136,
-      "section": 3,
-      "number": 36,
-      "stem": "A 65-year-old man with peripheral vascular disease comes to the emergency department because of a 4-hour history of vomiting and severe abdominal pain. His temperature is 38°C (100.4°F), respirations are 30/min, and blood pressure is 80/40 mm Hg. CT angiography shows thrombosis of the superior mesenteric artery. Ischemia caused by the thrombosis is most likely to affect directly which of the following structures in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Descending colon"
-        },
-        {
-          "label": "B",
-          "text": "First part of the duodenum"
-        },
-        {
-          "label": "C",
-          "text": "Jejunum"
-        },
-        {
-          "label": "D",
-          "text": "Sigmoid colon"
-        },
-        {
-          "label": "E",
-          "text": "Stomach"
-        }
-      ],
-      "source": {
-        "src": "assets/source136.png",
-        "alt": "Source question, section 3, item 36"
-      }
-    },
-    {
-      "id": 137,
-      "section": 3,
-      "number": 37,
-      "stem": "A 65-year-old woman comes to the physician because of a 3-month history of headache, weakness of her arms, and left flank pain; she also has had a 14-kg (31-Ib) weight loss during this period. Physical examination shows weakness of the proximal upper and lower extremity muscles. There is augmentation of strength with repetitive testing of the deltoid muscles. An MRI of the brain shows a single well-demarcated mass surrounded by edema in the right frontal lobe. A stereotactic biopsy specimen of the lesion shows a malignant, small blue cell neoplasm that expresses cytokeratin, chromogranin, and synaptophysin. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Anaplastic ependymoma"
-        },
-        {
-          "label": "B",
-          "text": "Extranodal primary central nervous system lymphoma"
-        },
-        {
-          "label": "C",
-          "text": "Glioblastoma multiforme"
-        },
-        {
-          "label": "D",
-          "text": "Primary cerebral neuroblastoma"
-        },
-        {
-          "label": "E",
-          "text": "Pulmonary small cell carcinoma metastatic to the brain"
-        }
-      ],
-      "source": {
-        "src": "assets/source137.png",
-        "alt": "Source question, section 3, item 37"
-      }
-    },
-    {
-      "id": 138,
-      "section": 3,
-      "number": 38,
-      "stem": "A 64-year-old man is evaluated for cough, dyspnea, and chest pain. He is afebrile. An x-ray of the chest shows an abnormal density in the hilar region. Lung tissue biopsy shows round cells with little cytoplasm that are about twice the size of lymphocytes. These cells are arranged in infiltrating sheets that have neither glandular nor squamous organization. Which of the following abnormalities in serum is most likely in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Hyperkalemia"
-        },
-        {
-          "label": "B",
-          "text": "Hyperlipidemia"
-        },
-        {
-          "label": "C",
-          "text": "Hypermagnesemia"
-        },
-        {
-          "label": "D",
-          "text": "Hypoalbuminemia"
-        },
-        {
-          "label": "E",
-          "text": "Hypoglycemia"
-        },
-        {
-          "label": "F",
-          "text": "Hyponatremia"
-        }
-      ],
-      "source": {
-        "src": "assets/source138.png",
-        "alt": "Source question, section 3, item 38"
-      }
-    },
-    {
-      "id": 139,
-      "section": 3,
-      "number": 39,
-      "stem": "A 62-year-old woman with chronic renal disease comes to the physician for a follow-up examination. She is 157 cm (5 ft 2 in) tall and weighs 52 kg (115 lb); BMI is 21 kg/m². Her pulse is 78/min, and blood pressure is 140/100 mm Hg. Laboratory studies show anemia. Treatment with intravenous recombinant erythropoietin is started. Measurement of which of the following is most appropriate to monitor the effectiveness of this pharmacotherapy?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Arterial blood pH"
-        },
-        {
-          "label": "B",
-          "text": "Arterial pressure of carbon dioxide"
-        },
-        {
-          "label": "C",
-          "text": "Oxygen saturation of the blood"
-        },
-        {
-          "label": "D",
-          "text": "Plasma hemoglobin concentration"
-        },
-        {
-          "label": "E",
-          "text": "Serum urea nitrogen concentration"
-        }
-      ],
-      "source": {
-        "src": "assets/source139.png",
-        "alt": "Source question, section 3, item 39"
-      }
-    },
-    {
-      "id": 140,
-      "section": 3,
-      "number": 40,
-      "stem": "A 4-month-old boy is diagnosed with a rare autosomal recessive skeletal dysplasia involving abnormal endochondral bone formation. Genetic analysis shows null mutations in a gene for a protein that controls the traffic of vesicles into the Golgi complex. Electron microscopy of this patient's cells will most likely show which of the following findings?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Decreased rough endoplasmic reticulum"
-        },
-        {
-          "label": "B",
-          "text": "Decreased smooth endoplasmic reticulum"
-        },
-        {
-          "label": "C",
-          "text": "Dilated rough endoplasmic reticulum"
-        },
-        {
-          "label": "D",
-          "text": "Increased smooth endoplasmic reticulum"
-        },
-        {
-          "label": "E",
-          "text": "Large lysosomes"
-        },
-        {
-          "label": "F",
-          "text": "Small lysosomes"
-        }
-      ],
-      "source": {
-        "src": "assets/source140.png",
-        "alt": "Source question, section 3, item 40"
-      }
-    },
-    {
-      "id": 141,
-      "section": 3,
-      "number": 41,
-      "stem": "A 51-year-old man with a 3-month history of hepatitis B antigen-negative polyarteritis nodosa has progressive proximal muscle weakness and myalgia. A biopsy specimen of involved muscle would most likely show which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Central vacuolization with glycogen accumulation"
-        },
-        {
-          "label": "B",
-          "text": "Central vacuolization with lipid accumulation"
-        },
-        {
-          "label": "C",
-          "text": "Mitochondrial proliferation"
-        },
-        {
-          "label": "D",
-          "text": "Mucopolysaccharide deposition"
-        },
-        {
-          "label": "E",
-          "text": "Periodic acid-Schiff-positive intramyofibrillar vacuoles"
-        },
-        {
-          "label": "F",
-          "text": "Segmental ischemic necrosis"
-        }
-      ],
-      "source": {
-        "src": "assets/source141.png",
-        "alt": "Source question, section 3, item 41"
-      }
-    },
-    {
-      "id": 142,
-      "section": 3,
-      "number": 42,
-      "stem": "An 8-year-old girl is brought to the physician for a well-child examination. Her mother says that she has been well except for an occasional cold. Her immunizations are up to date. She is at the 50th percentile for height and 60th percentile for weight. Physical examination shows breast bud development and a few pubic hairs. The mother asks whether her daughter’s development is normal. Which of the following is the most appropriate initial response by the physician?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "“I am concerned that your daughter may have precocious puberty.”"
-        },
-        {
-          "label": "B",
-          "text": "“I think that your daughter is likely to begin menstruating in the next few months.”"
-        },
-        {
-          "label": "C",
-          "text": "“I would like to order laboratory studies to ensure that your daughter’s development is normal.”"
-        },
-        {
-          "label": "D",
-          "text": "“Your daughter’s breast development is somewhat less than might be expected for her age.”"
-        },
-        {
-          "label": "E",
-          "text": "“Your daughter’s development is normal.”"
-        }
-      ],
-      "source": {
-        "src": "assets/source142.png",
-        "alt": "Source question, section 3, item 42"
-      }
-    },
-    {
-      "id": 143,
-      "section": 3,
-      "number": 43,
-      "stem": "An 18-year-old woman comes to the physician because of progressive fever, general malaise, and blood in her urine since she began oral antibiotic therapy for a urinary tract infection 5 days ago. She also has a 3-day history of a rash. Her temperature is 38°C (100.4°F), pulse is 75/min, respirations are 12/min, and blood pressure is 125/80 mm Hg. Physical examination shows a petechial rash over the chest, back, and upper and lower extremities. Urinalysis shows:\n\nWhich of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Acute tubular necrosis"
-        },
-        {
-          "label": "B",
-          "text": "Glomerulonephritis"
-        },
-        {
-          "label": "C",
-          "text": "IgA nephropathy"
-        },
-        {
-          "label": "D",
-          "text": "Interstitial nephritis"
-        },
-        {
-          "label": "E",
-          "text": "Papillary necrosis"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "An 18-year-old woman comes to the physician because of progressive fever, general malaise, and blood in her urine since she began oral antibiotic therapy for a urinary tract infection 5 days ago. She also has a 3-day history of a rash. Her temperature is 38°C (100.4°F), pulse is 75/min, respirations are 12/min, and blood pressure is 125/80 mm Hg. Physical examination shows a petechial rash over the chest, back, and upper and lower extremities. Urinalysis shows:"
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "Blood",
-              "3+"
-            ],
-            [
-              "Protein",
-              "1+"
-            ],
-            [
-              "Leukocytes",
-              "150/hpf"
-            ],
-            [
-              "Eosinophils",
-              "30%"
-            ]
-          ]
-        },
-        {
-          "type": "text",
-          "text": "Which of the following is the most likely diagnosis?"
-        }
-      ],
-      "source": {
-        "src": "assets/source143.png",
-        "alt": "Source question, section 3, item 43"
-      }
-    },
-    {
-      "id": 144,
-      "section": 3,
-      "number": 44,
-      "stem": "A 70-year-old man comes to the physician because of difficulty sleeping since his wife died 8 months ago. He states that he sometimes wakes up an hour earlier than usual without being able to go back to sleep. He also often cries when he thinks about his wife. He tells the physician that he once briefly followed a woman down the street who resembled her. The patient continues to enjoy visits with his grandchildren and remains an active member of his bowling team. He does not have any other depressive symptoms or suicidal ideation. Physical examination shows no abnormalities. Which of the following is the most appropriate initial action by the physician?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Schedule regular appointments to monitor the patient"
-        },
-        {
-          "label": "B",
-          "text": "Obtain neuropsychological testing"
-        },
-        {
-          "label": "C",
-          "text": "Order a sleep study"
-        },
-        {
-          "label": "D",
-          "text": "Prescribe antidepressant therapy"
-        },
-        {
-          "label": "E",
-          "text": "Prescribe diphenhydramine"
-        }
-      ],
-      "source": {
-        "src": "assets/source144.png",
-        "alt": "Source question, section 3, item 44"
-      }
-    },
-    {
-      "id": 145,
-      "section": 3,
-      "number": 45,
-      "stem": "A 24-year-old woman was stung on her right thumb by a bee 30 minutes ago. She develops an urticarial lesion at the site of the sting. Six hours later, the area has become indurated and firm. Which of the following explains the induration at the site of the sting?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Decrease in the expression of adhesion molecules on vascular endothelial cells"
-        },
-        {
-          "label": "B",
-          "text": "Decrease in serum C-reactive protein concentration"
-        },
-        {
-          "label": "C",
-          "text": "Influx of macrophages producing interleukin-1 (IL-1), IL-6, and tumor necrosis factor-a"
-        },
-        {
-          "label": "D",
-          "text": "Lysis of endothelial cells by the alternative complement pathway"
-        },
-        {
-          "label": "E",
-          "text": "Vasoconstriction"
-        }
-      ],
-      "source": {
-        "src": "assets/source145.png",
-        "alt": "Source question, section 3, item 45"
-      }
-    },
-    {
-      "id": 146,
-      "section": 3,
-      "number": 46,
-      "stem": "A 27-year-old woman comes to the physician because she is concerned that she may have sleep apnea. Her husband recently told her that he has heard her snoring twice during the past year. The patient goes to bed at 10:30 pm and rises at 7 am. She feels rested in the morning and has no daytime sleepiness. She is 157 cm (5 ft 2 in) tall and weighs 58 kg (128 lb); BMI is 23 kg/m². Her pulse is 60/min, and blood pressure is 115/65 mm Hg. Physical examination shows no abnormalities. Which of the following is the most appropriate initial action by the physician?",
       "choices": [
         {
           "label": "A",
@@ -5694,531 +3605,1002 @@ window.EXAM_DATA = {
         },
         {
           "label": "B",
-          "text": "Recommend that the patient keep a sleep diary"
+          "text": "Application of a sling only"
         },
         {
           "label": "C",
-          "text": "Order an arterial blood gas analysis"
+          "text": "Application of a bandage with a sling"
         },
         {
           "label": "D",
-          "text": "Refer the patient for polysomnography"
+          "text": "Cast immobilization"
         },
         {
           "label": "E",
-          "text": "Initiate treatment with a continuous positive airway pressure device"
+          "text": "Open reduction"
         }
       ],
       "source": {
-        "src": "assets/source146.png",
-        "alt": "Source question, section 3, item 46"
+        "src": "assets/source079.webp",
+        "alt": "Original question 79"
       }
     },
     {
-      "id": 147,
-      "section": 3,
-      "number": 47,
-      "stem": "An 83-year-old man comes to the physician because of a 3-day history of painful blisters on his torso. His pulse is 72/min, and blood pressure is 125/85 mm Hg. Physical examination shows numerous 0.5- to 1-cm, clear-fluid-filled, tense blisters over the trunk. Histopathologic examination of a biopsy specimen from the affected area shows a subepidermal blister. Production of autoantibodies directed against which of the following structures best explains the findings in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Bullous pemphigoid antigen"
-        },
-        {
-          "label": "B",
-          "text": "Collagen, type VII"
-        },
-        {
-          "label": "C",
-          "text": "Cytokeratin"
-        },
-        {
-          "label": "D",
-          "text": "Desmoplakin"
-        },
-        {
-          "label": "E",
-          "text": "Plakoglobin"
-        }
-      ],
-      "source": {
-        "src": "assets/source147.png",
-        "alt": "Source question, section 3, item 47"
-      }
-    },
-    {
-      "id": 148,
-      "section": 3,
-      "number": 48,
-      "stem": "A42-year-old man with hepatitis C undergoes a liver biopsy. Pathologic examination shows lymphocytic infiltration and collagen deposition. These findings are most characteristic of which of the following inflammatory processes?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Abscess formation"
-        },
-        {
-          "label": "B",
-          "text": "Chronic inflammation"
-        },
-        {
-          "label": "C",
-          "text": "Granuloma formation"
-        },
-        {
-          "label": "D",
-          "text": "Purulent exudate"
-        },
-        {
-          "label": "E",
-          "text": "Tissue necrosis"
-        }
-      ],
-      "source": {
-        "src": "assets/source148.png",
-        "alt": "Source question, section 3, item 48"
-      }
-    },
-    {
-      "id": 149,
-      "section": 3,
-      "number": 49,
-      "stem": "A 76-year-old man with a 1-month history of a pulsatile abdominal mass is diagnosed with an abdominal aortic aneurysm. CT scans of the abdomen with contrast also showed an incidental finding of a horseshoe kidney. In this setting, the surgical approach to repair of the aneurysm in this patient is most likely to be further complicated by the presence of which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Abnormal origin of the superior mesenteric artery"
-        },
-        {
-          "label": "B",
-          "text": "Anomalous origins of multiple renal arteries to each kidney"
-        },
-        {
-          "label": "C",
-          "text": "Friability of vascular tissue as a result of collagen synthesis abnormalities"
-        },
-        {
-          "label": "D",
-          "text": "Multiple ureters with abnormal courses"
-        },
-        {
-          "label": "E",
-          "text": "Tumors with malignant degeneration"
-        }
-      ],
-      "source": {
-        "src": "assets/source149.png",
-        "alt": "Source question, section 3, item 49"
-      }
-    },
-    {
-      "id": 150,
-      "section": 3,
-      "number": 50,
-      "stem": "An 18-year-old man is brought to the emergency department because of anxiety and confusion for 6 hours. He has not had visual or auditory hallucinations. He appears cachectic and older than his age. His temperature is 38.2°C (100.8°F), pulse is 130/min, respirations are 14/min, and blood pressure is 180/110 mm Hg. Physical examination shows diaphoresis, pupillary dilation, and muscle weakness. The patient undergoes gastric emptying followed by charcoal treatment. Toxicology screening will most likely be positive for which of the following substances?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Amphetamines"
-        },
-        {
-          "label": "B",
-          "text": "Barbiturates"
-        },
-        {
-          "label": "C",
-          "text": "Benzodiazepines"
-        },
-        {
-          "label": "D",
-          "text": "Marijuana"
-        },
-        {
-          "label": "E",
-          "text": "Opiates"
-        }
-      ],
-      "source": {
-        "src": "assets/source150.png",
-        "alt": "Source question, section 3, item 50"
-      }
-    },
-    {
-      "id": 151,
-      "section": 4,
-      "number": 1,
-      "stem": "To determine whether children of workers in a lead foundry sustain neurologic damage from exposure to dust on their parents' clothing, a test for motor skills was given to 30 first-graders whose parents had worked at the foundry for 5 years or longer and to 30 controls. Which of the following groups of children would be the proper control group for this study?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "First-graders living with guardians or relatives who worked at the foundry for 5 years or longer"
-        },
-        {
-          "label": "B",
-          "text": "First-graders whose parents had never worked at the foundry"
-        },
-        {
-          "label": "C",
-          "text": "First-graders with motor impairment whose parents had never worked at the foundry"
-        },
-        {
-          "label": "D",
-          "text": "First-graders without motor impairment whose parents had worked at the foundry for 5 years or longer"
-        },
-        {
-          "label": "E",
-          "text": "Random sample of school children from the same community"
-        }
-      ],
-      "source": {
-        "src": "assets/source151.png",
-        "alt": "Source question, section 4, item 1"
-      }
-    },
-    {
-      "id": 152,
-      "section": 4,
-      "number": 2,
-      "stem": "A 55-year-old woman comes to the physician because of a 3-month history of shortness of breath. She takes a daily multivitamin. Her pulse is 98/min, respirations are 28/min, and blood pressure is 133/88 mm Hg. Scattered crackles are heard over the lung bases. Laboratory studies show:\n\nAn x-ray of the chest shows enlarged hilar lymph nodes and reticulonodular infiltrates in the upper lung fields. Analysis of a biopsy specimen of one of the enlarged lymph nodes shows noncaseating granulomas. Which of the following additional serum findings are most likely in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "↑ / ↑",
-          "cells": [
-            "↑",
-            "↑"
-          ]
-        },
-        {
-          "label": "B",
-          "text": "↑ / normal",
-          "cells": [
-            "↑",
-            "normal"
-          ]
-        },
-        {
-          "label": "C",
-          "text": "↑ / ↓",
-          "cells": [
-            "↑",
-            "↓"
-          ]
-        },
-        {
-          "label": "D",
-          "text": "↓ / ↑",
-          "cells": [
-            "↓",
-            "↑"
-          ]
-        },
-        {
-          "label": "E",
-          "text": "↓ / normal",
-          "cells": [
-            "↓",
-            "normal"
-          ]
-        },
-        {
-          "label": "F",
-          "text": "↓ / ↓",
-          "cells": [
-            "↓",
-            "↓"
-          ]
-        }
-      ],
+      "id": 80,
+      "stem": "A 35-year-old woman comes to the clinic because of a 4-month history of progressive fatigue when running or walking long distances. She also has had occasional episodes of mild shortness of breath and light-headedness that resolve with rest. Medical history is remarkable for hypertension and type 2 diabetes mellitus that both resolved 3 years ago after she underwent Roux-en-Y gastric bypass. Since the procedure, she has lost 45 kg (100 lb). Her only medication is a multivitamin with iron, calcium, and vitamin D. She drinks three to four glasses of wine weekly; she does not smoke cigarettes or use other substances. She exercises by walking, running, or doing yoga five times weekly. She is 165 cm (5 ft 5 in) tall and weighs 70 kg (155 lb); BMI is 26 kg/m². Temperature is 36.5°C (97.7°F), pulse is 98/min, respirations are 14/min, and blood pressure is 110/60 mm Hg. Examination shows no abnormalities except for pale conjunctivae. Results of laboratory studies are shown:\n\nWhich of the following is the most appropriate next step in management?",
       "blocks": [
         {
           "type": "text",
-          "text": "A 55-year-old woman comes to the physician because of a 3-month history of shortness of breath. She takes a daily multivitamin. Her pulse is 98/min, respirations are 28/min, and blood pressure is 133/88 mm Hg. Scattered crackles are heard over the lung bases. Laboratory studies show:"
+          "text": "A 35-year-old woman comes to the clinic because of a 4-month history of progressive fatigue when running or walking long distances. She also has had occasional episodes of mild shortness of breath and light-headedness that resolve with rest. Medical history is remarkable for hypertension and type 2 diabetes mellitus that both resolved 3 years ago after she underwent Roux-en-Y gastric bypass. Since the procedure, she has lost 45 kg (100 lb). Her only medication is a multivitamin with iron, calcium, and vitamin D. She drinks three to four glasses of wine weekly; she does not smoke cigarettes or use other substances. She exercises by walking, running, or doing yoga five times weekly. She is 165 cm (5 ft 5 in) tall and weighs 70 kg (155 lb); BMI is 26 kg/m². Temperature is 36.5°C (97.7°F), pulse is 98/min, respirations are 14/min, and blood pressure is 110/60 mm Hg. Examination shows no abnormalities except for pale conjunctivae. Results of laboratory studies are shown:"
         },
         {
           "type": "table",
           "rows": [
             [
-              "Leukocyte count",
-              "8000/mm³"
+              "Hematocrit",
+              "24%"
             ],
             [
-              "Serum"
+              "Hemoglobin",
+              "8.0 g/dL"
             ],
             [
-              "Ca²⁺",
-              "12 mg/dL"
+              "MCV",
+              "105 μm³"
             ],
             [
-              "Urea nitrogen",
-              "10 mg/dL"
+              "WBC",
+              "4500/mm³"
             ],
             [
-              "Creatinine",
-              "1 mg/dL"
-            ],
-            [
-              "Phosphorus",
-              "4.2 mg/dL"
+              "Platelet count",
+              "155,000/mm³"
             ]
           ]
         },
         {
           "type": "text",
-          "text": "An x-ray of the chest shows enlarged hilar lymph nodes and reticulonodular infiltrates in the upper lung fields. Analysis of a biopsy specimen of one of the enlarged lymph nodes shows noncaseating granulomas. Which of the following additional serum findings are most likely in this patient?"
+          "text": "Which of the following is the most appropriate next step in management?"
         }
       ],
-      "choiceHeadings": [
-        "Parathyroid Hormone",
-        "1,25-Dihydroxycholecalciferol"
-      ],
-      "source": {
-        "src": "assets/source152.png",
-        "alt": "Source question, section 4, item 2"
-      }
-    },
-    {
-      "id": 153,
-      "section": 4,
-      "number": 3,
-      "stem": "A 26-year-old man undergoes colonoscopy because of tenesmus and bloody diarrhea. The appearance of the intestine from the rectum to the mid-ascending colon is shown in the gross specimen. The terminal ileum appears normal. A biopsy specimen from the circled site on the photograph seen on the right shows microabscesses within the crypts and depletion of mucus from goblet cells. Which of the following is the most likely diagnosis?",
       "choices": [
         {
           "label": "A",
-          "text": "Amebic dysentery"
+          "text": "Intramuscular vitamin B₁₂ (cyanocobalamin) therapy"
         },
         {
           "label": "B",
-          "text": "Collagenous colitis"
+          "text": "Intravenous iron therapy"
         },
         {
           "label": "C",
-          "text": "Crohn disease"
+          "text": "Oral folic acid therapy"
         },
         {
           "label": "D",
-          "text": "Ischemic bowel disease"
-        },
-        {
-          "label": "E",
-          "text": "Ulcerative colitis"
+          "text": "Transfusion of packed red blood cells"
         }
       ],
-      "figures": [
-        {
-          "src": "assets/figure153.png",
-          "alt": "Gross specimen and accompanying annotated photograph"
-        }
-      ],
+      "source": {
+        "src": "assets/source080.webp",
+        "alt": "Original question 80"
+      }
+    },
+    {
+      "id": 81,
+      "stem": "Patient Information\nAge: 17 years\nGender: F, self-identified\nRace/Ethnicity: unspecified\nSite of Care: clinic\n\nHistory\nReason for Visit/Chief Concern: \"I am having trouble sleeping.\"\nHistory of Present Illness:\n• 2-month history of waking up early in the morning with difficulty falling back to sleep\n• over-the-counter melatonin has not helped her sleep\n• feels tired all day and sad most of the time\n• has no interest in doing things she used to enjoy, such as playing basketball or spending time with her friends\n• has been skipping school frequently to stay at home\n• worries about what she will do after high school and feels \"alone\"\n• does not feel close with her parents and does not tell them much about what is going on in her life\n• feels like she is always eating but is never really hungry; has had a 2.3-kg (5-lb) weight gain since the start of school 3 months ago\nPast Medical History:\n• mild intermittent asthma well controlled with albuterol\nMedications:\n• inhaled albuterol prn for difficulty breathing\n• melatonin prn for difficulty sleeping\nVaccinations:\n• up-to-date\nAllergies:\n• no known drug allergies\nFamily History:\n• unknown; adopted as an infant and does not know her biological parents\nPsychosocial History:\n• lives at home with adoptive parents\n• currently in the 12th grade\n• attracted to males and had a boyfriend that she broke up with 6 months ago; has never been sexually active\n• tried alcoholic beverages and cannabis in the past but does not like how they make her feel, so she does not use them regularly\n\nPhysical Examination\n\n• Appearance: quiet, tearful at times; responds briefly to all questions\n• Skin: warm and well perfused; no rash; capillary refill time <2 seconds\n• HEENT: moist mucous membranes, clear oropharynx\n• Pulmonary: clear to auscultation; no wheezes\n• Cardiac: regular rhythm; no murmurs\n• Abdominal: nondistended; normoactive bowel sounds; soft, nontender\n• Neurologic: alert; no focal motor or sensory deficits\n• Psychiatric: depressed mood; no active suicidal ideation but says she thinks that \"everything would be better if I were not here\"\n\nQuestion: Which of the following is the most appropriate pharmacotherapy at this time?",
       "blocks": [
         {
-          "type": "figure",
-          "src": "assets/figure153.png",
-          "alt": "Gross specimen and accompanying annotated photograph"
+          "type": "text",
+          "text": "Patient Information\nAge: 17 years\nGender: F, self-identified\nRace/Ethnicity: unspecified\nSite of Care: clinic"
         },
         {
           "type": "text",
-          "text": "A 26-year-old man undergoes colonoscopy because of tenesmus and bloody diarrhea. The appearance of the intestine from the rectum to the mid-ascending colon is shown in the gross specimen. The terminal ileum appears normal. A biopsy specimen from the circled site on the photograph seen on the right shows microabscesses within the crypts and depletion of mucus from goblet cells. Which of the following is the most likely diagnosis?"
+          "text": "History\nReason for Visit/Chief Concern: \"I am having trouble sleeping.\"\nHistory of Present Illness:\n• 2-month history of waking up early in the morning with difficulty falling back to sleep\n• over-the-counter melatonin has not helped her sleep\n• feels tired all day and sad most of the time\n• has no interest in doing things she used to enjoy, such as playing basketball or spending time with her friends\n• has been skipping school frequently to stay at home\n• worries about what she will do after high school and feels \"alone\"\n• does not feel close with her parents and does not tell them much about what is going on in her life\n• feels like she is always eating but is never really hungry; has had a 2.3-kg (5-lb) weight gain since the start of school 3 months ago\nPast Medical History:\n• mild intermittent asthma well controlled with albuterol\nMedications:\n• inhaled albuterol prn for difficulty breathing\n• melatonin prn for difficulty sleeping\nVaccinations:\n• up-to-date\nAllergies:\n• no known drug allergies\nFamily History:\n• unknown; adopted as an infant and does not know her biological parents\nPsychosocial History:\n• lives at home with adoptive parents\n• currently in the 12th grade\n• attracted to males and had a boyfriend that she broke up with 6 months ago; has never been sexually active\n• tried alcoholic beverages and cannabis in the past but does not like how they make her feel, so she does not use them regularly"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "37.0°C\n(98.6°F)",
+              "80/min",
+              "12/min",
+              "110/60 mm Hg",
+              "98%\non RA",
+              "174 cm\n(5 ft 9 in)\n95th %ile",
+              "80 kg\n(176 lb)\n95th %ile",
+              "26.4 kg/m²\n89th %ile"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: quiet, tearful at times; responds briefly to all questions\n• Skin: warm and well perfused; no rash; capillary refill time <2 seconds\n• HEENT: moist mucous membranes, clear oropharynx\n• Pulmonary: clear to auscultation; no wheezes\n• Cardiac: regular rhythm; no murmurs\n• Abdominal: nondistended; normoactive bowel sounds; soft, nontender\n• Neurologic: alert; no focal motor or sensory deficits\n• Psychiatric: depressed mood; no active suicidal ideation but says she thinks that \"everything would be better if I were not here\""
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most appropriate pharmacotherapy at this time?"
         }
       ],
-      "source": {
-        "src": "assets/source153.png",
-        "alt": "Source question, section 4, item 3"
-      }
-    },
-    {
-      "id": 154,
-      "section": 4,
-      "number": 4,
-      "stem": "A previously healthy 52-year-old man is brought to the physician because of a 2-month history of progressive difficulty swallowing, double vision, and slurred speech. His vital signs are within normal limits. Physical examination shows ptosis of the eyelids and a waddling gait. Muscle strength testing shows fatigable weakness of the neck, arms, hands, and fingers. Repetitive nerve stimulation shows a 25% decrease in muscle action potentials in several muscles. Which of the following mechanisms is the most likely cause of this patient's disease?",
       "choices": [
         {
           "label": "A",
-          "text": "Binding of acetylcholine by an antibody"
+          "text": "Amitriptyline"
         },
         {
           "label": "B",
-          "text": "Binding of antibody to the acetylcholine receptor"
+          "text": "Escitalopram"
         },
         {
           "label": "C",
-          "text": "Decreased acetylcholine production"
+          "text": "Lithium sulfate"
         },
         {
           "label": "D",
-          "text": "Decreased release of acetylcholine from the receptor"
+          "text": "Mirtazapine"
         },
         {
           "label": "E",
-          "text": "Decreased reuptake of acetylcholine"
+          "text": "Zolpidem"
         }
       ],
       "source": {
-        "src": "assets/source154.png",
-        "alt": "Source question, section 4, item 4"
+        "src": "assets/source081.webp",
+        "alt": "Original question 81"
       }
     },
     {
-      "id": 155,
-      "section": 4,
-      "number": 5,
-      "stem": "A 16-year-old boy is brought to the emergency department 30 minutes after he dove into a 3-foot-deep swimming pool at night. On examination, he is unable to move the right upper and lower extremities. The most likely cause of the movement deficits in this patient is damage to which of the following labeled regions in the photograph of a cross section of the spinal cord shown?",
+      "id": 82,
+      "stem": "The director of a cardiac surgery group at an urban medical center would like to improve its performance related to the control of postoperative blood glucose concentrations. The director reviewed relevant publications from the past 10 years and found that patients who have blood glucose concentrations of less than 150 mg/dL have a decreased risk of infection postoperatively. The director subsequently implements a protocol for perioperative patients that includes hourly blood glucose testing with concomitant titrated intravenous insulin dosing. Two months after this intervention is implemented, the director measures the incidence of hypoglycemia in patients who have undergone cardiac surgery at the medical center. Which of the following best describes this assessment?",
       "choices": [
         {
           "label": "A",
-          "text": ""
+          "text": "Balancing measure"
         },
         {
           "label": "B",
-          "text": ""
+          "text": "Incidental finding"
         },
         {
           "label": "C",
-          "text": ""
+          "text": "Management outcome"
         },
         {
           "label": "D",
-          "text": ""
+          "text": "Patient-centered assessment"
+        }
+      ],
+      "source": {
+        "src": "assets/source082.webp",
+        "alt": "Original question 82"
+      }
+    },
+    {
+      "id": 83,
+      "stem": "A 50-year-old man comes to the office to request the herpes zoster vaccine. He has mild, persistent asthma well controlled with daily inhaled fluticasone therapy during the past 5 years. He says that he has episodes of wheezing, chest tightness, and cough one to two times weekly; these symptoms awaken him at night once or twice monthly. He has no other history of major medical illness and takes no other medications. Vital signs are within normal limits. Physical examination shows no abnormalities. Prior to administration of the herpes zoster vaccine, the most appropriate next step in treatment is to switch fluticasone to which of the following drugs?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Inhaled budesonide"
+        },
+        {
+          "label": "B",
+          "text": "Inhaled salmeterol"
+        },
+        {
+          "label": "C",
+          "text": "Oral betamethasone"
+        },
+        {
+          "label": "D",
+          "text": "Oral prednisone"
         },
         {
           "label": "E",
-          "text": ""
+          "text": "No change in pharmacotherapy is indicated"
+        }
+      ],
+      "source": {
+        "src": "assets/source083.webp",
+        "alt": "Original question 83"
+      }
+    },
+    {
+      "id": 84,
+      "stem": "A 21-year-old woman comes to the clinic because of a 3-week history of progressive fatigue, increased thirst, and increased urinary frequency. She feels thirsty despite drinking more water than usual. Her appetite also has increased during this time, but she thinks she may have lost some weight. She has no history of serious illness or operative procedures and takes no medications. She does not smoke cigarettes or drink alcoholic beverages. She is 163 cm (5 ft 4 in) tall and weighs 50 kg (111 lb), which is a 4.5-kg (10-lb) weight loss since her last examination; BMI is 19 kg/m². Temperature is 37.0°C (98.6°F), pulse is 110/min, respirations are 20/min, and blood pressure is 110/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Physical examination discloses no abnormalities. Results of which of the following laboratory studies are most likely to be abnormal in this patient?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hemoglobin A₁c"
+        },
+        {
+          "label": "B",
+          "text": "24-Hour urine cortisol"
+        },
+        {
+          "label": "C",
+          "text": "Serum follicle-stimulating hormone concentration"
+        },
+        {
+          "label": "D",
+          "text": "Serum TSH concentration"
+        },
+        {
+          "label": "E",
+          "text": "Urine protein concentration"
+        }
+      ],
+      "source": {
+        "src": "assets/source084.webp",
+        "alt": "Original question 84"
+      }
+    },
+    {
+      "id": 85,
+      "stem": "A 32-year-old woman comes to the office because of a 1-day history of severe back pain that radiates down her legs, dragging of her right leg, and difficulty emptying her bladder. She also has a 3-day history of tingling and numbness that began in her feet and progressed up her calves and thighs to her waist. She has not had fever, headache, vision changes, or changes in muscle strength in her arms. One week ago, she had an upper respiratory tract infection with nonproductive cough. She takes no medications. Temperature is 37.0°C (98.6°F), pulse is 84/min, respirations are 18/min, and blood pressure is 132/78 mm Hg. She appears anxious but not in distress. Physical examination discloses mild lower abdominal tenderness and midline fullness. Deep tendon reflexes are absent in the lower extremities. Sensation to pinprick is decreased below the umbilicus. Placement of a urinary catheter drains 1 L of clear urine. MRI of the spine is most likely to show which of the following findings in this patient?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Demyelinating lesion"
+        },
+        {
+          "label": "B",
+          "text": "Epidural abscess"
+        },
+        {
+          "label": "C",
+          "text": "Intramedullary mass"
+        },
+        {
+          "label": "D",
+          "text": "Syrinx"
+        },
+        {
+          "label": "E",
+          "text": "Vertebral collapse"
+        }
+      ],
+      "source": {
+        "src": "assets/source085.webp",
+        "alt": "Original question 85"
+      }
+    },
+    {
+      "id": 86,
+      "stem": "A 22-year-old woman is brought to the emergency department by her boyfriend 30 minutes after he found her unresponsive in the bathroom. He last saw her 20 minutes prior to this, and she had appeared healthy. He says that she has no known history of major medical illness, but that she has used heroin in the past. Her temperature is 37.0°C (98.6°F), pulse is 80/min, and blood pressure is 98/60 mm Hg. She is obtunded and only responds to painful stimuli. Which of the following sets of findings is most likely in this patient at this time?",
+      "choiceHeadings": [
+        "Respirations (/min)",
+        "Pco₂ (mm Hg)",
+        "Po₂ (mm Hg)"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "6 / 80 / 45",
+          "cells": [
+            "6",
+            "80",
+            "45"
+          ]
+        },
+        {
+          "label": "B",
+          "text": "10 / 40 / 65",
+          "cells": [
+            "10",
+            "40",
+            "65"
+          ]
+        },
+        {
+          "label": "C",
+          "text": "12 / 60 / 80",
+          "cells": [
+            "12",
+            "60",
+            "80"
+          ]
+        },
+        {
+          "label": "D",
+          "text": "16 / 80 / 65",
+          "cells": [
+            "16",
+            "80",
+            "65"
+          ]
+        },
+        {
+          "label": "E",
+          "text": "20 / 20 / 65",
+          "cells": [
+            "20",
+            "20",
+            "65"
+          ]
+        }
+      ],
+      "source": {
+        "src": "assets/source086.webp",
+        "alt": "Original question 86"
+      }
+    },
+    {
+      "id": 87,
+      "stem": "A 27-year-old primigravid woman at 24 weeks' gestation is brought to the emergency department because of a 2-hour history of contractions every 3 minutes that last 60 seconds. Her pregnancy had been uncomplicated. She has no history of serious illness or operative procedures. The cervix is 4 cm dilated and 75% effaced; the vertex is at -1 station. The membranes are intact. The remainder of the examination shows no abnormalities. The patient asks what can be done to halt preterm labor. The physician reviews a recent randomized trial in which 10% of women in preterm labor who receive a tocolytic agent deliver within 48 hours versus 14% of those in a placebo group (p=0.23). Based on these data, which of the following best describes this patient's risk for delivering within 48 hours of tocolysis relative to expectant management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "23% Less likely"
+        },
+        {
+          "label": "B",
+          "text": "23% More likely"
+        },
+        {
+          "label": "C",
+          "text": "40% Less likely"
+        },
+        {
+          "label": "D",
+          "text": "40% More likely"
+        },
+        {
+          "label": "E",
+          "text": "No less likely to deliver within 48 hours"
+        }
+      ],
+      "source": {
+        "src": "assets/source087.webp",
+        "alt": "Original question 87"
+      }
+    },
+    {
+      "id": 88,
+      "stem": "Patient Information\nAge: 10 years\nGender: M, self-identified\nRace/Ethnicity: African American, self-identified\nSite of Care: office\n\nHistory\nReason for Visit/Chief Concern: \"My left knee hurts.\"\nHistory of Present Illness:\n• 1-month history of daily left knee pain that has worsened during the past week\n• pain is worse later in the day or with activity\n• rates pain as a 4 on a 10-point scale; worse with running\n• plays soccer and has to occasionally sit out of practice and games because of pain\n• application of ice to the knee after playing soccer provides moderate relief\n• no known trauma or knee injuries\n• no difficulty sleeping\nPast Medical History:\n• no serious illnesses\nMedications:\n• ibuprofen prn for pain\nVaccinations:\n• up-to-date\nAllergies:\n• no known drug allergies\n\nPhysical Examination\n\n• Appearance: alert, cooperative, comfortable\n• Extremities: no warmth, edema, effusion, or tenderness of the left knee joint; point tenderness of the left tibial tuberosity; left tibial tuberosity appears larger than right; full range of motion of the left lower extremity; examination of the right knee discloses no abnormalities\n\nQuestion: Which of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 10 years\nGender: M, self-identified\nRace/Ethnicity: African American, self-identified\nSite of Care: office"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"My left knee hurts.\"\nHistory of Present Illness:\n• 1-month history of daily left knee pain that has worsened during the past week\n• pain is worse later in the day or with activity\n• rates pain as a 4 on a 10-point scale; worse with running\n• plays soccer and has to occasionally sit out of practice and games because of pain\n• application of ice to the knee after playing soccer provides moderate relief\n• no known trauma or knee injuries\n• no difficulty sleeping\nPast Medical History:\n• no serious illnesses\nMedications:\n• ibuprofen prn for pain\nVaccinations:\n• up-to-date\nAllergies:\n• no known drug allergies"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "37.0°C\n(98.6°F)",
+              "86/min",
+              "16/min",
+              "116/72 mm Hg",
+              "100%\non RA",
+              "139 cm\n(4 ft 7 in)\n50th %ile",
+              "32 kg\n(71 lb)\n50th %ile",
+              "16.6 kg/m²\n48th %ile"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: alert, cooperative, comfortable\n• Extremities: no warmth, edema, effusion, or tenderness of the left knee joint; point tenderness of the left tibial tuberosity; left tibial tuberosity appears larger than right; full range of motion of the left lower extremity; examination of the right knee discloses no abnormalities"
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most likely diagnosis?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Compartment syndrome"
+        },
+        {
+          "label": "B",
+          "text": "Enthesitis"
+        },
+        {
+          "label": "C",
+          "text": "Fracture of the tibia"
+        },
+        {
+          "label": "D",
+          "text": "Osteochondritis dissecans"
+        },
+        {
+          "label": "E",
+          "text": "Osteomyelitis"
+        }
+      ],
+      "source": {
+        "src": "assets/source088.webp",
+        "alt": "Original question 88"
+      }
+    },
+    {
+      "id": 89,
+      "stem": "A previously healthy 52-year-old man is brought to the emergency department because of right lower leg pain that began this morning and has become increasingly severe with walking. He has smoked one pack of cigarettes daily for 30 years and drinks two to three beers daily. Vital signs are within normal limits. Examination of the right leg shows calf tenderness. There is no pedal edema. Serum D-dimer concentration is increased. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Duplex ultrasonography of the lower extremities"
+        },
+        {
+          "label": "B",
+          "text": "Impedance plethysmography"
+        },
+        {
+          "label": "C",
+          "text": "Inpatient intravenous heparin therapy"
+        },
+        {
+          "label": "D",
+          "text": "Outpatient enoxaparin therapy"
+        },
+        {
+          "label": "E",
+          "text": "Outpatient apixaban therapy"
+        }
+      ],
+      "source": {
+        "src": "assets/source089.webp",
+        "alt": "Original question 89"
+      }
+    },
+    {
+      "id": 90,
+      "stem": "A 16-year-old girl is brought to the clinic because of a 6-month history of worsening anxiety and depressed mood. During this time, she also has had insomnia and occasional thoughts of not wanting to live anymore because \"I'm just so tired of worrying about everything all of the time; it's like my brain doesn't get a break.\" She reports constant worry about her academic performance and safety of family members. She has generalized anxiety disorder and sees a therapist weekly. The patient takes no prescription medications. Vital signs are within normal limits. Physical examination discloses no abnormalities. The patient states that she has had suicidal thoughts but has no current plan to harm herself or others. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amitriptyline therapy"
+        },
+        {
+          "label": "B",
+          "text": "Lorazepam therapy"
+        },
+        {
+          "label": "C",
+          "text": "MRI of the brain"
+        },
+        {
+          "label": "D",
+          "text": "Psychiatric hospitalization"
+        },
+        {
+          "label": "E",
+          "text": "Sertraline therapy"
         },
         {
           "label": "F",
-          "text": ""
+          "text": "Zolpidem therapy"
+        }
+      ],
+      "source": {
+        "src": "assets/source090.webp",
+        "alt": "Original question 90"
+      }
+    },
+    {
+      "id": 91,
+      "stem": "Patient Information\nAge: 21 years\nGender: F, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: office\n\nHistory\nReason for Visit/Chief Concern: \"I had blurry vision and now I have a headache.\"\nHistory of Present Illness:\n• developed blurred vision in right eye 2 hours ago while taking an examination for graduate school class\n• blurriness began in center of visual field and gradually expanded\n• blurred vision resolved spontaneously after 20 minutes\n• reports 90-minute history of left-sided headache\n• describes headache as pounding\n• felt nauseated by odor of classmate's cologne\n• managed to complete her examination before coming to office\n• now asks to lie down in a dark room because she feels fatigued\nPast Medical History:\n• asthma\n• motion sickness\nMedications:\n• oral contraceptive\n• albuterol (inhaled)\nAllergies:\n• penicillin (rash)\nFamily History:\n• patient is adopted; family history unknown\nPsychosocial History:\n• drinks two alcoholic beverages weekly\n• occasionally smokes cannabis\n• does not smoke cigarettes\n• reports increased stress since studying for examination during past 2 days\n\nPhysical Examination\n\n• Appearance: lying supine on examination table\n• Skin: no lesions, bruises, or discoloration\n• HEENT: no papilledema; pupils reactive to light; visual fields are full to confrontation\n• Neck: nontender to palpation; no meningismus\n• Pulmonary: mild expiratory wheezes bilaterally\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Abdominal: nontender to palpation; no organomegaly\n• Neurologic: fully oriented; cranial nerves intact; muscle strength 5/5 in upper and lower extremities\n\nQuestion: Which of the following is the most appropriate diagnostic study at this time?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 21 years\nGender: F, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: office"
         },
         {
-          "label": "G",
-          "text": ""
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"I had blurry vision and now I have a headache.\"\nHistory of Present Illness:\n• developed blurred vision in right eye 2 hours ago while taking an examination for graduate school class\n• blurriness began in center of visual field and gradually expanded\n• blurred vision resolved spontaneously after 20 minutes\n• reports 90-minute history of left-sided headache\n• describes headache as pounding\n• felt nauseated by odor of classmate's cologne\n• managed to complete her examination before coming to office\n• now asks to lie down in a dark room because she feels fatigued\nPast Medical History:\n• asthma\n• motion sickness\nMedications:\n• oral contraceptive\n• albuterol (inhaled)\nAllergies:\n• penicillin (rash)\nFamily History:\n• patient is adopted; family history unknown\nPsychosocial History:\n• drinks two alcoholic beverages weekly\n• occasionally smokes cannabis\n• does not smoke cigarettes\n• reports increased stress since studying for examination during past 2 days"
         },
         {
-          "label": "H",
-          "text": ""
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "37.0°C\n(98.6°F)",
+              "74/min",
+              "18/min",
+              "120/72 mm Hg",
+              "99%\non RA",
+              "152 cm\n(5 ft)",
+              "58 kg\n(128 lb)",
+              "25 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: lying supine on examination table\n• Skin: no lesions, bruises, or discoloration\n• HEENT: no papilledema; pupils reactive to light; visual fields are full to confrontation\n• Neck: nontender to palpation; no meningismus\n• Pulmonary: mild expiratory wheezes bilaterally\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Abdominal: nontender to palpation; no organomegaly\n• Neurologic: fully oriented; cranial nerves intact; muscle strength 5/5 in upper and lower extremities"
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most appropriate diagnostic study at this time?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "EEG"
+        },
+        {
+          "label": "B",
+          "text": "Lumbar puncture for opening pressure and cerebrospinal fluid analysis"
+        },
+        {
+          "label": "C",
+          "text": "MRI of the brain with and without contrast"
+        },
+        {
+          "label": "D",
+          "text": "Toxicology screening of urine"
+        },
+        {
+          "label": "E",
+          "text": "No diagnostic study is indicated"
+        }
+      ],
+      "source": {
+        "src": "assets/source091.webp",
+        "alt": "Original question 91"
+      }
+    },
+    {
+      "id": 92,
+      "stem": "An 85-year-old woman, who has advanced breast cancer, is receiving home hospice care. Her son, who is her primary caregiver, calls her primary physician because she has a 4-hour history of confusion in addition to back pain, which has been increasingly severe during the past week. Medications are sublingual morphine, sublingual lorazepam, topical diclofenac, and bisacodyl suppositories; doses already have been administered for the day. The physician has been caring for this patient for 15 years and knows that she finds comfort in her spirituality, values her independence, has a low tolerance for pain, and has expressed a desire to receive her end-of-life care at home. The patient's son says that his mother's eyes are closed, and her eyebrows are furrowed. She continuously attempts to shift her position in bed and is muttering incomprehensibly. Which of the following is the most appropriate next step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Advise the son that his mother's death is imminent"
+        },
+        {
+          "label": "B",
+          "text": "Advise the son to add lavender aromatherapy to his mother's room"
+        },
+        {
+          "label": "C",
+          "text": "Advise the son to administer sublingual morphine to his mother"
+        },
+        {
+          "label": "D",
+          "text": "Arrange for the mother to be transported to the hospital"
+        },
+        {
+          "label": "E",
+          "text": "Have a spiritual adviser visit the mother's home"
+        },
+        {
+          "label": "F",
+          "text": "No further intervention is indicated at this time"
+        }
+      ],
+      "source": {
+        "src": "assets/source092.webp",
+        "alt": "Original question 92"
+      }
+    },
+    {
+      "id": 93,
+      "stem": "A 23-year-old woman comes to the emergency department (ED) 4 days after her husband hit her in the left ear and face after he returned home intoxicated. She has had decreased hearing in the left ear since that time. She says the altercation ended with rough, nonconsensual intercourse. Her husband was not wearing a condom. The patient thought her injuries would heal without medical intervention, but she decided to seek treatment when her hearing did not improve. During the interview, she minimizes her injuries and makes excuses for her husband, saying that he is sorry for his actions and has promised to get treatment for his intravenous drug use. Review of the patient's electronic medical record shows that she has had multiple visits to the ED for physical injuries. She has no other history of serious illness and takes no medications. She does not drink alcohol, smoke cigarettes, or use illicit drugs. The patient appears tearful and subdued. She is 163 cm (5 ft 4 in) tall and weighs 48 kg (105 lb); BMI is 18 kg/m². Temperature is 37.0°C (98.6°F), pulse is 80/min, respirations are 16/min, and blood pressure is 100/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. Physical examination shows partially healed ecchymoses over the left zygomatic arch and forearms. The left tympanic membrane is perforated. Anogenital examination shows lacerations around the anus. Urine pregnancy test result is positive. Which of the following factors would most strongly influence the physician's decision not to provide this patient with HIV postexposure prophylaxis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Degree of this patient's likelihood of exposure to HIV"
+        },
+        {
+          "label": "B",
+          "text": "Degree of this patient's risk for toxicity from HIV prophylaxis"
+        },
+        {
+          "label": "C",
+          "text": "Length of time since the sexual trauma occurred"
+        },
+        {
+          "label": "D",
+          "text": "Likelihood that the patient will return to her abusive partner"
+        },
+        {
+          "label": "E",
+          "text": "Urine pregnancy test result"
+        }
+      ],
+      "source": {
+        "src": "assets/source093.webp",
+        "alt": "Original question 93"
+      }
+    },
+    {
+      "id": 94,
+      "stem": "An 18-year-old woman comes to the emergency department 1 hour after the sudden onset of worsening \"waves\" of lower abdominal pain, followed by nausea and vomiting. Her symptoms are not affected by body positioning. She has no history of serious illness or operative procedures. She takes no medications. Temperature is 37.0°C (98.6°F), pulse is 125/min, respirations are 25/min, and blood pressure is 135/90 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. Palpation of the abdomen discloses diffuse tenderness with rebound tenderness. Pelvic examination discloses right adnexal fullness and no cervical motion tenderness. Urine pregnancy test result is negative. Pelvic ultrasonography discloses an 8-cm simple cystic right ovarian mass with indeterminate Doppler flow. Which of the following is the most appropriate surgical management of the patient's right ovary and fallopian tube?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Biopsy"
+        },
+        {
+          "label": "B",
+          "text": "Immobilization"
+        },
+        {
+          "label": "C",
+          "text": "Resection"
+        },
+        {
+          "label": "D",
+          "text": "Untwisting"
+        }
+      ],
+      "source": {
+        "src": "assets/source094.webp",
+        "alt": "Original question 94"
+      }
+    },
+    {
+      "id": 95,
+      "stem": "A 16-year-old girl is brought to the office by her mother because of a 2-day history of nausea, vomiting, and loss of appetite. The patient says that 3 days ago, she ingested half a bottle of her mother's acetaminophen after her boyfriend broke up with her. She has no history of major medical illness. Her only medication is an oral contraceptive. She appears ill. Her temperature is 37.2°C (99.0°F), pulse is 98/min, respirations are 18/min, and blood pressure is 110/72 mm Hg. Physical examination shows moderate conjunctival icterus, and diffuse jaundice and abdominal tenderness. Examination of a liver biopsy specimen is most likely to show which of the following abnormalities?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Centrilobular necrosis"
+        },
+        {
+          "label": "B",
+          "text": "Chronic active hepatitis"
+        },
+        {
+          "label": "C",
+          "text": "Focal lobular hepatitis"
+        },
+        {
+          "label": "D",
+          "text": "Peliosis hepatis"
+        },
+        {
+          "label": "E",
+          "text": "Primary biliary cholangitis"
+        },
+        {
+          "label": "F",
+          "text": "Steatohepatitis"
+        }
+      ],
+      "source": {
+        "src": "assets/source095.webp",
+        "alt": "Original question 95"
+      }
+    },
+    {
+      "id": 96,
+      "stem": "An 82-year-old man with dementia, Alzheimer type, is transferred from a skilled nursing care facility to the hospital because of a progressive abdominal distention for 2 days. During this time, he has not had a bowel movement. He has a history of hypertension. Current medications include a β-adrenergic blocking agent, diuretic, and serotonin agonist. Abdominal examination shows distention without tenderness, rigidity, or guarding. The remainder of the examination shows no abnormalities. X-ray of the abdomen is shown. Which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An 82-year-old man with dementia, Alzheimer type, is transferred from a skilled nursing care facility to the hospital because of a progressive abdominal distention for 2 days. During this time, he has not had a bowel movement. He has a history of hypertension. Current medications include a β-adrenergic blocking agent, diuretic, and serotonin agonist. Abdominal examination shows distention without tenderness, rigidity, or guarding. The remainder of the examination shows no abnormalities. X-ray of the abdomen is shown. Which of the following is the most appropriate next step in management?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure096.webp",
+          "alt": "Exhibit for question 96"
         }
       ],
       "figures": [
         {
-          "src": "assets/figure155.png",
-          "alt": "Cross section of the spinal cord with regions labeled A through H"
+          "src": "assets/figure096.webp",
+          "alt": "Exhibit for question 96"
         }
       ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cephalosporin therapy"
+        },
+        {
+          "label": "B",
+          "text": "Laparotomy"
+        },
+        {
+          "label": "C",
+          "text": "Neostigmine therapy"
+        },
+        {
+          "label": "D",
+          "text": "Second x-ray of the abdomen in 12 hours"
+        },
+        {
+          "label": "E",
+          "text": "Sigmoidoscopy"
+        }
+      ],
+      "source": {
+        "src": "assets/source096.webp",
+        "alt": "Original question 96"
+      }
+    },
+    {
+      "id": 97,
+      "stem": "A 23-year-old woman comes to the clinic because she believes she is pregnant. Her last menstrual period was 6 weeks ago, and a home urine pregnancy test result was positive. She has type 2 diabetes mellitus that was diagnosed at the age of 14 years. She takes daily insulin glargine and insulin lispro before meals. Her regimen has been unchanged during the past 2 years. Temperature is 37.0°C (98.6°F), pulse is 87/min, respirations are 13/min, and blood pressure is 116/79 mm Hg. Physical examination shows no abnormalities. Serum glucose concentration is 122 mg/dL and hemoglobin A₁c is 8.2%. Urine β-hCG test result is positive. This patient's fetus is at greatest risk for developing which of the following conditions?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cataract"
+        },
+        {
+          "label": "B",
+          "text": "Craniosynostosis"
+        },
+        {
+          "label": "C",
+          "text": "Gastroschisis"
+        },
+        {
+          "label": "D",
+          "text": "Truncus arteriosus"
+        }
+      ],
+      "source": {
+        "src": "assets/source097.webp",
+        "alt": "Original question 97"
+      }
+    },
+    {
+      "id": 98,
+      "stem": "A 35-year-old woman comes to the office because of right knee pain that began suddenly yesterday. She rates her current pain as an 8 on a 10-point scale. She reports no other symptoms. Medical history is remarkable for an episode of bacterial meningitis at age 15 years that resolved with no complications. She takes no medications. She has no known drug allergies. She drinks one glass of wine with dinner 5 nights weekly and occasionally smokes cannabis. She does not smoke cigarettes. She is sexually active and uses condoms inconsistently. Her last menstrual period ended 2 days ago. She is 160 cm (5 ft 3 in) tall and weighs 61 kg (135 lb); BMI is 24 kg/m². Temperature is 37.0°C (98.6°F), pulse is 74/min, respirations are 16/min, and blood pressure is 110/80 mm Hg. The patient appears well developed and well nourished. Skin examination shows no lesions. Lungs are clear to auscultation. Cardiac examination discloses a regular rhythm with no murmurs, rubs, or gallops. The right knee is moderately erythematous and edematous and is tender to palpation. Range of motion in the right knee is decreased. The remainder of the physical examination discloses no abnormalities. Results of laboratory studies are shown:\n\nResults of synovial fluid cultures are pending. Which of the following infectious agents is the most likely cause of this patient's condition?",
       "blocks": [
         {
           "type": "text",
-          "text": "A 16-year-old boy is brought to the emergency department 30 minutes after he dove into a 3-foot-deep swimming pool at night. On examination, he is unable to move the right upper and lower extremities. The most likely cause of the movement deficits in this patient is damage to which of the following labeled regions in the photograph of a cross section of the spinal cord shown?"
+          "text": "A 35-year-old woman comes to the office because of right knee pain that began suddenly yesterday. She rates her current pain as an 8 on a 10-point scale. She reports no other symptoms. Medical history is remarkable for an episode of bacterial meningitis at age 15 years that resolved with no complications. She takes no medications. She has no known drug allergies. She drinks one glass of wine with dinner 5 nights weekly and occasionally smokes cannabis. She does not smoke cigarettes. She is sexually active and uses condoms inconsistently. Her last menstrual period ended 2 days ago. She is 160 cm (5 ft 3 in) tall and weighs 61 kg (135 lb); BMI is 24 kg/m². Temperature is 37.0°C (98.6°F), pulse is 74/min, respirations are 16/min, and blood pressure is 110/80 mm Hg. The patient appears well developed and well nourished. Skin examination shows no lesions. Lungs are clear to auscultation. Cardiac examination discloses a regular rhythm with no murmurs, rubs, or gallops. The right knee is moderately erythematous and edematous and is tender to palpation. Range of motion in the right knee is decreased. The remainder of the physical examination discloses no abnormalities. Results of laboratory studies are shown:"
         },
         {
-          "type": "figure",
-          "src": "assets/figure155.png",
-          "alt": "Cross section of the spinal cord with regions labeled A through H"
+          "type": "table",
+          "rows": [
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "35%"
+            ],
+            [
+              "Hemoglobin",
+              "13.0 g/dL"
+            ],
+            [
+              "WBC",
+              "7500/mm³"
+            ],
+            [
+              "Platelet count",
+              "162,000/mm³"
+            ],
+            [
+              "Synovial Fluid (3.5 mL from right knee)",
+              ""
+            ],
+            [
+              "Appearance",
+              "Yellow, opaque"
+            ],
+            [
+              "WBCs",
+              "20,000/mm³"
+            ],
+            [
+              "Neutrophils, segmented",
+              "75%"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Results of synovial fluid cultures are pending. Which of the following infectious agents is the most likely cause of this patient's condition?"
         }
       ],
-      "source": {
-        "src": "assets/source155.png",
-        "alt": "Source question, section 4, item 5"
-      }
-    },
-    {
-      "id": 156,
-      "section": 4,
-      "number": 6,
-      "stem": "A 27-year-old nulligravid woman comes to the physician because of a 24-hour history of pain with urination and increased urinary frequency. She has no history of serious illness and takes no medications. She is sexually active with one partner and takes an oral contraceptive. She does not use condoms. Her temperature is 37°C (98.6°F). Physical examination shows no abnormalities. Pelvic examination shows suprapubic tenderness. Which of the following is the most likely cause of these findings?",
       "choices": [
         {
           "label": "A",
-          "text": "Candida albicans"
+          "text": "Borrelia burgdorferi"
         },
         {
           "label": "B",
-          "text": "Escherichia coli"
-        },
-        {
-          "label": "C",
-          "text": "Human papillomavirus"
-        },
-        {
-          "label": "D",
           "text": "Neisseria gonorrhoeae"
         },
         {
-          "label": "E",
-          "text": "Treponema pallidum"
-        }
-      ],
-      "source": {
-        "src": "assets/source156.png",
-        "alt": "Source question, section 4, item 6"
-      }
-    },
-    {
-      "id": 157,
-      "section": 4,
-      "number": 7,
-      "stem": "A 60-year-old woman with a 2-year history of hypertension comes to the physician for a follow-up examination. Her hypertension has been poorly controlled during the past 6 months despite availability of appropriate pharmacotherapy. Which of the following statements by the physician is most appropriate to begin a discussion about this patient's possible noncompliance with her medication regimen?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "\"I will arrange for a nurse to visit you every day to make sure that you are taking your medication properly.\""
-        },
-        {
-          "label": "B",
-          "text": "\"I'm sorry, but I must tell you that missing your medication could kill you.\""
-        },
-        {
           "label": "C",
-          "text": "\"It is hard to take pills every day for a condition that has no symptoms.\""
+          "text": "Staphylococcus aureus"
         },
         {
           "label": "D",
-          "text": "\"You clearly have not been taking your medications. You must be more responsible.\""
-        },
-        {
-          "label": "E",
-          "text": "\"You realize that your high blood pressure could have been avoided.\""
+          "text": "Streptococcus pneumoniae"
         }
       ],
       "source": {
-        "src": "assets/source157.png",
-        "alt": "Source question, section 4, item 7"
+        "src": "assets/source098.webp",
+        "alt": "Original question 98"
       }
     },
     {
-      "id": 158,
-      "section": 4,
-      "number": 8,
-      "stem": "The chemotherapy regimen prescribed for a 55-year-old woman with non-Hodgkin lymphoma includes vinblastine. The normal function of which of the following cells and tissues in this patient is most likely to be resistant to this agent?",
+      "id": 99,
+      "stem": "A 62-year-old woman comes to the office because of a 5-month history of persistent painful marks on the right side of her abdomen. She also says her appetite has been decreased since her last office visit 2 years ago. At that visit, the patient was evaluated for painful forehead lesions and was diagnosed with herpes zoster. Acyclovir therapy was prescribed, but the patient was lost to follow-up. Today, she says she took \"most\" of the acyclovir and that her forehead lesions resolved. Prior to that visit, she had not been evaluated by a physician for more than 15 years. Medical history also is remarkable for cocaine use for 5 years when she was in her 30s. She takes no routine medications. Vaccinations are not up-to-date. She does not smoke cigarettes, drink alcoholic beverages, or use any other substances. She has had multiple sexual partners since her last visit; she uses condoms inconsistently. She is unemployed and has not traveled outside of the United States recently. She is 165 cm (5 ft 5 in) tall and weighs 86 kg (190 lb); BMI is 32 kg/m². Temperature is 37.1°C (98.7°F), pulse is 89/min, respirations are 18/min, and blood pressure is 130/80 mm Hg. Examination of the skin discloses the findings shown in the photograph. The rash is extremely tender to light touch. The remainder of the physical examination discloses no abnormalities. Which of the following is most likely to have prevented this patient's condition?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 62-year-old woman comes to the office because of a 5-month history of persistent painful marks on the right side of her abdomen. She also says her appetite has been decreased since her last office visit 2 years ago. At that visit, the patient was evaluated for painful forehead lesions and was diagnosed with herpes zoster. Acyclovir therapy was prescribed, but the patient was lost to follow-up. Today, she says she took \"most\" of the acyclovir and that her forehead lesions resolved. Prior to that visit, she had not been evaluated by a physician for more than 15 years. Medical history also is remarkable for cocaine use for 5 years when she was in her 30s. She takes no routine medications. Vaccinations are not up-to-date. She does not smoke cigarettes, drink alcoholic beverages, or use any other substances. She has had multiple sexual partners since her last visit; she uses condoms inconsistently. She is unemployed and has not traveled outside of the United States recently. She is 165 cm (5 ft 5 in) tall and weighs 86 kg (190 lb); BMI is 32 kg/m². Temperature is 37.1°C (98.7°F), pulse is 89/min, respirations are 18/min, and blood pressure is 130/80 mm Hg. Examination of the skin discloses the findings shown in the photograph. The rash is extremely tender to light touch. The remainder of the physical examination discloses no abnormalities. Which of the following is most likely to have prevented this patient's condition?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure099.webp",
+          "alt": "Exhibit for question 99"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure099.webp",
+          "alt": "Exhibit for question 99"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Cortical thymocytes"
+          "text": "Adherence to acyclovir therapy"
         },
         {
           "label": "B",
-          "text": "Enterocytes in duodenal crypts"
+          "text": "Amitriptyline therapy"
         },
         {
           "label": "C",
-          "text": "Erythroblasts in the bone marrow"
+          "text": "Herpes zoster vaccination"
         },
         {
           "label": "D",
-          "text": "Keratinocytes in the epidermal stratum basale"
-        },
-        {
-          "label": "E",
-          "text": "Ventricular cardiac muscle fibers"
+          "text": "Use of condoms"
         }
       ],
       "source": {
-        "src": "assets/source158.png",
-        "alt": "Source question, section 4, item 8"
+        "src": "assets/source099.webp",
+        "alt": "Original question 99"
       }
     },
     {
-      "id": 159,
-      "section": 4,
-      "number": 9,
-      "stem": "A 5-year-old girl is brought to the physician by her mother because the child's teacher has noticed that she often stares blankly into space for several seconds; she does not respond to questions during these episodes. Physical examination shows no abnormalities. An EEG shows 1- to 3-second bursts of 3/sec spike-and-wave activity. No abnormal motor movements are observed during this EEG activity. Which of the following is the most appropriate pharmacotherapy for this patient?",
+      "id": 100,
+      "stem": "A previously healthy 27-year-old woman comes to the physician because of a 2-week history of intermittent, severe headaches. She has not had dizziness, vertigo, light sensitivity, nausea, or vomiting. She takes no medications. Her temperature is 37°C (98.6°F), pulse is 70/min, respirations are 18/min, and blood pressure is 190/100 mm Hg. Examination shows no jugular venous distention. No murmurs or gallops are heard on cardiac examination. A bruit is heard in the epigastrium. Serum studies show:\n\nA CT scan of the head shows no abnormalities. An increase in which of the following is the most likely cause of this patient's increased blood pressure?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A previously healthy 27-year-old woman comes to the physician because of a 2-week history of intermittent, severe headaches. She has not had dizziness, vertigo, light sensitivity, nausea, or vomiting. She takes no medications. Her temperature is 37°C (98.6°F), pulse is 70/min, respirations are 18/min, and blood pressure is 190/100 mm Hg. Examination shows no jugular venous distention. No murmurs or gallops are heard on cardiac examination. A bruit is heard in the epigastrium. Serum studies show:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Na⁺",
+              "147 mEq/L"
+            ],
+            [
+              "K⁺",
+              "3.0 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "110 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "28 mEq/L"
+            ],
+            [
+              "Creatinine",
+              "1.1 mg/dL"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "A CT scan of the head shows no abnormalities. An increase in which of the following is the most likely cause of this patient's increased blood pressure?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Plasma catecholamines"
+        },
+        {
+          "label": "B",
+          "text": "Plasma cortisol"
+        },
+        {
+          "label": "C",
+          "text": "Plasma renin"
+        },
+        {
+          "label": "D",
+          "text": "Serum angiotensin I"
+        },
+        {
+          "label": "E",
+          "text": "Serum angiotensinogen"
+        }
+      ],
+      "source": {
+        "src": "assets/source100.webp",
+        "alt": "Original question 100"
+      }
+    },
+    {
+      "id": 101,
+      "stem": "A 30-year-old primigravid woman at 8 weeks' gestation comes to the office because of a 3-week history of excessive sweating, difficulty sleeping, and unintentional 2-kg (4-lb) weight loss. She receives routine prenatal care. She has no history of serious illness, and her only medication is a prenatal vitamin; she does not use any other substances. Temperature is 37.0°C (98.6°F), pulse is 85/min, respirations are 18/min, and blood pressure is 128/74 mm Hg. Physical examination shows a blank stare and lid lag. Neurologic examination shows brisk deep tendon reflexes in the upper and lower extremities and proximal weakness. There is a fine resting tremor in both hands. Laboratory studies show a TSH concentration of less than 0.05 μU/mL and a free thyroxine (FT₄) concentration of 6.0 ng/dL. It is most appropriate for the patient to begin taking which of the following medications at this time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Methimazole"
+        },
+        {
+          "label": "B",
+          "text": "Propranolol"
+        },
+        {
+          "label": "C",
+          "text": "Propylthiouracil"
+        },
+        {
+          "label": "D",
+          "text": "Radioactive iodine"
+        }
+      ],
+      "source": {
+        "src": "assets/source101.webp",
+        "alt": "Original question 101"
+      }
+    },
+    {
+      "id": 102,
+      "stem": "A 35-year-old woman comes to the emergency department because she has not had a menstrual period for 3 months. Results of two home pregnancy tests during this time have been negative. She has bipolar disorder accompanied by anxiety and was prescribed a new medication by her psychiatrist for her bipolar disorder 5 months ago. She is unable to recall the name of the new medication. Vital signs are within normal limits. Physical examination shows no abnormalities. She appears agitated but is cooperative and cordial. Laboratory studies show a serum prolactin concentration of 70 ng/mL (N<25). This patient was most likely prescribed which of the following drugs?",
       "choices": [
         {
           "label": "A",
@@ -6226,139 +4608,7 @@ window.EXAM_DATA = {
         },
         {
           "label": "B",
-          "text": "Ethosuximide"
-        },
-        {
-          "label": "C",
-          "text": "Gabapentin"
-        },
-        {
-          "label": "D",
-          "text": "Phenobarbital"
-        },
-        {
-          "label": "E",
-          "text": "Phenytoin"
-        }
-      ],
-      "source": {
-        "src": "assets/source159.png",
-        "alt": "Source question, section 4, item 9"
-      }
-    },
-    {
-      "id": 160,
-      "section": 4,
-      "number": 10,
-      "stem": "A 10-year-old girl is brought to the emergency department by her parents 30 minutes after the sudden onset of progressive shortness of breath. She has had several similar episodes in the past 3 months. Her respirations are 24/min. Diffuse wheezes are heard on auscultation of the chest. Examination of a sputum sample shows numerous eosinophils and Charcot-Leyden crystals. Which of the following substances is involved in the pathogenesis of this patient's disorder?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Elastase"
-        },
-        {
-          "label": "B",
-          "text": "Hydrogen peroxide"
-        },
-        {
-          "label": "C",
-          "text": "Interferon gamma"
-        },
-        {
-          "label": "D",
-          "text": "Interleukin-10 (IL-10)"
-        },
-        {
-          "label": "E",
-          "text": "Lactoferrin"
-        },
-        {
-          "label": "F",
-          "text": "Leukotriene C₄"
-        }
-      ],
-      "source": {
-        "src": "assets/source160.png",
-        "alt": "Source question, section 4, item 10"
-      }
-    },
-    {
-      "id": 161,
-      "section": 4,
-      "number": 11,
-      "stem": "A 5-year-old boy is brought to the emergency department because of a 16-hour history of severe vomiting and increased sleepiness. His mother says that he had a flu-like illness 5 days ago that she treated with aspirin. Shortly after admission, he becomes delirious and then comatose. His prothrombin time is prolonged. Serum studies show increased ammonia and lactate concentrations and increased transaminase activities. Which of the following is the most likely cause of this patient's coma?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Cerebral edema"
-        },
-        {
-          "label": "B",
-          "text": "Metabolic alkalosis"
-        },
-        {
-          "label": "C",
-          "text": "Subarachnoid hemorrhage"
-        },
-        {
-          "label": "D",
-          "text": "Venous sinus thrombosis"
-        },
-        {
-          "label": "E",
-          "text": "Viral encephalitis"
-        }
-      ],
-      "source": {
-        "src": "assets/source161.png",
-        "alt": "Source question, section 4, item 11"
-      }
-    },
-    {
-      "id": 162,
-      "section": 4,
-      "number": 12,
-      "stem": "A 54-year-old woman is admitted to the hospital with an acute myocardial infarction. At the time of admission, she has no physical signs of heart failure, and no heart murmur is detected. Two days later, she becomes acutely short of breath and diaphoretic. Her pulse is 100/min, respirations are 24/min, and blood pressure is 160/98 mm Hg. Crackles are heard bilaterally throughout both lung fields on auscultation of the chest. A murmur is heard on cardiac examination. Which of the following is the most likely murmur in this patient?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Grade 2/6, diastolic decrescendo murmur heard best over the second and third left intercostal spaces"
-        },
-        {
-          "label": "B",
-          "text": "Grade 2/6, rumbling diastolic murmur heard best 2 cm left of the sternal border at the fourth left intercostal space"
-        },
-        {
-          "label": "C",
-          "text": "Grade 3/6, crescendo-decrescendo systolic murmur heard best at the second left intercostal space"
-        },
-        {
-          "label": "D",
-          "text": "Grade 4/6, continuous systolic and diastolic murmur heard best along the left sternal border"
-        },
-        {
-          "label": "E",
-          "text": "Grade 4/6, holosystolic murmur heard best over the lower left sternal border and the cardiac apex"
-        }
-      ],
-      "source": {
-        "src": "assets/source162.png",
-        "alt": "Source question, section 4, item 12"
-      }
-    },
-    {
-      "id": 163,
-      "section": 4,
-      "number": 13,
-      "stem": "A 19-year-old woman is brought to the physician by her mother because she has been increasingly withdrawn and isolated since graduating from high school 1 year ago. The mother reports that the patient stays in her bedroom much of the time and rarely sees friends. The patient says that she is not interested in her old friends or activities. She has been anxious and depressed about what she has learned by listening to radio broadcasts that only she can hear. She has been spending most of her time thinking about a government scheme to control the \"psychic pain\" people feel. She does not drink alcohol or use illicit drugs. She appears disheveled and is malodorous. Vital signs are within normal limits. Physical examination shows no abnormalities. On mental status examination, she is distracted. She has a sad mood and an anxious, sad, and blunted affect. She is oriented to person, place, and time. Which of the following is the most appropriate pharmacotherapy?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Buspirone"
-        },
-        {
-          "label": "B",
-          "text": "Donepezil"
+          "text": "Lamotrigine"
         },
         {
           "label": "C",
@@ -6366,460 +4616,1808 @@ window.EXAM_DATA = {
         },
         {
           "label": "D",
+          "text": "Olanzapine"
+        },
+        {
+          "label": "E",
           "text": "Risperidone"
         },
         {
-          "label": "E",
-          "text": "Trazodone"
+          "label": "F",
+          "text": "Valproic acid"
         }
       ],
       "source": {
-        "src": "assets/source163.png",
-        "alt": "Source question, section 4, item 13"
+        "src": "assets/source102.webp",
+        "alt": "Original question 102"
       }
     },
     {
-      "id": 164,
-      "section": 4,
-      "number": 14,
-      "stem": "During an experiment, the concentration of glycolytic intermediates is measured in human endothelial cells incubated with 30 mM(540 mg/dL) glucose compared with 5 mM (90 mg/dL) glucose. Results show:\n\nBased on these data, the activity of which of the following enzymes is most likely inhibited indirectly by increased glucose concentrations?",
+      "id": 103,
+      "stem": "A 20-year-old man is brought to the emergency department immediately after being ejected from a motor vehicle during a high-speed collision. He was awake and responsive to questions at the scene. He became obtunded en route to the hospital and was intubated. On arrival, he responds only to painful stimuli. Temperature is 37.0°C (98.6°F), pulse is 100/min, respirations are 30/min and shallow, and palpable systolic blood pressure is 80 mm Hg. Pupils are equal in size. Examination shows an abrasion on the right side of the chest. There are no other external signs of trauma. Breath sounds are absent on the right. Intravenous fluid therapy is begun. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "Aldolase"
+          "text": "CT angiography of the chest"
         },
         {
           "label": "B",
-          "text": "Glyceraldehyde-3-phosphate dehydrogenase"
+          "text": "Focused assessment with sonography for trauma (FAST)"
         },
         {
           "label": "C",
-          "text": "Hexokinase"
+          "text": "Placement of a chest tube on the right"
         },
         {
           "label": "D",
-          "text": "Phosphofructokinase"
+          "text": "Placement of a nasogastric tube"
         },
         {
           "label": "E",
-          "text": "Phosphoglycerate mutase"
-        },
-        {
-          "label": "F",
-          "text": "Pyruvate kinase"
+          "text": "X-rays of the chest and pelvis"
         }
       ],
+      "source": {
+        "src": "assets/source103.webp",
+        "alt": "Original question 103"
+      }
+    },
+    {
+      "id": 104,
+      "stem": "A 55-year-old man comes to the emergency department 1 hour after the sudden onset of severe left abdominal and flank pain; he also has had blood in his urine during this period. He has not had fever, chills, or difficulty with urination. His family history is unknown because he was adopted. He appears to be in pain. Temperature is 37.2°C (99.0°F), pulse is 110/min, and blood pressure is 140/100 mm Hg. Pulmonary and cardiac examinations disclose no abnormalities. Abdominal examination discloses a palpable, tender mass in the left upper quadrant and a mass in the right upper quadrant. Serum studies show a creatinine concentration of 2.4 mg/dL. CT scans of the abdomen are shown. This patient is at greatest risk for which of the following?",
       "blocks": [
         {
           "type": "text",
-          "text": "During an experiment, the concentration of glycolytic intermediates is measured in human endothelial cells incubated with 30 mM(540 mg/dL) glucose compared with 5 mM (90 mg/dL) glucose. Results show:"
+          "text": "A 55-year-old man comes to the emergency department 1 hour after the sudden onset of severe left abdominal and flank pain; he also has had blood in his urine during this period. He has not had fever, chills, or difficulty with urination. His family history is unknown because he was adopted. He appears to be in pain. Temperature is 37.2°C (99.0°F), pulse is 110/min, and blood pressure is 140/100 mm Hg. Pulmonary and cardiac examinations disclose no abnormalities. Abdominal examination discloses a palpable, tender mass in the left upper quadrant and a mass in the right upper quadrant. Serum studies show a creatinine concentration of 2.4 mg/dL. CT scans of the abdomen are shown. This patient is at greatest risk for which of the following?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure104.webp",
+          "alt": "Exhibit for question 104"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure104.webp",
+          "alt": "Exhibit for question 104"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adrenal insufficiency"
+        },
+        {
+          "label": "B",
+          "text": "Gastrointestinal bleeding"
+        },
+        {
+          "label": "C",
+          "text": "Liver cancer"
+        },
+        {
+          "label": "D",
+          "text": "Pheochromocytoma"
+        },
+        {
+          "label": "E",
+          "text": "Subarachnoid hemorrhage"
+        }
+      ],
+      "source": {
+        "src": "assets/source104.webp",
+        "alt": "Original question 104"
+      }
+    },
+    {
+      "id": 105,
+      "stem": "A 47-year-old woman comes to the physician because of a 3-month history of shortness of breath on exertion and swelling of her ankles. She has a 22-year history of hypertension and a 2-year history of iron deficiency anemia due to menorrhagia. Current medications are hydrochlorothiazide, atenolol, lisinopril, and ferrous sulfate. Her temperature is 36.9°C (98.4°F), pulse is 88/min, respirations are 16/min, and blood pressure is 148/88 mm Hg. Jugular venous pressure is 10 cm H₂O. Crackles are heard at both lung bases. There is pitting edema of the lower extremities to the knees. Her hemoglobin concentration is 10.2 g/dL, and serum creatinine concentration is 1.2 mg/dL. Echocardiography shows a thickened left ventricular wall and a decrease in early diastolic mitral flow velocity. Which of the following is the most likely cause of this patient's edema?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decreased capillary hydraulic pressure"
+        },
+        {
+          "label": "B",
+          "text": "Decreased capillary permeability"
+        },
+        {
+          "label": "C",
+          "text": "Decreased plasma oncotic pressure"
+        },
+        {
+          "label": "D",
+          "text": "Increased capillary hydraulic pressure"
+        },
+        {
+          "label": "E",
+          "text": "Increased capillary permeability"
+        },
+        {
+          "label": "F",
+          "text": "Increased interstitial oncotic pressure"
+        }
+      ],
+      "source": {
+        "src": "assets/source105.webp",
+        "alt": "Original question 105"
+      }
+    },
+    {
+      "id": 106,
+      "stem": "Patient Information\nAge: 78 years\nGender: M, self-identified\nRace/Ethnicity: Asian American, self-identified\nSite of Care: clinic\n\nHistory\nReason for Visit/Chief Concern: \"I have a productive cough that won't go away.\"\nHistory of Present Illness:\n• 2-week history of progressive cough productive of whitish sputum\n• cough worsens when eating food or drinking fluids and is associated with shortness of breath on mild exertion\n• 2-day history of low-grade fever with temperatures to 37.9°C (100.3°F)\n• 3-day history of increased fatigue\n• no orthopnea or chest pain\n• at baseline, ambulates with walker and requires assistance with bathing, dressing, and medication administration\nPast Medical History:\n• Parkinson disease\n• benign prostatic hyperplasia\n• orthostatic hypotension\n• major depressive disorder\n• recurrent falls\n• mild cognitive impairment\nMedications:\n• carbidopa-levodopa\n• tamsulosin\n• fludrocortisone\n• venlafaxine\nVaccinations:\n• influenza annually\n• pneumococcal 23-valent polysaccharide (PPSV23) at age 65 years\nAllergies:\n• no known drug allergies\nFamily History:\n• mother: deceased at age 90 years; had dementia\n• father: deceased at age 82 years from coronary artery disease\nPsychosocial History:\n• drinks one glass of wine every evening with dinner\n• does not smoke cigarettes or use other substances\n• retired artist; lives at home with his spouse\n• receives assistance from a caregiver 8 hours daily\n\nPhysical Examination\n\n• Appearance: frail, acutely ill; alert; not in respiratory distress; speaks in a soft voice\n• Skin: no pallor\n• HEENT: normocephalic, atraumatic, PERRLA; anicteric conjunctivae\n• Neck: no jugular venous distention\n• Pulmonary: decreased breath sounds and crackles in right lower lung base; breath sounds normal elsewhere\n• Cardiac: regular S₁ and S₂, no S₃ or murmurs\n• Abdominal: soft; nontender to palpation; no organomegaly\n• Extremities: no pedal edema\n• Neurologic: fully oriented; increased muscle tone and rigidity in all extremities; resting tremor of hands, more prominent on the right than the left\n\nQuestion: Which of the following is the most appropriate diagnostic study at this time?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 78 years\nGender: M, self-identified\nRace/Ethnicity: Asian American, self-identified\nSite of Care: clinic"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"I have a productive cough that won't go away.\"\nHistory of Present Illness:\n• 2-week history of progressive cough productive of whitish sputum\n• cough worsens when eating food or drinking fluids and is associated with shortness of breath on mild exertion\n• 2-day history of low-grade fever with temperatures to 37.9°C (100.3°F)\n• 3-day history of increased fatigue\n• no orthopnea or chest pain\n• at baseline, ambulates with walker and requires assistance with bathing, dressing, and medication administration\nPast Medical History:\n• Parkinson disease\n• benign prostatic hyperplasia\n• orthostatic hypotension\n• major depressive disorder\n• recurrent falls\n• mild cognitive impairment\nMedications:\n• carbidopa-levodopa\n• tamsulosin\n• fludrocortisone\n• venlafaxine\nVaccinations:\n• influenza annually\n• pneumococcal 23-valent polysaccharide (PPSV23) at age 65 years\nAllergies:\n• no known drug allergies\nFamily History:\n• mother: deceased at age 90 years; had dementia\n• father: deceased at age 82 years from coronary artery disease\nPsychosocial History:\n• drinks one glass of wine every evening with dinner\n• does not smoke cigarettes or use other substances\n• retired artist; lives at home with his spouse\n• receives assistance from a caregiver 8 hours daily"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "38.0°C\n(100.4°F)",
+              "90/min",
+              "18/min",
+              "101/59 mm Hg",
+              "96%\non RA",
+              "188 cm\n(6 ft 2 in)",
+              "73 kg\n(160 lb)",
+              "21 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: frail, acutely ill; alert; not in respiratory distress; speaks in a soft voice\n• Skin: no pallor\n• HEENT: normocephalic, atraumatic, PERRLA; anicteric conjunctivae\n• Neck: no jugular venous distention\n• Pulmonary: decreased breath sounds and crackles in right lower lung base; breath sounds normal elsewhere\n• Cardiac: regular S₁ and S₂, no S₃ or murmurs\n• Abdominal: soft; nontender to palpation; no organomegaly\n• Extremities: no pedal edema\n• Neurologic: fully oriented; increased muscle tone and rigidity in all extremities; resting tremor of hands, more prominent on the right than the left"
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most appropriate diagnostic study at this time?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chest x-ray"
+        },
+        {
+          "label": "B",
+          "text": "CT scan of the chest"
+        },
+        {
+          "label": "C",
+          "text": "Esophagogastroduodenoscopy"
+        },
+        {
+          "label": "D",
+          "text": "Modified barium swallow"
+        },
+        {
+          "label": "E",
+          "text": "Sputum culture"
+        }
+      ],
+      "source": {
+        "src": "assets/source106.webp",
+        "alt": "Original question 106"
+      }
+    },
+    {
+      "id": 107,
+      "stem": "A 72-year-old woman comes to the clinic because of a 6-month history of \"feeling down.\" During this time, she has had no appetite, resulting in a 19-kg (42-lb) weight loss. She also has had low energy and has not been motivated to begin tasks that she should complete around her home. She says she used to enjoy going to bars with friends but she now prefers to stay home. She has also noted that her alcohol consumption has increased. During the past few years, she had been drinking one glass of wine each evening; now, she drinks two or three glasses. The patient does not use nicotine products or other substances. She has an 8-month history of low back pain, for which she takes over-the-counter pain medications, usually buying \"whatever is on sale.\" She takes no other medications. She is 168 cm (5 ft 6 in) tall and weighs 66 kg (146 lb); BMI is 24 kg/m². Vital signs are within normal limits. Physical examination discloses back tenderness when she bends at the waist. On mental status examination, she reports a \"sad\" mood and has a congruent affect. The physician prescribes appropriate medication for the patient's depression and related symptoms. It is most appropriate to counsel this patient about her alcohol use as well as which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increasing her social contacts"
+        },
+        {
+          "label": "B",
+          "text": "Nonsteroidal anti-inflammatory drugs"
+        },
+        {
+          "label": "C",
+          "text": "Vitamin D supplementation"
+        },
+        {
+          "label": "D",
+          "text": "Weight loss"
+        }
+      ],
+      "source": {
+        "src": "assets/source107.webp",
+        "alt": "Original question 107"
+      }
+    },
+    {
+      "id": 108,
+      "stem": "A 54-year-old woman comes to the office because of a 2-year history of gradually enlarging patches of discoloration on her hands. There is no itching or pain. She says she has not been using new soaps or lotions. Physical examination shows the findings in the photograph. It is most appropriate for the physician to evaluate this patient for the presence of which of the following additional conditions?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 54-year-old woman comes to the office because of a 2-year history of gradually enlarging patches of discoloration on her hands. There is no itching or pain. She says she has not been using new soaps or lotions. Physical examination shows the findings in the photograph. It is most appropriate for the physician to evaluate this patient for the presence of which of the following additional conditions?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure108.webp",
+          "alt": "Exhibit for question 108"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure108.webp",
+          "alt": "Exhibit for question 108"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Colon cancer"
+        },
+        {
+          "label": "B",
+          "text": "Diabetes insipidus"
+        },
+        {
+          "label": "C",
+          "text": "Hypercortisolism"
+        },
+        {
+          "label": "D",
+          "text": "Melanoma"
+        },
+        {
+          "label": "E",
+          "text": "Thyroiditis"
+        }
+      ],
+      "source": {
+        "src": "assets/source108.webp",
+        "alt": "Original question 108"
+      }
+    },
+    {
+      "id": 109,
+      "stem": "A 32-year-old woman, gravida 1, para 1, comes to the office because of a 2-day history of foul-smelling vaginal discharge. One week ago, she underwent forceps-assisted vaginal delivery of a newborn at 38 weeks' gestation. Delivery was complicated by a deep vaginal sulcus laceration that was repaired in the delivery room. Vital signs are within normal limits. Examination shows a retained surgical sponge, which is removed. The physician alerts the patient to the finding and irrigates the laceration, which appears intact. No surrounding infection is noted. Delivery was performed by one of the physician's partners. In addition to apologizing to the patient, which of the following is the most appropriate next step by the physician?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Discuss the event with the partner who performed the delivery but do not report it"
+        },
+        {
+          "label": "B",
+          "text": "Implement a new sponge counting procedure"
+        },
+        {
+          "label": "C",
+          "text": "Initiate a root cause analysis with the hospital's patient safety team"
+        },
+        {
+          "label": "D",
+          "text": "Re-educate staff on the existing sponge counting policy"
+        },
+        {
+          "label": "E",
+          "text": "Report the delivery provider and delivery nurse to the department chair"
+        }
+      ],
+      "source": {
+        "src": "assets/source109.webp",
+        "alt": "Original question 109"
+      }
+    },
+    {
+      "id": 110,
+      "stem": "Patient Information\nAge: 64 years\nGender: M, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: office\n\nHistory\nReason for Visit/Chief Concern: \"I'm feeling very tired.\"\nHistory of Present Illness:\n• 6-month history of gradually worsening fatigue\n• 5-month history of difficulty concentrating with difficulty completing his work\n• sleeps 8 hours nightly, does not snore\n• used to enjoy jogging for exercise but lately does not have the energy\n• has never experienced these symptoms previously\nPast Medical History:\n• no serious illnesses\nMedications:\n• none\nVaccinations:\n• COVID-19\n• influenza\nAllergies:\n• no known drug allergies\nPsychosocial History:\n• does not drink alcoholic beverages, smoke cigarettes, or use other substances\n• married, lives with his spouse; has two adult children\n• works as a civil engineer\n• enjoys playing golf and jogging\n\nPhysical Examination\n\n• Appearance: well developed, well nourished; not in acute distress\n• Skin: warm and dry; no rashes\n• HEENT: normocephalic, atraumatic; ocular movements full; PERRLA; tympanic membranes gray; ear canals clear; oropharynx pink\n• Neck: supple; no thyromegaly; no lymphadenopathy\n• Pulmonary: clear to auscultation\n• Cardiac: regular rhythm; normal S₁ and S₂, no murmurs, rubs, or gallops\n• Abdominal: soft; nontender; no masses; no hepatosplenomegaly\n• Extremities: warm and well perfused; pedal pulses 2+ bilaterally\n• Neurologic: no focal deficits\n\nDiagnostic Studies\n\nQuestion: Which of the following is the most appropriate next step in evaluation?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 64 years\nGender: M, self-identified\nRace/Ethnicity: White, self-identified\nSite of Care: office"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"I'm feeling very tired.\"\nHistory of Present Illness:\n• 6-month history of gradually worsening fatigue\n• 5-month history of difficulty concentrating with difficulty completing his work\n• sleeps 8 hours nightly, does not snore\n• used to enjoy jogging for exercise but lately does not have the energy\n• has never experienced these symptoms previously\nPast Medical History:\n• no serious illnesses\nMedications:\n• none\nVaccinations:\n• COVID-19\n• influenza\nAllergies:\n• no known drug allergies\nPsychosocial History:\n• does not drink alcoholic beverages, smoke cigarettes, or use other substances\n• married, lives with his spouse; has two adult children\n• works as a civil engineer\n• enjoys playing golf and jogging"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "37.1°C\n(98.7°F)",
+              "76/min",
+              "13/min",
+              "142/79 mm Hg",
+              "100%\non RA",
+              "178 cm\n(5 ft 10 in)",
+              "77 kg\n(170 lb)",
+              "24 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: well developed, well nourished; not in acute distress\n• Skin: warm and dry; no rashes\n• HEENT: normocephalic, atraumatic; ocular movements full; PERRLA; tympanic membranes gray; ear canals clear; oropharynx pink\n• Neck: supple; no thyromegaly; no lymphadenopathy\n• Pulmonary: clear to auscultation\n• Cardiac: regular rhythm; normal S₁ and S₂, no murmurs, rubs, or gallops\n• Abdominal: soft; nontender; no masses; no hepatosplenomegaly\n• Extremities: warm and well perfused; pedal pulses 2+ bilaterally\n• Neurologic: no focal deficits"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies"
         },
         {
           "type": "table",
           "rows": [
             [
-              "Intermediate",
-              "30 mM Glucose (Compared With 5 mM Glucose)"
+              "Serum",
+              ""
             ],
             [
-              "Glucose 6-phosphate",
-              "180%"
+              "Erythropoietin",
+              "2.1 mIU/mL (N=3.3–17.1)"
             ],
             [
-              "Fructose 1,6-bisphosphate",
-              "220%"
+              "Blood",
+              ""
             ],
             [
-              "Glyceraldehyde 3-phosphate",
-              "210%"
+              "Hematocrit",
+              "55%"
             ],
             [
-              "1,3-Bisphosphoglycerate",
-              "75%"
+              "Hemoglobin",
+              "18.4 g/dL"
             ],
             [
-              "Pyruvate",
-              "70%"
+              "MCV",
+              "84 μm³"
+            ],
+            [
+              "WBC",
+              "7000/mm³"
+            ],
+            [
+              "Neutrophils, segmented",
+              "60%"
+            ],
+            [
+              "Neutrophils, bands",
+              "5%"
+            ],
+            [
+              "Lymphocytes",
+              "25%"
+            ],
+            [
+              "Monocytes",
+              "7%"
+            ],
+            [
+              "Eosinophils",
+              "3%"
+            ],
+            [
+              "Platelet count",
+              "398,000/mm³"
             ]
-          ],
-          "headerRows": 1,
-          "header": true
+          ]
         },
         {
           "type": "text",
-          "text": "Based on these data, the activity of which of the following enzymes is most likely inhibited indirectly by increased glucose concentrations?"
+          "text": "Question: Which of the following is the most appropriate next step in evaluation?"
         }
       ],
-      "source": {
-        "src": "assets/source164.png",
-        "alt": "Source question, section 4, item 14"
-      }
-    },
-    {
-      "id": 165,
-      "section": 4,
-      "number": 15,
-      "stem": "An investigator is studying bacterial virulence factors. Ferric uptake regulation protein (Fur) binds tightly to DNA a short distance from the 5' end of the genes for these virulence factors. The concentrations of the virulence factors of the bacteria are observed under low-iron and high-iron conditions. Results show that the efficiency of Fur binding increases as the concentration of iron in the culture media increases. Based on these findings, Fur most likely regulates which of the following processes in these bacteria?",
       "choices": [
         {
           "label": "A",
-          "text": "Methylation"
+          "text": "Bone marrow biopsy with fluorescence"
         },
         {
           "label": "B",
-          "text": "Post-transcriptional modification"
+          "text": "Chest x-ray"
         },
         {
           "label": "C",
-          "text": "Splicing"
+          "text": "CT scan of the abdomen and pelvis"
         },
         {
           "label": "D",
-          "text": "Transcription"
+          "text": "JAK2 mutation test"
         },
         {
           "label": "E",
-          "text": "Translation"
+          "text": "Peripheral blood smear"
         }
       ],
       "source": {
-        "src": "assets/source165.png",
-        "alt": "Source question, section 4, item 15"
+        "src": "assets/source110.webp",
+        "alt": "Original question 110"
       }
     },
     {
-      "id": 166,
-      "section": 4,
-      "number": 16,
-      "stem": "An investigator is conducting a study of antiretroviral agents. The plan is to identify which agents inhibit entry of the HIV virus into the CD4+ T lymphocytes. Which of the following antiretroviral agents is most likely to be identified in this study?",
+      "id": 111,
+      "stem": "A 40-year-old woman comes to the office because of a 5-month history of a lump on the midportion of her neck. She has no history of serious illness and takes no medications. She is 168 cm (5 ft 6 in) tall and weighs 54 kg (120 lb); BMI is 19 kg/m². Vital signs are within normal limits. A photograph of the patient is shown. Serum TSH and thyroxine (T₄) concentrations are within the reference ranges; no thyroid autoantibodies are detected. A photomicrograph of an ultrasonography-guided fine-needle aspiration of the nodule also is shown. Which of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 40-year-old woman comes to the office because of a 5-month history of a lump on the midportion of her neck. She has no history of serious illness and takes no medications. She is 168 cm (5 ft 6 in) tall and weighs 54 kg (120 lb); BMI is 19 kg/m². Vital signs are within normal limits. A photograph of the patient is shown. Serum TSH and thyroxine (T₄) concentrations are within the reference ranges; no thyroid autoantibodies are detected. A photomicrograph of an ultrasonography-guided fine-needle aspiration of the nodule also is shown. Which of the following is the most likely diagnosis?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure111.webp",
+          "alt": "Exhibit for question 111"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure111.webp",
+          "alt": "Exhibit for question 111"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Didanosine (ddI)"
+          "text": "Anaplastic carcinoma"
         },
         {
           "label": "B",
-          "text": "Enfuvirtide"
+          "text": "Follicular carcinoma"
         },
         {
           "label": "C",
-          "text": "Lamivudine (3TC)"
+          "text": "Medullary carcinoma"
         },
         {
           "label": "D",
-          "text": "Nevirapine"
-        },
-        {
-          "label": "E",
-          "text": "Tenofovir"
+          "text": "Papillary carcinoma"
         }
       ],
       "source": {
-        "src": "assets/source166.png",
-        "alt": "Source question, section 4, item 16"
+        "src": "assets/source111.webp",
+        "alt": "Original question 111"
       }
     },
     {
-      "id": 167,
-      "section": 4,
-      "number": 17,
-      "stem": "A 60-year-old man with no history of bleeding problems has coagulation testing prior to coronary artery bypass grafting. His prothrombin time is 11.5 seconds (INR=1.0), and activated partial thromboplastin time is 160 seconds. Which of the following inflammatory responses is most likely to be abnormal in this patient?",
+      "id": 112,
+      "stem": "A 68-year-old woman comes to the office for a routine follow-up examination 6 months after completing treatment for colorectal cancer. Her treatment consisted of surgical excision of the colon followed by a 6-month course of chemotherapy with leucovorin, fluorouracil, oxaliplatin, and radiation therapy. The procedure was complicated by a prolonged recovery, and she has been mostly sedentary during this time. The patient now reports a 4-week history of decreased sensation in her fingertips, as well as numbness and tingling in both feet. Medical history otherwise is unremarkable. She currently takes no medications. She is 163 cm (5 ft 4 in) tall and weighs 84 kg (185 lb); BMI is 32 kg/m². Vital signs are within normal limits. Examination shows decreased sensation to pinprick over all fingers and toes. Which of the following is the most likely cause of this patient's symptoms?",
       "choices": [
         {
           "label": "A",
-          "text": "C5a generation"
+          "text": "Chemotherapy"
         },
         {
           "label": "B",
-          "text": "Histamine release"
+          "text": "Deconditioning from prolonged inactivity during treatment"
         },
         {
           "label": "C",
-          "text": "Kallikrein formation"
+          "text": "Metabolic imbalance related to her cancer"
         },
         {
           "label": "D",
-          "text": "Phagocytosis"
+          "text": "Nutritional deficiency following surgical excision of the colon"
         },
         {
           "label": "E",
-          "text": "Platelet aggregation"
+          "text": "Radiation therapy"
         }
       ],
       "source": {
-        "src": "assets/source167.png",
-        "alt": "Source question, section 4, item 17"
+        "src": "assets/source112.webp",
+        "alt": "Original question 112"
       }
     },
     {
-      "id": 168,
-      "section": 4,
-      "number": 18,
-      "stem": "A 27-year-old man who is being treated for Hodgkin lymphoma receives a bone marrow transplant from his first cousin. Two weeks after the transplant, he develops a generalized erythematous, maculopapular rash, diarrhea, and elevated concentrations of liver enzymes and bilirubin. No evidence of infection or drug reaction is found. Which of the following mechanisms is the most likely cause of the clinical symptoms?",
+      "id": 113,
+      "stem": "A 36-year-old man comes to the office because of a 3-month history of a firm, intermittently painful lump in his groin. He first noticed the lump while he was lifting weights and it continues to bother him daily. He has not sustained recent trauma to the area. He has no history of serious illness and takes no medications. Vital signs are within normal limits. Examination shows a reducible, nontender mass in the inguinal region when the patient is standing and coughing. The remainder of the examination shows no abnormalities. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "Donor macrophages secreting cytokines and affecting host cells"
+          "text": "CT scan of the abdomen and pelvis"
         },
         {
           "label": "B",
-          "text": "Donor plasma cells elaborating antibodies against host cells"
+          "text": "Recommendation for use of a truss"
         },
         {
           "label": "C",
-          "text": "Donor T lymphocytes reacting against host cells"
+          "text": "Surgical repair"
         },
         {
           "label": "D",
-          "text": "Host macrophages secreting cytokines and affecting donor cells"
+          "text": "Ultrasonography of the groin"
         },
         {
           "label": "E",
-          "text": "Host plasma cells elaborating antibodies against donor cells"
+          "text": "Reassurance only"
+        }
+      ],
+      "source": {
+        "src": "assets/source113.webp",
+        "alt": "Original question 113"
+      }
+    },
+    {
+      "id": 114,
+      "stem": "A 28-year-old woman, gravida 3, para 2, at 22 weeks' gestation comes to the office for a routine prenatal visit. Pregnancy has been complicated by major depressive disorder, diagnosed 1 year ago. Current medications are citalopram and a prenatal vitamin. Her two previous pregnancies ended in uncomplicated vaginal deliveries at term 2 and 5 years ago. She feels well and has no other history of serious illness. Her husband is currently deployed with the military, and her family lives in a different state. She is the primary caregiver for her two young children. The patient has smoked one-half pack of cigarettes daily for 5 years and has continued to smoke during pregnancy. She does not drink alcoholic beverages or use other substances. Examination shows a uterus consistent in size with a 22-week gestation. Pelvic ultrasonography shows a bilateral fetal diaphragmatic defect with abdominal contents in the fetal chest with minimal lung tissue. The patient is offered pregnancy termination and she declines. It is most appropriate for the physician to consider which of the following factors in determining newborn treatment at delivery?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Gestational age at delivery"
+        },
+        {
+          "label": "B",
+          "text": "Health insurance coverage for pediatric operative procedures"
+        },
+        {
+          "label": "C",
+          "text": "Limitations of ultrasonography for this diagnosis"
+        },
+        {
+          "label": "D",
+          "text": "Need for social support and perinatal palliative care"
+        },
+        {
+          "label": "E",
+          "text": "Risk for recurrence in subsequent pregnancies"
+        }
+      ],
+      "source": {
+        "src": "assets/source114.webp",
+        "alt": "Original question 114"
+      }
+    },
+    {
+      "id": 115,
+      "stem": "A 37-year-old man is brought to the emergency department 30 minutes after he was involved in a motor vehicle collision. He was the unrestrained driver traveling at approximately 70 mph. On arrival, he is alert. He is in mild respiratory distress and reports chest pain. His pulse is 120/min, respirations are 25/min, and blood pressure is 85/65 mm Hg. Examination discloses a steering wheel impression on the anterior chest and a nondistended, nontender abdomen. Breath sounds are clear and equal. X-ray of the chest shows fractures of ribs 4 through 8 on the right and a small pneumothorax. ECG shows sinus tachycardia, low amplitude, and multiple premature ventricular contractions. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Blunt cardiac injury"
+        },
+        {
+          "label": "B",
+          "text": "Fat embolism"
+        },
+        {
+          "label": "C",
+          "text": "Flail chest"
+        },
+        {
+          "label": "D",
+          "text": "Hemothorax"
+        },
+        {
+          "label": "E",
+          "text": "Tension pneumothorax"
+        }
+      ],
+      "source": {
+        "src": "assets/source115.webp",
+        "alt": "Original question 115"
+      }
+    },
+    {
+      "id": 116,
+      "stem": "A 23-year-old woman comes to the physician because of a 1-day history of vaginal itching and mucous discharge. She had sexual intercourse with a new male partner 1 week ago, and they did not use a condom. Her temperature is 37.7°C (99.8°F). Pelvic examination shows an erythematous cervix with a purulent exudate from the cervical os. A photomicrograph of a Gram stain of the discharge is shown. In addition to ceftriaxone, which of the following is the most appropriate pharmacotherapy for this patient?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 23-year-old woman comes to the physician because of a 1-day history of vaginal itching and mucous discharge. She had sexual intercourse with a new male partner 1 week ago, and they did not use a condom. Her temperature is 37.7°C (99.8°F). Pelvic examination shows an erythematous cervix with a purulent exudate from the cervical os. A photomicrograph of a Gram stain of the discharge is shown. In addition to ceftriaxone, which of the following is the most appropriate pharmacotherapy for this patient?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure116.webp",
+          "alt": "Exhibit for question 116"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure116.webp",
+          "alt": "Exhibit for question 116"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Azithromycin"
+        },
+        {
+          "label": "B",
+          "text": "Metronidazole"
+        },
+        {
+          "label": "C",
+          "text": "Nystatin"
+        },
+        {
+          "label": "D",
+          "text": "Trimethoprim-sulfamethoxazole"
+        },
+        {
+          "label": "E",
+          "text": "Vancomycin"
+        }
+      ],
+      "source": {
+        "src": "assets/source116.webp",
+        "alt": "Original question 116"
+      }
+    },
+    {
+      "id": 117,
+      "stem": "A 3-year-old girl is brought to the clinic by her mother for a well-child examination. Her mother reports no concerns. Medical history is unremarkable and she receives no medications. Vaccinations are up-to-date. She is at the 50th percentile for height and weight; BMI is at the 55th percentile. Temperature is 37.6°C (99.7°F), pulse is 120/min, respirations are 22/min, and blood pressure is 90/64 mm Hg. Pupils are equal, round, and reactive to light. Retinal reflex is present bilaterally. Photo vision screening discloses anisometropia with hyperopia that is greater in the right eye than the left. Without treatment, this patient is at increased risk for developing which of the following complications?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amblyopia"
+        },
+        {
+          "label": "B",
+          "text": "Astigmatism"
+        },
+        {
+          "label": "C",
+          "text": "Cataracts"
+        },
+        {
+          "label": "D",
+          "text": "Glaucoma"
+        },
+        {
+          "label": "E",
+          "text": "Pseudostrabismus"
+        }
+      ],
+      "source": {
+        "src": "assets/source117.webp",
+        "alt": "Original question 117"
+      }
+    },
+    {
+      "id": 118,
+      "stem": "A 58-year-old woman, who is a military conflict veteran, comes to the Veterans Affairs clinic because of a 3-day history of watery diarrhea accompanied by cramping abdominal pain. She has been having 10 to 12 bowel movements daily and has awakened from sleep to use the bathroom. She also has had fever, nausea, and loss of appetite during this time. She has not had vomiting or blood in her stool. She has hypertension and gastroesophageal reflux disease. Two weeks ago she had a urinary tract infection treated with a 3-day course of trimethoprim-sulfamethoxazole. Routine medications are amlodipine and omeprazole. Temperature is 38.0°C (100.4°F), pulse is 92/min, respirations are 12/min, and blood pressure is 138/82 mm Hg. Examination of the extremities shows no edema or skin lesions. The mucous membranes are dry. There is no pharyngeal erythema. Cardiopulmonary examination discloses no abnormalities. The abdomen is soft and mildly distended with diffuse tenderness in the lower quadrants bilaterally. Bowel sounds are increased. Which of the following is the most appropriate next step in diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fecal immunochemical test"
+        },
+        {
+          "label": "B",
+          "text": "Microscopic evaluation of stool for ova and parasites"
+        },
+        {
+          "label": "C",
+          "text": "Polymerase chain reaction test for toxin-producing gene"
+        },
+        {
+          "label": "D",
+          "text": "Stool culture"
+        }
+      ],
+      "source": {
+        "src": "assets/source118.webp",
+        "alt": "Original question 118"
+      }
+    },
+    {
+      "id": 119,
+      "stem": "A 22-year-old man comes to the office because of a 6-day history of blood-tinged urine, especially in the morning. He also has felt much more tired than usual during the past week, which he attributes to training for his first 5K run, and has had difficulty swallowing during the past 3 days. He has no history of serious illness and takes no medications. Temperature is 37.1°C (98.7°F), pulse is 105/min, respirations are 30/min, and blood pressure is 120/72 mm Hg. Physical examination discloses pallor and mild splenomegaly. No other abnormalities are noted. A complete blood count with differential indicates the presence of Coombs-negative hemolytic anemia. Based on the suspected diagnosis, peripheral blood flow cytometry is ordered, which indicates deficiency of glycosylphosphatidylinositol (GPI)-anchoring proteins. This patient is at greatest risk for which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute lymphocytic leukemia"
+        },
+        {
+          "label": "B",
+          "text": "Hepatic venous thrombosis"
+        },
+        {
+          "label": "C",
+          "text": "Immune thrombocytopenic purpura"
+        },
+        {
+          "label": "D",
+          "text": "Megaloblastic anemia"
+        },
+        {
+          "label": "E",
+          "text": "Myelodysplastic syndrome"
+        }
+      ],
+      "source": {
+        "src": "assets/source119.webp",
+        "alt": "Original question 119"
+      }
+    },
+    {
+      "id": 120,
+      "stem": "A 17-year-old girl comes to the office for an examination prior to attending college where she will play on the school's lacrosse team. She feels well. She has no history of serious illness and takes no medications. Menarche was at the age of 12 years. Menses occur at regular 26-day intervals with moderate flow. Her mother and father have hypertension, and her father has type 1 diabetes mellitus. The patient receives grades of A's and B's in school. She has been sexually active with her boyfriend for the past 6 months; they use cycle awareness and the withdrawal method for contraception. She does not smoke cigarettes, drink alcoholic beverages, or use other substances. Today, she will receive the last dose of the human papillomavirus vaccine series; other vaccinations are up-to-date. She is at the 45th percentile for height, 80th percentile for weight, and 80th percentile for BMI. Vital signs are within normal limits. Examination discloses no abnormalities. In addition to providing comprehensive contraceptive counseling, which of the following is the most appropriate screening test for this patient at this time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hemoglobin A₁c"
+        },
+        {
+          "label": "B",
+          "text": "Herpes simplex virus serology"
+        },
+        {
+          "label": "C",
+          "text": "Human papillomavirus testing"
+        },
+        {
+          "label": "D",
+          "text": "Cervical cytology"
+        },
+        {
+          "label": "E",
+          "text": "Urine testing for Chlamydia trachomatis"
+        }
+      ],
+      "source": {
+        "src": "assets/source120.webp",
+        "alt": "Original question 120"
+      }
+    },
+    {
+      "id": 121,
+      "stem": "An 18-year-old woman is brought to the emergency department via ambulance 25 minutes after she sustained injuries during a motor vehicle collision in which her automobile was struck head-on by another vehicle. She was the restrained driver, and her airbag deployed. She was found unconscious in the wreckage and was extracted by paramedics. En route, she received advanced cardiac life support measures, including defibrillation and epinephrine. She was intubated and stabilized. On arrival, she is unresponsive. Temperature is 36.0°C (96.8°F), pulse is 95/min, respirations are 17/min, and blood pressure is 100/70 mm Hg. Physical examination shows severe bruising over the sternum. Bilateral crackles are heard. There is evidence of a right hip fracture but no evidence of head trauma. Transthoracic echocardiography shows severe mitral valve regurgitation. The patient's blood pressure decreases to 90/40 mm/Hg, and there is atrial fibrillation and subsequent asystole. Despite appropriate intervention, the patient dies. Which of the following is the most likely cause of this patient's death?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Diffuse axonal injury"
+        },
+        {
+          "label": "B",
+          "text": "Fat embolism"
+        },
+        {
+          "label": "C",
+          "text": "Papillary muscle rupture"
+        },
+        {
+          "label": "D",
+          "text": "Pulmonary contusion"
+        },
+        {
+          "label": "E",
+          "text": "Tension pneumothorax"
+        }
+      ],
+      "source": {
+        "src": "assets/source121.webp",
+        "alt": "Original question 121"
+      }
+    },
+    {
+      "id": 122,
+      "stem": "A state legislator plans to introduce a bill to eliminate a current law requiring that all motorcycle drivers wear helmets. The state public health association is lobbying against the bill, citing many studies supporting the use of motorcycle helmets for prevention of head trauma sustained in motor vehicle collisions involving motorcycles. Which of the following best describes the level of prevention mentioned in the studies cited by the state's public health association?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Neighborhood"
+        },
+        {
+          "label": "B",
+          "text": "Primary"
+        },
+        {
+          "label": "C",
+          "text": "Secondary"
+        },
+        {
+          "label": "D",
+          "text": "Targeted"
+        }
+      ],
+      "source": {
+        "src": "assets/source122.webp",
+        "alt": "Original question 122"
+      }
+    },
+    {
+      "id": 123,
+      "stem": "A 65-year-old man comes to the office with this wife because of a 6-month history of increasingly severe headache accompanied by nausea. His wife says his personality has changed, and that he has been more apathetic during this period. He has no personal or family history of serious illness and does not use medications or other substances. Temperature is 37.0°C (98.6°F), pulse is 72/min, respirations are 16/min, and blood pressure is 125/80 mm Hg. He is awake and alert. Neurologic examination discloses optic atrophy in the right eye, papilledema in the left eye, and anosmia. The remainder of cranial nerve testing shows no abnormalities. Muscle strength is 5/5 in the upper and lower extremities bilaterally. Sensation to light touch, pinprick, and proprioception is intact. There are no cerebellar abnormalities and he walks with a normal gait. He is oriented to person, place, and time. MRIs of the brain with contrast are shown. Which of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 65-year-old man comes to the office with this wife because of a 6-month history of increasingly severe headache accompanied by nausea. His wife says his personality has changed, and that he has been more apathetic during this period. He has no personal or family history of serious illness and does not use medications or other substances. Temperature is 37.0°C (98.6°F), pulse is 72/min, respirations are 16/min, and blood pressure is 125/80 mm Hg. He is awake and alert. Neurologic examination discloses optic atrophy in the right eye, papilledema in the left eye, and anosmia. The remainder of cranial nerve testing shows no abnormalities. Muscle strength is 5/5 in the upper and lower extremities bilaterally. Sensation to light touch, pinprick, and proprioception is intact. There are no cerebellar abnormalities and he walks with a normal gait. He is oriented to person, place, and time. MRIs of the brain with contrast are shown. Which of the following is the most likely diagnosis?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure123.webp",
+          "alt": "Exhibit for question 123"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure123.webp",
+          "alt": "Exhibit for question 123"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Glioblastoma"
+        },
+        {
+          "label": "B",
+          "text": "Hemangioblastoma"
+        },
+        {
+          "label": "C",
+          "text": "Meningioma"
+        },
+        {
+          "label": "D",
+          "text": "Metastatic disease"
+        },
+        {
+          "label": "E",
+          "text": "Schwannoma"
+        }
+      ],
+      "source": {
+        "src": "assets/source123.webp",
+        "alt": "Original question 123"
+      }
+    },
+    {
+      "id": 124,
+      "stem": "A 32-year-old primigravid woman at 28 weeks' gestation comes to the emergency department 3 hours after an episode of bright red vaginal bleeding. Her pregnancy otherwise has been uncomplicated. She has no history of serious illness. Vital signs are within normal limits. Examination shows a uterus consistent in size with a 28-week gestation; the fetus is in a floating breech presentation. Ultrasonography shows a partial placenta previa with a normal volume of amniotic fluid. The fetus is consistent in size with a 28-week gestation. She is admitted to the hospital for observation. During the next 24 hours, there is no further bleeding, and the fetal status remains reassuring. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amniocentesis"
+        },
+        {
+          "label": "B",
+          "text": "Cesarean delivery at 40 weeks' gestation"
+        },
+        {
+          "label": "C",
+          "text": "Contraction stress test"
+        },
+        {
+          "label": "D",
+          "text": "Fetal fibronectin assay"
+        },
+        {
+          "label": "E",
+          "text": "Follow-up ultrasonography in 4 weeks"
+        }
+      ],
+      "source": {
+        "src": "assets/source124.webp",
+        "alt": "Original question 124"
+      }
+    },
+    {
+      "id": 125,
+      "stem": "A 27-year-old primigravid woman at 28 weeks' gestation comes to the emergency department 3 hours after the onset of contractions. She has had no vaginal bleeding and has not had sexual intercourse recently. Her pregnancy had been uncomplicated. External fetal monitoring shows contractions every 3 minutes; the fetal heart rate is reassuring. Speculum examination shows no abnormalities. There is no blood in the vaginal vault. The membranes are intact. A fetal fibronectin assay (FFN) from the posterior vagina is negative. Digital examination shows a long, closed cervix. The physician informs the patient that her risk for delivery within the next 2 weeks is less than 1%. Which of the following factors makes FFN the most appropriate test for predicting the risk of preterm delivery in this patient?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "High detection rate"
+        },
+        {
+          "label": "B",
+          "text": "High negative predictive value"
+        },
+        {
+          "label": "C",
+          "text": "High positive predictive value"
+        },
+        {
+          "label": "D",
+          "text": "High relative risk"
+        },
+        {
+          "label": "E",
+          "text": "High sensitivity"
         },
         {
           "label": "F",
-          "text": "Host T lymphocytes reacting against donor cells"
+          "text": "Low negative predictive value"
+        },
+        {
+          "label": "G",
+          "text": "Low positive predictive value"
         }
       ],
       "source": {
-        "src": "assets/source168.png",
-        "alt": "Source question, section 4, item 18"
+        "src": "assets/source125.webp",
+        "alt": "Original question 125"
       }
     },
     {
-      "id": 169,
-      "section": 4,
-      "number": 19,
-      "stem": "A 24-year-old African American man comes to the physician because of a 3-month history of red bumps on his face and chin. He says that the bumps are itchy and painful. Physical examination shows hyperpigmented papules over the cheeks, jawline, and neck. Which of the following is the most likely diagnosis?",
+      "id": 126,
+      "stem": "An 83-year-old woman comes to the clinic because of a 1-year history of progressive shaking of both hands. The shaking is more pronounced with the right hand, particularly when she tries to hold an object or write. Her spouse has noted that her head also shakes intermittently. She has had no recent falls or changes in gait. Medical history is remarkable for essential hypertension, hypothyroidism, osteoarthritis of both knees, and major depressive disorder. Medications are hydrochlorothiazide, levothyroxine, and sertraline. She uses a four-wheeled walker for ambulation and is independent in all other activities of daily living. Family history is remarkable for Parkinson disease in her paternal grandfather. The patient occasionally drinks alcoholic beverages. She uses no other substances. She is 175 cm (5 ft 9 in) tall and weighs 61 kg (135 lb); BMI is 20 kg/m². Temperature is 36.5°C (97.7°F), pulse is 82/min and regular, respirations are 16/min, and blood pressure is 132/65 mm Hg. The patient is alert and fully oriented. Muscle tone is normal and muscle strength is 5/5. Coordination testing discloses fast, repetitive shaking of the fingers and a side-to-side motion of the head. Gait is stable when ambulating with the walker. Which of the following is the most likely cause of these findings?",
       "choices": [
         {
           "label": "A",
-          "text": "Acne vulgaris"
+          "text": "Cervical dystonia"
         },
         {
           "label": "B",
-          "text": "Cutaneous lupus erythematosus"
+          "text": "Essential tremor"
         },
         {
           "label": "C",
-          "text": "Keloids"
+          "text": "Lewy body dementia"
         },
         {
           "label": "D",
-          "text": "Pseudofolliculitis barbae"
+          "text": "Multiple system atrophy"
         },
         {
           "label": "E",
-          "text": "Rosacea"
+          "text": "Parkinson disease"
         }
       ],
       "source": {
-        "src": "assets/source169.png",
-        "alt": "Source question, section 4, item 19"
+        "src": "assets/source126.webp",
+        "alt": "Original question 126"
       }
     },
     {
-      "id": 170,
-      "section": 4,
-      "number": 20,
-      "stem": "A 79-year-old woman is admitted to the hospital after sustaining a fracture of the right hip when she fell down the stairs in her two-story home. She worked as a librarian for 40 years until she retired 14 years ago. Her hobbies include reading, knitting, and gardening. She also volunteers at the local hospital, reading to patients. She occasionally visits a local health club to participate in a swimming pool-based exercise class. She drinks one glass of wine daily with her evening meal. She is 155 cm (5 ft 1 in) tall and weighs 50 kg (110 lb); BMI is 21 kg/m². Which of the following recommendations by the physician is most likely to decrease this patient's risk for additional fractures in the future?",
-      "choices": [
+      "id": 127,
+      "stem": "Three days after discharge following uncomplicated total abdominal hysterectomy and bilateral salpingo-oophorectomy for management of ovarian cancer, a 57-year-old woman comes to the emergency department because of a 3-hour history of progressive dyspnea and increasingly severe chest pain. She has no other history of serious illness and took no medications prior to admission. At the time of discharge, she was prescribed hydrocodone-acetaminophen. She does not smoke cigarettes. Temperature is 37.0°C (98.6°F), pulse is 112/min, respirations are 32/min, and blood pressure is 118/78 mm Hg. There is a clean, intact surgical incision over the abdomen. The remainder of the examination shows no abnormalities. Results of laboratory studies are shown:\n\nResults of arterial blood gas analysis on 2 L/min of oxygen by nasal cannula are shown:\n\n12-Lead ECG shows sinus tachycardia. Chest x-ray shows no abnormalities. CT scan of the chest shows a filling defect in one of the branches of the right pulmonary artery. Which of the following is the most appropriate next step in management?",
+      "blocks": [
         {
-          "label": "A",
-          "text": "Discontinue consumption of all alcoholic beverages"
+          "type": "text",
+          "text": "Three days after discharge following uncomplicated total abdominal hysterectomy and bilateral salpingo-oophorectomy for management of ovarian cancer, a 57-year-old woman comes to the emergency department because of a 3-hour history of progressive dyspnea and increasingly severe chest pain. She has no other history of serious illness and took no medications prior to admission. At the time of discharge, she was prescribed hydrocodone-acetaminophen. She does not smoke cigarettes. Temperature is 37.0°C (98.6°F), pulse is 112/min, respirations are 32/min, and blood pressure is 118/78 mm Hg. There is a clean, intact surgical incision over the abdomen. The remainder of the examination shows no abnormalities. Results of laboratory studies are shown:"
         },
         {
-          "label": "B",
-          "text": "Discontinue gardening"
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Creatinine",
+              "0.6 mg/dL"
+            ],
+            [
+              "Creatine kinase",
+              "63 U/L"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "37.5%"
+            ],
+            [
+              "Hemoglobin",
+              "12.5 g/dL"
+            ],
+            [
+              "WBC",
+              "12,340/mm³"
+            ],
+            [
+              "Neutrophils, segmented",
+              "69%"
+            ],
+            [
+              "Bands",
+              "6%"
+            ],
+            [
+              "Lymphocytes",
+              "25%"
+            ]
+          ]
         },
         {
-          "label": "C",
-          "text": "Go for a long walk outside daily"
+          "type": "text",
+          "text": "Results of arterial blood gas analysis on 2 L/min of oxygen by nasal cannula are shown:"
         },
         {
-          "label": "D",
-          "text": "Increase participation in swimming pool-based exercise classes to at least three times weekly"
+          "type": "table",
+          "rows": [
+            [
+              "Po₂",
+              "65 mm Hg"
+            ],
+            [
+              "Pco₂",
+              "30 mm Hg"
+            ],
+            [
+              "pH",
+              "7.48"
+            ],
+            [
+              "O₂ saturation",
+              "94"
+            ]
+          ]
         },
         {
-          "label": "E",
-          "text": "Lose weight"
+          "type": "text",
+          "text": "12-Lead ECG shows sinus tachycardia. Chest x-ray shows no abnormalities. CT scan of the chest shows a filling defect in one of the branches of the right pulmonary artery. Which of the following is the most appropriate next step in management?"
         }
       ],
-      "source": {
-        "src": "assets/source170.png",
-        "alt": "Source question, section 4, item 20"
-      }
-    },
-    {
-      "id": 171,
-      "section": 4,
-      "number": 21,
-      "stem": "A newborn female is diagnosed with hypothyroidism 2 days after birth. Ultrasonography of the neck shows the absence of any thyroid gland tissue. Physical examination shows no abnormalities, including normal root, suck, grasp, and Moro reflexes. Maternal to fetal transfer of which of the following best explains the normal development in this newborn?",
       "choices": [
         {
           "label": "A",
-          "text": "Iodine"
+          "text": "Angiography of the pulmonary vessels"
         },
         {
           "label": "B",
-          "text": "Thyroglobulin"
+          "text": "Heparin therapy"
         },
         {
           "label": "C",
-          "text": "Thyroid-stimulating hormone"
+          "text": "Placement of an inferior vena cava filter"
         },
         {
           "label": "D",
-          "text": "Thyrotropin-releasing hormone"
+          "text": "Radiolabeled ventilation-perfusion lung scans"
         },
         {
           "label": "E",
-          "text": "Thyroxine (T₄)"
-        }
-      ],
-      "source": {
-        "src": "assets/source171.png",
-        "alt": "Source question, section 4, item 21"
-      }
-    },
-    {
-      "id": 172,
-      "section": 4,
-      "number": 22,
-      "stem": "A 24-year-old man comes to the physician because of nasal congestion, a watery nasal discharge, and sneezing. He says that these symptoms happen each spring, when grass and tree pollens are abundant. Which of the following types of drugs is most likely to be effective in relieving these symptoms in the short term?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "a-Adrenergic agonist"
-        },
-        {
-          "label": "B",
-          "text": "a-Adrenergic antagonist"
-        },
-        {
-          "label": "C",
-          "text": "B-Adrenergic agonist"
-        },
-        {
-          "label": "D",
-          "text": "B-Adrenergic antagonist"
-        },
-        {
-          "label": "E",
-          "text": "Nicotinic cholinergic agonist"
+          "text": "Streptokinase therapy"
         },
         {
           "label": "F",
-          "text": "Nicotinic cholinergic antagonist"
+          "text": "Ultrasonography of the lower extremities"
+        },
+        {
+          "label": "G",
+          "text": "Use of compression stockings"
         }
       ],
       "source": {
-        "src": "assets/source172.png",
-        "alt": "Source question, section 4, item 22"
+        "src": "assets/source127.webp",
+        "alt": "Original question 127"
       }
     },
     {
-      "id": 173,
-      "section": 4,
-      "number": 23,
-      "stem": "Lesch-Nyhan syndrome, an X-linked recessive disease, is seen in approximately 1/100,000 males. Which of the following is the expected prevalence of heterozygous females?",
+      "id": 128,
+      "stem": "An 18-month-old boy is brought to the emergency department because of a 2-day history of temperatures to 38.9°C (102.0°F). During the past 6 months, he has had four episodes of otitis media that resolved with amoxicillin therapy. He currently receives no medications. Immunizations are up-to-date. The patient is at the 10th percentile for length, weight, and head circumference. Temperature is 39.4°C (103.0°F), pulse is 130/min, and respirations are 36/min. Examination of the left knee shows swelling, erythema, and tenderness to palpation. Leukocyte count is 10,000/mm³ (N=6000-14,000), and absolute neutrophil count is 480/mm³ (N>500). Serum immunoglobulin concentrations are decreased, and B lymphocytes are absent. Culture of fluid aspirated from the knee grows Streptococcus pneumoniae, and the patient's symptoms improve with intravenous ceftriaxone therapy. The patient's mother reports that her maternal great uncle died of sepsis as a child. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "1/1000"
+          "text": "Bone marrow transplant"
         },
         {
           "label": "B",
-          "text": "1/10,000"
+          "text": "Intravenous antibiotic therapy with infections only"
         },
         {
           "label": "C",
-          "text": "1/50,000"
+          "text": "Intravenous immune globulin therapy every 4 weeks"
         },
         {
           "label": "D",
-          "text": "1/200,000"
+          "text": "Weekly intravenous antibiotic therapy"
         },
         {
           "label": "E",
-          "text": "1/10,000,000"
+          "text": "No additional management is indicated"
         }
       ],
       "source": {
-        "src": "assets/source173.png",
-        "alt": "Source question, section 4, item 23"
+        "src": "assets/source128.webp",
+        "alt": "Original question 128"
       }
     },
     {
-      "id": 174,
-      "section": 4,
-      "number": 24,
-      "stem": "A screening program is instituted for detection of vaginal Chlamydia trachomatis infection among first-year women college students. At the initial screening, evidence of C. trachomatis infection is found in 500 of 2500 students. One year later, screening shows vaginal C. trachomatis infection in an additional 200 students. Which of the following is the annual incidence of C. trachomatis infection in this population of women students?",
+      "id": 129,
+      "stem": "A 1-week-old girl is brought to the office by her father for a well-child examination. She has no history of serious illness and receives no medications. Vaccinations are up-to-date. She was born at 39 weeks' gestation to a 29-year-old woman, gravida 1, para 1, following uncomplicated spontaneous vaginal delivery. Growth and development have been normal. She is 50 cm (20 in; 50th percentile) long and weighs 3400 g (7 lb 8 oz; 50th percentile); head circumference is 34.2 cm (13.5 in; 50th percentile). Vital signs are within normal limits. Examination discloses instability of the right hip on flexion when posterior pressure is applied to the femur. No other abnormalities are noted. Ultrasonography of the hips confirms the diagnosis. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "8%"
+          "text": "Application of a spica cast"
         },
         {
           "label": "B",
-          "text": "10%"
+          "text": "Double-diapering technique"
         },
         {
           "label": "C",
-          "text": "16%"
+          "text": "Intravenous cefazolin therapy"
         },
         {
           "label": "D",
-          "text": "20%"
+          "text": "Operative repair"
         },
         {
           "label": "E",
-          "text": "28%"
+          "text": "Use of a Pavlik harness"
         }
       ],
       "source": {
-        "src": "assets/source174.png",
-        "alt": "Source question, section 4, item 24"
+        "src": "assets/source129.webp",
+        "alt": "Original question 129"
       }
     },
     {
-      "id": 175,
-      "section": 4,
-      "number": 25,
-      "stem": "A 55-year-old man comes to the physician because of constipation since starting an over-the-counter medication 2 weeks ago for a chronic, persistent cough and sinus congestion. Which of the following ingredients in this medication is the most likely cause of this patient's new symptom?",
+      "id": 130,
+      "stem": "A 3-year-old girl is brought to the urgent treatment center by her father because of a 3-week history of rash on her face and buttocks; the rash is not itchy or painful. The father says they have not recently changed bath soaps or laundry detergents and have not begun eating any new foods recently. The patient is otherwise asymptomatic. She has no history of serious illness and receives no medications. The father says his daughter is a \"very picky eater.\" Vital signs and oxygen saturation are within normal limits. Examination shows a perioral rash with mild edema and erythema. The rash on the buttocks is more erythematous, but there are no satellite lesions or other signs of infection. The remainder of the examination discloses no abnormalities. Which of the following is the most likely diagnosis?",
       "choices": [
         {
           "label": "A",
-          "text": "Acetaminophen"
+          "text": "Allergic reaction"
         },
         {
           "label": "B",
-          "text": "Dextromethorphan"
+          "text": "Atopic dermatitis"
         },
         {
           "label": "C",
-          "text": "Guaifenesin"
+          "text": "Candidiasis"
         },
         {
           "label": "D",
-          "text": "Loratadine"
+          "text": "Seborrheic dermatitis"
         },
         {
           "label": "E",
-          "text": "Phenylephrine"
+          "text": "Zinc deficiency"
         }
       ],
       "source": {
-        "src": "assets/source175.png",
-        "alt": "Source question, section 4, item 25"
+        "src": "assets/source130.webp",
+        "alt": "Original question 130"
       }
     },
     {
-      "id": 176,
-      "section": 4,
-      "number": 26,
-      "stem": "A 54-year-old woman with terminal metastatic pancreatic cancer comes to the physician for a follow-up examination. She asks the physician to prescribe her a sufficient quantity of medication to allow her to commit suicide if the pain becomes unbearable. The physician refuses to do so, but he informs the patient that he will do everything he can to manage her pain. The physician's decision in this situation is most consistent with which of the following ethical principles?",
+      "id": 131,
+      "stem": "A 16-year-old boy is brought to the clinic because of a 3-month history of a 9.1-kg (20-lb) weight gain that he attributes to increased eating. His mother died in a motor vehicle collision 6 months ago. Since then, he says it takes him an hour to fall asleep, he wakes up at 4 AM every morning, and he lies in bed not wanting to get out. He spends most of the day in his bedroom. He has missed 4 weeks of school and is failing some classes. He was an avid wrestler but is not participating this year. He says, \"I just don't care about anything. Eating is the only thing that seems to help.\" He snacks throughout the day and has been eating double his normal portions at meals. He feels guilty about his increased eating and has been inducing vomiting four times weekly \"so I don't get fat.\" He has been attending individual and family therapy during the past 4 months. He has no history of serious illness and takes no medications. He does not use nicotine products, drink alcohol, or use other substances. He is at the 25th percentile for height, 70th percentile for weight, and 84th percentile for BMI. Vital signs are within normal limits. He makes poor eye contact during the visit. Physical examination discloses no abnormalities. On mental status examination, he has a blunted and dysphoric affect and describes his mood as \"whatever.\" He has no suicidal ideation or thoughts of self harm. Which of the following is the most appropriate pharmacotherapy at this time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bupropion"
+        },
+        {
+          "label": "B",
+          "text": "Fluoxetine"
+        },
+        {
+          "label": "C",
+          "text": "Lisdexamfetamine"
+        },
+        {
+          "label": "D",
+          "text": "Mirtazapine"
+        },
+        {
+          "label": "E",
+          "text": "No pharmacotherapy is indicated at this time"
+        }
+      ],
+      "source": {
+        "src": "assets/source131.webp",
+        "alt": "Original question 131"
+      }
+    },
+    {
+      "id": 132,
+      "stem": "A hospitalized 46-year-old woman undergoes uncomplicated vaginal hysterectomy and bilateral salpingo-oophorectomy for leiomyoma uteri and heavy menstrual bleeding. Estimated blood loss is 100 mL. Immediately following the operation, cystoscopy shows an intact bladder, a brisk urine jet from the left ureteral orifice, and no urine jet from the right ureteral orifice. Which of the following operative steps is the most likely cause of the cystoscopy findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior entry into the peritoneal cavity"
+        },
+        {
+          "label": "B",
+          "text": "Ligation of the uterine vessels"
+        },
+        {
+          "label": "C",
+          "text": "Posterior entry into the pouch of Douglas"
+        },
+        {
+          "label": "D",
+          "text": "Suturing of the adnexal vessels"
+        }
+      ],
+      "source": {
+        "src": "assets/source132.webp",
+        "alt": "Original question 132"
+      }
+    },
+    {
+      "id": 133,
+      "stem": "Physicians at an outpatient clinic would like to increase the percentage of patients with type 2 diabetes mellitus treated in the clinic who undergo recommended annual diabetic foot examination. The baseline percentage of patients with type 2 diabetes mellitus in this patient population who underwent diabetic foot examination during the past year was 30%. The clinic would like to improve this number to greater than 70% during the next 6 months. Which of the following measurement tools is most appropriate for the physicians to track their progress?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bar chart"
+        },
+        {
+          "label": "B",
+          "text": "Pareto chart"
+        },
+        {
+          "label": "C",
+          "text": "Pie chart"
+        },
+        {
+          "label": "D",
+          "text": "Run chart"
+        }
+      ],
+      "source": {
+        "src": "assets/source133.webp",
+        "alt": "Original question 133"
+      }
+    },
+    {
+      "id": 134,
+      "stem": "A 45-year-old woman comes to the clinic to discuss the results of fiberoptic bronchoscopy performed 2 days ago for evaluation of a 6-month history of a progressively worsening cough. She was initially seen in the clinic 10 days ago after she had three episodes of blood-streaked sputum in 3 days. Chest x-ray and CT scan of the chest obtained at the initial visit showed a 2.5-cm centrally located opacity in the right upper lobe. Today, the patient says she feels well. Medical history is remarkable for hypertension; she underwent a hysterectomy 3 years ago for leiomyomata uteri. Her only medication is hydrochlorothiazide. The patient does not smoke cigarettes, drink alcoholic beverages, or use other substances. She is 170 cm (5 ft 7 in) tall and weighs 68 kg (150 lb); BMI is 24 kg/m². Temperature is 37.0°C (98.6°F), pulse is 75/min, respirations are 12/min, and blood pressure is 120/80 mm Hg. Physical examination discloses no abnormalities. Results of fiberoptic bronchoscopy show an endobronchial mass. Biopsy of the mass confirms the diagnosis. The mass is well differentiated. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Radiation therapy"
+        },
+        {
+          "label": "B",
+          "text": "Somatostatin receptor scintigraphy"
+        },
+        {
+          "label": "C",
+          "text": "Surgical resection"
+        },
+        {
+          "label": "D",
+          "text": "Urine 5-hydroxyindoleacetic acid concentration"
+        },
+        {
+          "label": "E",
+          "text": "Whole body PET scan"
+        }
+      ],
+      "source": {
+        "src": "assets/source134.webp",
+        "alt": "Original question 134"
+      }
+    },
+    {
+      "id": 135,
+      "stem": "A 62-year-old man comes to the office because of increasing difficulty achieving an erection during the past 2 years; for 2 months, he has been unable to achieve an erection. Two years ago, he noted that he had no semen discharge with orgasm. He has a 13-year history of hypertension treated with lisinopril and a 20-year history of type 2 diabetes mellitus treated with metformin. He also takes atorvastatin. Pulse is 90/min, respirations are 16/min, and blood pressure is 155/92 mm Hg while sitting and 130/80 mm Hg while standing. Lungs are clear to auscultation. An S₄ gallop is heard; there are no murmurs. Pedal pulses are intact. Prostate is symmetrically enlarged; there is no tenderness or nodules. Proprioception and sensation to vibration and light touch are decreased to the knees bilaterally. Ankle reflexes are absent bilaterally. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aortoiliac insufficiency"
+        },
+        {
+          "label": "B",
+          "text": "Autonomic neuropathy"
+        },
+        {
+          "label": "C",
+          "text": "Medication adverse effect"
+        },
+        {
+          "label": "D",
+          "text": "Midthoracic spinal cord injury"
+        },
+        {
+          "label": "E",
+          "text": "Zinc deficiency"
+        }
+      ],
+      "source": {
+        "src": "assets/source135.webp",
+        "alt": "Original question 135"
+      }
+    },
+    {
+      "id": 136,
+      "stem": "A 7-year-old girl is brought to the office by her parents because of a 7-week history of intermittent fever, joint pain, malaise, and an unintentional 2-kg (5-lb) weight loss, despite no change in appetite. She also has had progressive difficulty rising from a chair and walking up stairs during this time. Medical history is unremarkable. She takes no medications and has never been hospitalized. She is at the 50th percentile for height and 25th percentile for weight. Vital signs are normal except for a temperature of 38.0°C (100.4°F). Physical examination discloses the findings shown in the photographs. Muscle strength is 3/5 in the proximal aspects of the upper and lower extremities. When asked to walk across the examination room, the patient appears to walk on her toes. Which of the following is the most appropriate next step in diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 7-year-old girl is brought to the office by her parents because of a 7-week history of intermittent fever, joint pain, malaise, and an unintentional 2-kg (5-lb) weight loss, despite no change in appetite. She also has had progressive difficulty rising from a chair and walking up stairs during this time. Medical history is unremarkable. She takes no medications and has never been hospitalized. She is at the 50th percentile for height and 25th percentile for weight. Vital signs are normal except for a temperature of 38.0°C (100.4°F). Physical examination discloses the findings shown in the photographs. Muscle strength is 3/5 in the proximal aspects of the upper and lower extremities. When asked to walk across the examination room, the patient appears to walk on her toes. Which of the following is the most appropriate next step in diagnosis?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure136.webp",
+          "alt": "Exhibit for question 136"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure136.webp",
+          "alt": "Exhibit for question 136"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Electromyography and nerve conduction studies"
+        },
+        {
+          "label": "B",
+          "text": "Exercise stress test"
+        },
+        {
+          "label": "C",
+          "text": "Measurement of serum muscle enzyme activity"
+        },
+        {
+          "label": "D",
+          "text": "Muscle biopsy"
+        },
+        {
+          "label": "E",
+          "text": "Skin biopsy"
+        }
+      ],
+      "source": {
+        "src": "assets/source136.webp",
+        "alt": "Original question 136"
+      }
+    },
+    {
+      "id": 137,
+      "stem": "A 42-year-old man comes to the urgent care center because of a 1-month history of constipation and rectal bleeding. He says he has had to strain in order to have a bowel movement on most days. During this time, he has noticed bright red blood both on the toilet paper and streaking in his stools. Medical history is unremarkable and he takes no medications. He does not use other substances. Family history is unremarkable. The patient self-identifies as African American. He is 185 cm (6 ft 1 in) tall and weighs 90 kg (198 lb); BMI is 26 kg/m². Vital signs are within normal limits. The patient appears well. Cardiopulmonary examination discloses no abnormalities. Abdomen is soft and nontender. Rectal examination shows multiple hemorrhoids with no active bleeding. Results of laboratory studies are shown:\n\nIn addition to treating the patient's hemorrhoids, which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 42-year-old man comes to the urgent care center because of a 1-month history of constipation and rectal bleeding. He says he has had to strain in order to have a bowel movement on most days. During this time, he has noticed bright red blood both on the toilet paper and streaking in his stools. Medical history is unremarkable and he takes no medications. He does not use other substances. Family history is unremarkable. The patient self-identifies as African American. He is 185 cm (6 ft 1 in) tall and weighs 90 kg (198 lb); BMI is 26 kg/m². Vital signs are within normal limits. The patient appears well. Cardiopulmonary examination discloses no abnormalities. Abdomen is soft and nontender. Rectal examination shows multiple hemorrhoids with no active bleeding. Results of laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "139 mEq/L"
+            ],
+            [
+              "K⁺",
+              "4.1 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "100 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "23 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "23 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "1.0 mg/dL"
+            ],
+            [
+              "Glucose, random",
+              "85 mg/dL"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "38%"
+            ],
+            [
+              "Hemoglobin",
+              "12.5 g/dL"
+            ],
+            [
+              "MCV",
+              "72 μm³"
+            ],
+            [
+              "WBC",
+              "10,000/mm³"
+            ],
+            [
+              "Platelet count",
+              "250,000/mm³"
+            ],
+            [
+              "Urine",
+              ""
+            ],
+            [
+              "Blood",
+              "Negative"
+            ],
+            [
+              "Leukocyte esterase",
+              "Negative"
+            ],
+            [
+              "WBCs",
+              "0/hpf"
+            ],
+            [
+              "RBCs",
+              "0/hpf"
+            ],
+            [
+              "Toxicology screen",
+              "Negative"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "In addition to treating the patient's hemorrhoids, which of the following is the most appropriate next step in management?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Oral iron supplementation"
+        },
+        {
+          "label": "B",
+          "text": "Proton pump inhibitor therapy"
+        },
+        {
+          "label": "C",
+          "text": "Scheduling of colonoscopy"
+        },
+        {
+          "label": "D",
+          "text": "Sigmoidoscopy"
+        },
+        {
+          "label": "E",
+          "text": "No additional treatment; schedule follow up in 1 month"
+        }
+      ],
+      "source": {
+        "src": "assets/source137.webp",
+        "alt": "Original question 137"
+      }
+    },
+    {
+      "id": 138,
+      "stem": "Twenty-four hours after undergoing laparotomy for appendicitis, a 2-year-old girl receives morphine for pain management. Fifteen minutes later, she is somnolent. Her pulse is 80/min, respirations are 15/min, and blood pressure is 80/50 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 60%. The patient is administered naloxone and immediately awakens; pulse oximetry on room air now shows an oxygen saturation of 100%, and all vital signs are within normal limits. A root cause analysis of this adverse event should be designed to examine which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Culpability for the event"
+        },
+        {
+          "label": "B",
+          "text": "Ethics of pain management"
+        },
+        {
+          "label": "C",
+          "text": "Hiring policies and procedures at this hospital"
+        },
+        {
+          "label": "D",
+          "text": "Indications for laparotomy"
+        },
+        {
+          "label": "E",
+          "text": "System-based issues that led to the event"
+        }
+      ],
+      "source": {
+        "src": "assets/source138.webp",
+        "alt": "Original question 138"
+      }
+    },
+    {
+      "id": 139,
+      "stem": "A 58-year-old woman comes to the office because of a 1-day history of pain and redness of her right great toe. She says the pain woke her from sleep last night. She rates the pain as a 7 on a 10-point scale. She has not had fever and there is no discharge from the toe. The patient has never had a similar episode in the past. She has not recently changed her diet. Medical history is remarkable for hypertension, hyperlipidemia, and osteoarthritis. Medications are losartan, hydrochlorothiazide, simvastatin, ezetimibe, and acetaminophen. She does not smoke cigarettes, drink alcoholic beverages, or use other substances. She is 160 cm (5 ft 3 in) tall and weighs 61 kg (135 lb); BMI is 24 kg/m². Vital signs are within normal limits. Physical examination shows erythema, warmth, and tenderness to palpation at the metatarsophalangeal joint of the right great toe. Analysis of fluid aspirated from the right great toe is most likely to show which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increased uric acid concentration"
+        },
+        {
+          "label": "B",
+          "text": "Negatively birefringent, needle-shaped crystals"
+        },
+        {
+          "label": "C",
+          "text": "Positively birefringent, rhomboid-shaped crystals"
+        },
+        {
+          "label": "D",
+          "text": "Purulent fluid with gram-positive cocci"
+        },
+        {
+          "label": "E",
+          "text": "Xanthochromic fluid with gram-negative rods"
+        },
+        {
+          "label": "F",
+          "text": "Xanthochromic fluid with red blood cells"
+        }
+      ],
+      "source": {
+        "src": "assets/source139.webp",
+        "alt": "Original question 139"
+      }
+    },
+    {
+      "id": 140,
+      "stem": "Patient Information\nAge: 47 years\nGender: F, self-identified\nRace/Ethnicity: unspecified\nSite of Care: clinic\n\nHistory\nReason for Visit/Chief Concern: annual health maintenance examination\nHistory of Present Illness:\n• patient has no concerns\n• requests routine screening blood work\n• requests renewal of allergy medication prescriptions\n• says her allergies are well controlled\nPast Medical History:\n• allergic rhinitis\nMedications:\n• fluticasone\n• loratadine\nVaccinations:\n• up-to-date\nAllergies:\n• no known drug allergies\nFamily History:\n• mother: deceased at age 78 years from stroke; hypertension\n• father: deceased at age 73 years from colon cancer\nPsychosocial History:\n• has smoked one pack of cigarettes daily for 30 years\n• does not drink alcoholic beverages or use other substances\n• lives with her husband and daughter\n• works as a teacher\n\nPhysical Examination\n\n• Appearance: well; no acute distress\n• HEENT: no conjunctival icterus; PERRLA; ocular movements intact; moist oropharynx\n• Pulmonary: clear to auscultation\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Abdominal: nondistended; soft, nontender to palpation\n• Extremities: no clubbing, cyanosis, or edema\n\nDiagnostic Studies\n\n• screening mammography obtained 6 months ago: no abnormalities\n\nQuestion: In addition to recommending smoking cessation, which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 47 years\nGender: F, self-identified\nRace/Ethnicity: unspecified\nSite of Care: clinic"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: annual health maintenance examination\nHistory of Present Illness:\n• patient has no concerns\n• requests routine screening blood work\n• requests renewal of allergy medication prescriptions\n• says her allergies are well controlled\nPast Medical History:\n• allergic rhinitis\nMedications:\n• fluticasone\n• loratadine\nVaccinations:\n• up-to-date\nAllergies:\n• no known drug allergies\nFamily History:\n• mother: deceased at age 78 years from stroke; hypertension\n• father: deceased at age 73 years from colon cancer\nPsychosocial History:\n• has smoked one pack of cigarettes daily for 30 years\n• does not drink alcoholic beverages or use other substances\n• lives with her husband and daughter\n• works as a teacher"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "36.2°C\n(97.1°F)",
+              "97/min",
+              "18/min",
+              "120/80 mm Hg",
+              "98%\non RA",
+              "165 cm\n(5 ft 5 in)",
+              "63 kg\n(140 lb)",
+              "23 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: well; no acute distress\n• HEENT: no conjunctival icterus; PERRLA; ocular movements intact; moist oropharynx\n• Pulmonary: clear to auscultation\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Abdominal: nondistended; soft, nontender to palpation\n• Extremities: no clubbing, cyanosis, or edema"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "142 mEq/L"
+            ],
+            [
+              "K⁺",
+              "3.9 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "103 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "28 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "13 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "0.64 mg/dL"
+            ],
+            [
+              "Glucose, fasting",
+              "104 mg/dL"
+            ],
+            [
+              "Calcium",
+              "9.7 mg/dL"
+            ],
+            [
+              "ALT",
+              "16 U/L"
+            ],
+            [
+              "AST",
+              "12 U/L"
+            ],
+            [
+              "Cholesterol, fasting",
+              ""
+            ],
+            [
+              "Total",
+              "213 mg/dL"
+            ],
+            [
+              "HDL",
+              "48 mg/dL"
+            ],
+            [
+              "LDL",
+              "142 mg/dL"
+            ],
+            [
+              "Triglycerides",
+              "115 mg/dL"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "33%"
+            ],
+            [
+              "Hemoglobin",
+              "12.0 g/dL"
+            ],
+            [
+              "MCV",
+              "84.3 μm³"
+            ],
+            [
+              "WBC",
+              "8000/mm³"
+            ],
+            [
+              "Platelet count",
+              "254,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• screening mammography obtained 6 months ago: no abnormalities"
+        },
+        {
+          "type": "text",
+          "text": "Question: In addition to recommending smoking cessation, which of the following is the most appropriate next step in management?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atorvastatin therapy"
+        },
+        {
+          "label": "B",
+          "text": "Cardiac risk calculation"
+        },
+        {
+          "label": "C",
+          "text": "Fish oil supplementation"
+        },
+        {
+          "label": "D",
+          "text": "Niacin therapy"
+        },
+        {
+          "label": "E",
+          "text": "Weight loss"
+        }
+      ],
+      "source": {
+        "src": "assets/source140.webp",
+        "alt": "Original question 140"
+      }
+    },
+    {
+      "id": 141,
+      "stem": "A 32-year-old man comes to the clinic because of a 2-year history of fear that he is making inappropriate comments at work and an inability to stop worrying about them. The patient \"constantly\" worries that he is saying the \"wrong thing,\" and he routinely asks coworkers and friends if his comments at work are appropriate. He says they frequently assure him that he did not say anything inappropriate, but they describe his constant checking as \"obnoxious.\" The patient states that he wishes he could stop asking about his behavior, but he says \"self-assurance\" isn't enough; he \"needs to be sure what others are thinking\" about him. He has no history of serious illness and takes no medications. Both of his parents have generalized anxiety disorder. Physical examination of the patient discloses no abnormalities. On mental status examination, the patient has good insight and repeatedly asks questions during the interview such as, \"Was that offensive?\" \"Did I over-share?,\" and \"Am I saying that right?\" Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dependent personality disorder"
+        },
+        {
+          "label": "B",
+          "text": "Generalized anxiety disorder"
+        },
+        {
+          "label": "C",
+          "text": "Obsessive-compulsive disorder"
+        },
+        {
+          "label": "D",
+          "text": "Paranoid personality disorder"
+        },
+        {
+          "label": "E",
+          "text": "Social anxiety disorder (social phobia)"
+        }
+      ],
+      "source": {
+        "src": "assets/source141.webp",
+        "alt": "Original question 141"
+      }
+    },
+    {
+      "id": 142,
+      "stem": "A 25-year-old man who is a veteran of the US Army comes to the office because of frequent nightmares and difficulty sleeping since he was sexually assaulted by two soldiers in his unit 3 years ago while on deployment. He says that in his nightmares, he re-experiences the assault and wakes up \"sweating, with my heart beating really fast, and feeling like I was back in our old barracks.\" He has not had hypervigilance or avoidance of any specific situations. He says he enjoys his current job as a music promoter and has been promoted twice during the past year. He notes he has been happily married to a supportive spouse for the past 5 years, and they hope to have children soon. He has no history of serious illness and takes no medications. He appears well, appears his stated age, and is socially engaged. Vital signs are within normal limits. Physical examination discloses no abnormalities. Mental status examination discloses a euthymic affect. Which of the following is the most appropriate pharmacotherapy at this time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Prazosin"
+        },
+        {
+          "label": "B",
+          "text": "Propranolol"
+        },
+        {
+          "label": "C",
+          "text": "Quetiapine"
+        },
+        {
+          "label": "D",
+          "text": "Trazodone"
+        },
+        {
+          "label": "E",
+          "text": "Zolpidem"
+        }
+      ],
+      "source": {
+        "src": "assets/source142.webp",
+        "alt": "Original question 142"
+      }
+    },
+    {
+      "id": 143,
+      "stem": "A 24-year-old primigravid woman at 41 weeks' gestation is admitted to the hospital in active labor. She had been laboring at home with her partner and a midwife, who recommended she come to the hospital because labor has not progressed during the past 12 hours. The patient reports that contractions have occurred every 5 to 7 minutes for the past 12 hours, with good fetal movement and no leakage of vaginal fluid. Vital signs are within normal limits. The fetus is in a vertex presentation, confirmed by bedside ultrasonography. Fetal heart tracing is category 1. Tocodynamometer shows irregular contractions every 6 to 7 minutes. The attending physician recommends artificial rupture of membranes and labor augmentation with intravenous oxytocin, requiring continuous fetal monitoring. The patient wishes to continue to try for a natural delivery with no medical interventions. Which of the following ethical principles should the physician consider to guide management at this time?",
       "choices": [
         {
           "label": "A",
@@ -6831,546 +6429,2027 @@ window.EXAM_DATA = {
         },
         {
           "label": "C",
-          "text": "Dignity"
-        },
-        {
-          "label": "D",
           "text": "Justice"
         },
         {
-          "label": "E",
+          "label": "D",
           "text": "Nonmaleficence"
         }
       ],
       "source": {
-        "src": "assets/source176.png",
-        "alt": "Source question, section 4, item 26"
+        "src": "assets/source143.webp",
+        "alt": "Original question 143"
       }
     },
     {
-      "id": 177,
-      "section": 4,
-      "number": 27,
-      "stem": "A previously healthy 7-year-old boy is brought to the physician by his parents because of a tender lump in his right armpit for 6 days. Two weeks ago, his parents noticed a small red, raised, and tender bump on his right index finger. The family has several pets, including cats. His temperature is 37.8°C (100°F). Physical examination shows a 2x2-cm, tender lymph node in the right axilla. Microscopic examination of a biopsy specimen of the node shows necrotizing granulomatous adenitis with stellate microabscesses. Which of the following is the most likely causal organism?",
+      "id": 144,
+      "stem": "A 22-year-old man comes to the clinic for screening for sexually transmitted infections. He is asymptomatic and says he feels well. During the past year, he has had two episodes of chlamydia. He has no other history of serious illness or known allergies. Immunizations, including for human papillomavirus, are up-to-date. Current medication is only a multivitamin. He has had 80 lifetime male and female sexual partners since the age of 18 years; he uses condoms inconsistently. He lives in an apartment with two roommates and works in a coffee shop. Vital signs are within normal limits. Physical examination discloses no abnormalities. In addition to recommending more consistent condom use, which of the following is the most effective method of HIV prevention to recommend for this patient?",
       "choices": [
         {
           "label": "A",
-          "text": "Bartonella henselae"
+          "text": "Abstinence"
         },
         {
           "label": "B",
-          "text": "Epstein-Barr virus"
+          "text": "Daily tenofovir-emtricitabine therapy"
         },
         {
           "label": "C",
-          "text": "Histoplasma capsulatum"
+          "text": "Post-exposure prophylaxis"
         },
         {
           "label": "D",
-          "text": "Mycobacterium tuberculosis"
+          "text": "Spermicidal gel"
         },
         {
           "label": "E",
-          "text": "Toxoplasma gondii"
+          "text": "Trimethoprim-sulfamethoxazole therapy"
         }
       ],
       "source": {
-        "src": "assets/source177.png",
-        "alt": "Source question, section 4, item 27"
+        "src": "assets/source144.webp",
+        "alt": "Original question 144"
       }
     },
     {
-      "id": 178,
-      "section": 4,
-      "number": 28,
-      "stem": "A 40-year-old woman comes to the physician for an initial examination. She says that she is health conscious and eats only natural organic foods. Fasting serum laboratory studies show a triglyceride concentration of 380 mg/dL; a complete blood count and serum electrolyte concentrations are within the reference ranges. The physician suggests that the patient try taking fish oil and a supplement to treat her dyslipidemia. Which of the following best describes the mechanism of action of the most appropriate vitamin for this patient?",
+      "id": 145,
+      "stem": "A 16-year-old girl is brought to the emergency department 3 hours after she was sexually assaulted by a male acquaintance. She says she drank five cocktails at a party, became ill, and lost consciousness. When she awoke, she was naked, her vulvovaginal area was sore, and there was blood on the bed. Menses occur at regular 28-day intervals. Her last menstrual period was 12 days ago. She was last sexually active 2 years ago. Examination shows abrasions along the posterior fourchette. The remainder of the examination shows no abnormalities. Microscopy of vaginal secretions shows motile sperm. In addition to appropriate antibiotic therapy, administration of which of the following is the most appropriate recommendation at this time?",
       "choices": [
         {
           "label": "A",
-          "text": "Antagonizes VLDL-cholesterol secretion"
+          "text": "Combination oral contraceptive with her next menstrual period"
         },
         {
           "label": "B",
-          "text": "Increases catabolism of LDL-cholesterol"
+          "text": "Depot medroxyprogesterone now"
         },
         {
           "label": "C",
-          "text": "Inhibits cholesterol uptake"
+          "text": "Mifepristone if urine pregnancy test is positive in 3 weeks"
         },
         {
           "label": "D",
-          "text": "Inhibits HMG CoA"
-        },
-        {
-          "label": "E",
-          "text": "Stimulates PPAR-a receptors"
+          "text": "Ulipristal"
         }
       ],
       "source": {
-        "src": "assets/source178.png",
-        "alt": "Source question, section 4, item 28"
+        "src": "assets/source145.webp",
+        "alt": "Original question 145"
       }
     },
     {
-      "id": 179,
-      "section": 4,
-      "number": 29,
-      "stem": "A 12-year-old boy is brought to the physician because of a 6-month history of difficulty walking and leg pain. Physical examination shows mild atrophy of the lower extremities and hammer toes. He walks with a high-stepping gait. Examination of a nerve biopsy specimen from this patient will most likely show which of the following findings?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Abnormal myelin sheaths"
-        },
-        {
-          "label": "B",
-          "text": "Absence of Schwann cells"
-        },
-        {
-          "label": "C",
-          "text": "Degeneration of astrocytes"
-        },
-        {
-          "label": "D",
-          "text": "Degeneration of oligodendrocytes"
-        },
-        {
-          "label": "E",
-          "text": "Lymphocytic infiltration"
-        }
-      ],
-      "source": {
-        "src": "assets/source179.png",
-        "alt": "Source question, section 4, item 29"
-      }
-    },
-    {
-      "id": 180,
-      "section": 4,
-      "number": 30,
-      "stem": "An 18-month-old boy is brought to the emergency department because of lethargy for 3 hours. He has not eaten well for the past 24 hours. He had cardiorespiratory arrest associated with hypoglycemia after an episode of diarrhea 10 months ago. On arrival, he is unresponsive. His temperature is 37°C (98.6°F), pulse is 140/min, respirations are 25/min, and blood pressure is 100/60 mm Hg. Physical examination shows hepatomegaly. Laboratory studies show:\n\nFollowing intravenous administration of glucose, he becomes responsive. Medium-chain triglycerides are administered daily for 6 months. At a follow-up examination, his serum glucose concentration is within the reference range. A deficiency of which of the following enzymes is the most likely cause of these findings?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Glucose 6-phosphatase"
-        },
-        {
-          "label": "B",
-          "text": "HMG-CoA lyase"
-        },
-        {
-          "label": "C",
-          "text": "Hormone-sensitive lipase"
-        },
-        {
-          "label": "D",
-          "text": "Lipoprotein lipase"
-        },
-        {
-          "label": "E",
-          "text": "Long-chain acyl-CoA dehydrogenase"
-        },
-        {
-          "label": "F",
-          "text": "Phosphoenolpyruvate carboxykinase"
-        }
-      ],
+      "id": 146,
+      "stem": "A 4-year-old boy is brought to the emergency department by his mother 1 hour after she found him playing with his grandfather's medications. At the time he was found, there were pills on the floor and one empty bottle. The grandfather has hypertension, type 2 diabetes mellitus, and coronary artery disease. The grandfather's current medications include aspirin, atorvastatin, docusate sodium, labetalol, and metformin. On arrival, the child is awake but sleepy. His temperature is 37.1°C (98.8°F), pulse is 120/min, respirations are 32/min, and blood pressure is 88/60 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. Physical examination shows no other abnormalities. Results of arterial blood gas analysis are shown:\n\nThis patient most likely ingested which of the following medications?",
       "blocks": [
         {
           "type": "text",
-          "text": "An 18-month-old boy is brought to the emergency department because of lethargy for 3 hours. He has not eaten well for the past 24 hours. He had cardiorespiratory arrest associated with hypoglycemia after an episode of diarrhea 10 months ago. On arrival, he is unresponsive. His temperature is 37°C (98.6°F), pulse is 140/min, respirations are 25/min, and blood pressure is 100/60 mm Hg. Physical examination shows hepatomegaly. Laboratory studies show:"
+          "text": "A 4-year-old boy is brought to the emergency department by his mother 1 hour after she found him playing with his grandfather's medications. At the time he was found, there were pills on the floor and one empty bottle. The grandfather has hypertension, type 2 diabetes mellitus, and coronary artery disease. The grandfather's current medications include aspirin, atorvastatin, docusate sodium, labetalol, and metformin. On arrival, the child is awake but sleepy. His temperature is 37.1°C (98.8°F), pulse is 120/min, respirations are 32/min, and blood pressure is 88/60 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. Physical examination shows no other abnormalities. Results of arterial blood gas analysis are shown:"
         },
         {
           "type": "table",
           "rows": [
             [
-              "Serum"
+              "pH",
+              "7.49"
             ],
             [
-              "Glucose",
-              "decreased"
+              "Pco₂",
+              "22 mm Hg"
             ],
             [
-              "Ketones",
-              "decreased"
+              "Po₂",
+              "95 mm Hg"
             ],
             [
-              "Carnitine",
-              "decreased"
-            ],
-            [
-              "Urine"
-            ],
-            [
-              "Ketones",
-              "decreased"
-            ],
-            [
-              "Dicarboxylic acids",
-              "present"
+              "HCO₃⁻",
+              "22 mEq/L"
             ]
           ]
         },
         {
           "type": "text",
-          "text": "Following intravenous administration of glucose, he becomes responsive. Medium-chain triglycerides are administered daily for 6 months. At a follow-up examination, his serum glucose concentration is within the reference range. A deficiency of which of the following enzymes is the most likely cause of these findings?"
+          "text": "This patient most likely ingested which of the following medications?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aspirin"
+        },
+        {
+          "label": "B",
+          "text": "Atorvastatin"
+        },
+        {
+          "label": "C",
+          "text": "Docusate sodium"
+        },
+        {
+          "label": "D",
+          "text": "Labetalol"
+        },
+        {
+          "label": "E",
+          "text": "Metformin"
         }
       ],
       "source": {
-        "src": "assets/source180.png",
-        "alt": "Source question, section 4, item 30"
+        "src": "assets/source146.webp",
+        "alt": "Original question 146"
+      }
+    },
+    {
+      "id": 147,
+      "stem": "A previously healthy 47-year-old man comes to the physician because of a 3-month history of progressive difficulty swallowing, resulting in a 6-kg (13.2-lb) weight loss. During the past 2 weeks, he has had occasional regurgitation of ingested food. He has not had difficulty breathing or hoarseness. He takes no medications. He does not smoke cigarettes or drink alcohol. His temperature is 37°C (98.6°F), pulse is 75/min, respirations are 18/min, and blood pressure is 122/78 mm Hg. Examination of the neck shows no masses or lymphadenopathy. Cardiopulmonary examination shows no abnormalities. A chest x-ray shows an air-fluid level posterior to the cardiac silhouette. Results of a barium swallow are shown. Esophagogastroduodenoscopy shows esophagitis in the distal esophagus but no stricture or masses. Which of the following is most likely to confirm the diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A previously healthy 47-year-old man comes to the physician because of a 3-month history of progressive difficulty swallowing, resulting in a 6-kg (13.2-lb) weight loss. During the past 2 weeks, he has had occasional regurgitation of ingested food. He has not had difficulty breathing or hoarseness. He takes no medications. He does not smoke cigarettes or drink alcohol. His temperature is 37°C (98.6°F), pulse is 75/min, respirations are 18/min, and blood pressure is 122/78 mm Hg. Examination of the neck shows no masses or lymphadenopathy. Cardiopulmonary examination shows no abnormalities. A chest x-ray shows an air-fluid level posterior to the cardiac silhouette. Results of a barium swallow are shown. Esophagogastroduodenoscopy shows esophagitis in the distal esophagus but no stricture or masses. Which of the following is most likely to confirm the diagnosis?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure147.webp",
+          "alt": "Exhibit for question 147"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure147.webp",
+          "alt": "Exhibit for question 147"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Determination of distal esophageal and gastric pH"
+        },
+        {
+          "label": "B",
+          "text": "CT scan of the chest"
+        },
+        {
+          "label": "C",
+          "text": "Esophageal and gastric scintigraphy"
+        },
+        {
+          "label": "D",
+          "text": "Esophageal manometry"
+        },
+        {
+          "label": "E",
+          "text": "Endoscopic esophageal biopsy"
+        }
+      ],
+      "source": {
+        "src": "assets/source147.webp",
+        "alt": "Original question 147"
+      }
+    },
+    {
+      "id": 148,
+      "stem": "Patient Information\nAge: 32 years\nGender: F, self-identified\nRace/Ethnicity: Guatemalan, self-identified\nSite of Care: clinic\n\nHistory\nReason for Visit/Chief Concern: \"I'd like a check-up before I get pregnant.\"\nHistory of Present Illness:\n• nulligravid\n• wants evaluation before attempting to conceive with her husband\n• menses occur at regular 30-day intervals\n• husband uses condoms but plans to stop after this visit \"if everything is okay\"\nPast Medical History:\n• exercise-induced bronchospasm\n• environmental allergies\nMedications:\n• albuterol inhaler prn prior to exercise\n• fexofenadine prn for allergies\n• multivitamin\nAllergies:\n• penicillin (unknown reaction)\nFamily History:\n• mother: alive with type 2 diabetes mellitus\n• father: alive with hypertension\nPsychosocial History:\n• immigrated to the United States from Guatemala with her husband 5 years ago\n• does not smoke cigarettes, drink alcoholic beverages, or use other substances\n\nPhysical Examination\n\n• Appearance: well\n• Skin: warm and dry\n• Pulmonary: clear to auscultation; no wheezes or crackles\n• Cardiac: regular rhythm; normal S₁ and S₂, no murmurs, rubs, or gallops\n• Abdominal: nondistended; normal bowel sounds; soft; nontender\n• Extremities: no edema; full range of motion\n\nDiagnostic Studies\n\nQuestion: Which of the following is the most appropriate initial step for this patient?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 32 years\nGender: F, self-identified\nRace/Ethnicity: Guatemalan, self-identified\nSite of Care: clinic"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"I'd like a check-up before I get pregnant.\"\nHistory of Present Illness:\n• nulligravid\n• wants evaluation before attempting to conceive with her husband\n• menses occur at regular 30-day intervals\n• husband uses condoms but plans to stop after this visit \"if everything is okay\"\nPast Medical History:\n• exercise-induced bronchospasm\n• environmental allergies\nMedications:\n• albuterol inhaler prn prior to exercise\n• fexofenadine prn for allergies\n• multivitamin\nAllergies:\n• penicillin (unknown reaction)\nFamily History:\n• mother: alive with type 2 diabetes mellitus\n• father: alive with hypertension\nPsychosocial History:\n• immigrated to the United States from Guatemala with her husband 5 years ago\n• does not smoke cigarettes, drink alcoholic beverages, or use other substances"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "36.9°C\n(98.4°F)",
+              "72/min",
+              "18/min",
+              "124/76 mm Hg",
+              "–",
+              "157 cm\n(5 ft 2 in)",
+              "69 kg\n(152 lb)",
+              "28 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: well\n• Skin: warm and dry\n• Pulmonary: clear to auscultation; no wheezes or crackles\n• Cardiac: regular rhythm; normal S₁ and S₂, no murmurs, rubs, or gallops\n• Abdominal: nondistended; normal bowel sounds; soft; nontender\n• Extremities: no edema; full range of motion"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "34%"
+            ],
+            [
+              "Hemoglobin",
+              "12.2 g/dL"
+            ],
+            [
+              "WBC",
+              "5600/mm³"
+            ],
+            [
+              "Platelet count",
+              "223,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most appropriate initial step for this patient?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hemoglobin A₁c"
+        },
+        {
+          "label": "B",
+          "text": "Penicillin desensitization"
+        },
+        {
+          "label": "C",
+          "text": "Pulmonary function testing"
+        },
+        {
+          "label": "D",
+          "text": "Rubella titer"
+        },
+        {
+          "label": "E",
+          "text": "Serum TSH concentration"
+        }
+      ],
+      "source": {
+        "src": "assets/source148.webp",
+        "alt": "Original question 148"
+      }
+    },
+    {
+      "id": 149,
+      "stem": "An 82-year-old man is brought to the clinic because of a 6-week history of fainting with exertion. These episodes are preceded by sweating. He also has had increasingly severe chest pain and shortness of breath with exertion during the past 4 months. His last visit to a physician was 5 years ago. He has no history of serious illness and uses no medications or substances. He is 163 cm (5 ft 4 in) tall and weighs 69 kg (152 lb); BMI is 26 kg/m². Temperature is 37.0°C (98.6°F), pulse is 90/min and regular, respirations are 15/min, and blood pressure is 150/90 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. The patient is alert and fully oriented. Cardiac examination discloses a grade 3/6 crescendo-decrescendo systolic murmur that is best heard at the second right intercostal space; the murmur radiates to the carotid arteries bilaterally. S₁ is normal, but S₂ is not heard. Neurologic examination discloses no abnormalities. Which of the following factors in this patient's history most strongly indicates a poor prognosis without intervention?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Blood pressure measurement"
+        },
+        {
+          "label": "B",
+          "text": "Murmur findings"
+        },
+        {
+          "label": "C",
+          "text": "Presenting symptoms"
+        },
+        {
+          "label": "D",
+          "text": "Weight"
+        }
+      ],
+      "source": {
+        "src": "assets/source149.webp",
+        "alt": "Original question 149"
+      }
+    },
+    {
+      "id": 150,
+      "stem": "Three months after treatment for pseudomonal pneumonia, a 37-year-old man comes to the physician because of a daily cough productive of copious sputum since that time. He has a history of several episodes of right lower lobe pneumonia during childhood and recurrent right lower lobe pneumonia during adulthood. He smoked two packs of cigarettes daily for 14 years but quit 7 years ago. Inspiratory crackles are heard over the right lower lobe. An x-ray of the chest shows dilated, thickened airways in the right lower lobe. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bronchiectasis"
+        },
+        {
+          "label": "B",
+          "text": "Chronic bronchitis"
+        },
+        {
+          "label": "C",
+          "text": "Coccidioidomycosis"
+        },
+        {
+          "label": "D",
+          "text": "Emphysema"
+        },
+        {
+          "label": "E",
+          "text": "Resolved post-obstructive pneumonia"
+        },
+        {
+          "label": "F",
+          "text": "Sarcoidosis"
+        }
+      ],
+      "source": {
+        "src": "assets/source150.webp",
+        "alt": "Original question 150"
+      }
+    },
+    {
+      "id": 151,
+      "stem": "A 30-year-old man comes to the office for evaluation. He was assigned female at birth and has a vagina. He has a 2-week history of pelvic fullness and increasingly frequent episodes of urinary frequency. He has not had vaginal bleeding. He has no history of serious illness or surgical procedures. His only medication is testosterone. He does not smoke cigarettes, drink alcoholic beverages, or use other substances. Temperature is 37.0°C (98.6°F), pulse is 80/min, respirations are 20/min, and blood pressure is 140/85 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 100%. Pelvic examination shows a firm, mobile, nontender central pelvic mass. Which of the following is the most appropriate next step in diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "CT scan of the pelvis"
+        },
+        {
+          "label": "B",
+          "text": "Pelvic ultrasonography"
+        },
+        {
+          "label": "C",
+          "text": "Serum dehydroepiandrosterone (DHEA) concentration"
+        },
+        {
+          "label": "D",
+          "text": "Urine culture"
+        },
+        {
+          "label": "E",
+          "text": "No diagnostic study is indicated at this time"
+        }
+      ],
+      "source": {
+        "src": "assets/source151.webp",
+        "alt": "Original question 151"
+      }
+    },
+    {
+      "id": 152,
+      "stem": "A 5-year-old boy is brought to the physician by his mother for removal of a tick from his right arm. She says he was playing outside with his dog this morning; she noticed the tick when he came inside for lunch. He has no history of serious illness and receives no medications. Vital signs are within normal limits. Examination shows a small, nonengorged deer tick attached to the skin over the right upper extremity. There is no rash. The remainder of the examination shows no abnormalities. In addition to removal of the tick, which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Intravenous ceftriaxone therapy"
+        },
+        {
+          "label": "B",
+          "text": "Measurement of serum Lyme (Borrelia burgdorferi) antibody concentration"
+        },
+        {
+          "label": "C",
+          "text": "Measurement of serum rickettsia antibody"
+        },
+        {
+          "label": "D",
+          "text": "Oral amoxicillin therapy"
+        },
+        {
+          "label": "E",
+          "text": "Oral azithromycin therapy"
+        },
+        {
+          "label": "F",
+          "text": "Observation only"
+        }
+      ],
+      "source": {
+        "src": "assets/source152.webp",
+        "alt": "Original question 152"
+      }
+    },
+    {
+      "id": 153,
+      "stem": "A 2-month-old boy is brought to the physician by his mother for a well-child examination. Physical examination shows melanotic macules on the lips and over the oral mucosa. Several other family members have similar symptoms and rectal bleeding. A pedigree is shown; the patient is III-3. This patient should be monitored for which of the following?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 2-month-old boy is brought to the physician by his mother for a well-child examination. Physical examination shows melanotic macules on the lips and over the oral mucosa. Several other family members have similar symptoms and rectal bleeding. A pedigree is shown; the patient is III-3. This patient should be monitored for which of the following?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure153.webp",
+          "alt": "Exhibit for question 153"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure153.webp",
+          "alt": "Exhibit for question 153"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cerebrovascular malformations"
+        },
+        {
+          "label": "B",
+          "text": "Cystic renal dysplasia"
+        },
+        {
+          "label": "C",
+          "text": "Intestinal hamartoma"
+        },
+        {
+          "label": "D",
+          "text": "Lymphoma"
+        },
+        {
+          "label": "E",
+          "text": "Melanoma"
+        }
+      ],
+      "source": {
+        "src": "assets/source153.webp",
+        "alt": "Original question 153"
+      }
+    },
+    {
+      "id": 154,
+      "stem": "A 56-year-old woman comes to the office because of a 3-month history of vaginal pain during sexual intercourse with her husband. She also has post-void dribbling that requires the use of absorbent pads, and she occasionally has the urge to urinate without warning. She has had three urinary tract infections treated with antibiotics during the past 4 months. Last menses occurred 2 years ago. She has no history of serious illness and takes no other medications. Vital signs are within normal limits. Pelvic examination shows an anterior vaginal wall mass; palpation of the mass produces pain. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Endometriosis"
+        },
+        {
+          "label": "B",
+          "text": "Hemorrhagic cystitis"
+        },
+        {
+          "label": "C",
+          "text": "Rhabdomyosarcoma"
+        },
+        {
+          "label": "D",
+          "text": "Urethral diverticulum"
+        },
+        {
+          "label": "E",
+          "text": "Vaginal leiomyoma"
+        }
+      ],
+      "source": {
+        "src": "assets/source154.webp",
+        "alt": "Original question 154"
+      }
+    },
+    {
+      "id": 155,
+      "stem": "A 46-year-old woman comes to the emergency department 1 hour after she had a 15-minute episode of chest pain during a routine examination at her primary care physician's office. ECG performed during the episode showed 4 mm of ST-segment elevation in leads II, III, and aVF. She has a 6-month history of intermittent, mild substernal chest pain. The episodes occur twice monthly, usually while at rest and during the night, and last 15 minutes before resolving spontaneously. Exercise stress test and coronary angiography performed during the past year showed no abnormalities. She also has migraines and intermittent heartburn. She has no history of diabetes mellitus, hypertension, or hyperlipidemia. Medications are omeprazole and ibuprofen. There is no family history of premature coronary artery disease. The patient has smoked one pack of cigarettes daily for 25 years. Vital signs are within normal limits. Cardiac examination shows no abnormalities. Serum troponin I concentration is within the reference range. ECG shows no abnormalities. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Catecholamine-induced cardiomyopathy"
+        },
+        {
+          "label": "B",
+          "text": "Gastroesophageal reflux disease"
+        },
+        {
+          "label": "C",
+          "text": "Musculoskeletal chest pain"
+        },
+        {
+          "label": "D",
+          "text": "Myocardial infarction"
+        },
+        {
+          "label": "E",
+          "text": "Variant angina pectoris"
+        }
+      ],
+      "source": {
+        "src": "assets/source155.webp",
+        "alt": "Original question 155"
+      }
+    },
+    {
+      "id": 156,
+      "stem": "A 35-year-old woman, gravida 1, para 1, comes to the office for a health maintenance examination. Ten years ago, she had uncomplicated spontaneous vaginal delivery of healthy female newborn, whom she breast-fed for 15 months. The patient's vaccinations are up-to-date. Family history is remarkable for postmenopausal breast cancer in her maternal aunt, heart disease in her paternal grandfather, and stroke in her maternal grandmother. The patient's mother has hypertension, and her father was recently diagnosed with coronary artery disease. The patient drinks two glasses of wine once monthly. She does not smoke cigarettes or use other substances. She is sexually active with a new male partner. She exercises regularly. Vital signs are within normal limits. Physical examination discloses no abnormalities; specimen for cervical cancer screening is collected today. After providing her with information about how to obtain the cervical cancer screening results, which of the following is the most appropriate screening recommendation for this patient?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Breast cancer"
+        },
+        {
+          "label": "B",
+          "text": "Carotid artery stenosis"
+        },
+        {
+          "label": "C",
+          "text": "Colorectal cancer"
+        },
+        {
+          "label": "D",
+          "text": "HIV infection"
+        },
+        {
+          "label": "E",
+          "text": "Ovarian cancer"
+        }
+      ],
+      "source": {
+        "src": "assets/source156.webp",
+        "alt": "Original question 156"
+      }
+    },
+    {
+      "id": 157,
+      "stem": "A 25-year-old man comes to the office because of a 1-month history of shortness of breath; he has had a 6.8-kg (15-lb) weight loss during this period. Respirations are 22/min. A 1-cm, raised, irregular lesion is noted on the upper back. The lesion is black with gray areas. The remainder of the examination discloses no abnormalities. The physician suspects metastatic disease. A chest x-ray is most likely to show which of the following bilaterally in this patient?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alveolar infiltrates"
+        },
+        {
+          "label": "B",
+          "text": "Interstitial infiltrates"
+        },
+        {
+          "label": "C",
+          "text": "Multiple lung nodules"
+        },
+        {
+          "label": "D",
+          "text": "Pleural effusions"
+        },
+        {
+          "label": "E",
+          "text": "Pleural plaques"
+        }
+      ],
+      "source": {
+        "src": "assets/source157.webp",
+        "alt": "Original question 157"
+      }
+    },
+    {
+      "id": 158,
+      "stem": "A 14-year-old boy is brought to the ambulatory surgical center by his parents for elective surgical repair of an anterior cruciate ligament injury. Medical history is remarkable for reactive airway disease. His only medication is albuterol as needed. After his parents leave the examination room, the patient informs the physician that he uses electronic cigarettes containing nicotine and marijuana daily. The patient is at the 50th percentile for height and weight; BMI is at the 48th percentile. Vital signs are within normal limits. Physical examination discloses no unexpected abnormalities. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cancel the procedure and reschedule once the patient quits his substance use"
+        },
+        {
+          "label": "B",
+          "text": "Counsel the patient regarding preoperative risks of marijuana and nicotine use"
+        },
+        {
+          "label": "C",
+          "text": "Notify the patient's parents of his substance use"
+        },
+        {
+          "label": "D",
+          "text": "Schedule pulmonary function tests and reschedule the procedure after the results are obtained"
+        }
+      ],
+      "source": {
+        "src": "assets/source158.webp",
+        "alt": "Original question 158"
+      }
+    },
+    {
+      "id": 159,
+      "stem": "A 6-week-old male infant is brought to the office by his mother 5 days after she noticed a spot on his cheek that is increasing in size. The spot was not present at the patient's last well-child examination 2 weeks ago. He was born at term following an uncomplicated pregnancy and spontaneous vaginal delivery. Apgar scores were 9 and 10 at 1 and 5 minutes, respectively. Growth and development are appropriate for age. He is exclusively breast-fed. A photograph of the lesion is shown. The lesion is easily compressed and is not ulcerated. No other abnormalities are noted. Which of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 6-week-old male infant is brought to the office by his mother 5 days after she noticed a spot on his cheek that is increasing in size. The spot was not present at the patient's last well-child examination 2 weeks ago. He was born at term following an uncomplicated pregnancy and spontaneous vaginal delivery. Apgar scores were 9 and 10 at 1 and 5 minutes, respectively. Growth and development are appropriate for age. He is exclusively breast-fed. A photograph of the lesion is shown. The lesion is easily compressed and is not ulcerated. No other abnormalities are noted. Which of the following is the most likely diagnosis?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure159.webp",
+          "alt": "Exhibit for question 159"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure159.webp",
+          "alt": "Exhibit for question 159"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Capillary malformation"
+        },
+        {
+          "label": "B",
+          "text": "Erythema toxicum"
+        },
+        {
+          "label": "C",
+          "text": "Hemangioma"
+        },
+        {
+          "label": "D",
+          "text": "Pustular melanosis"
+        },
+        {
+          "label": "E",
+          "text": "Pyogenic granuloma"
+        },
+        {
+          "label": "F",
+          "text": "Shagreen patch"
+        }
+      ],
+      "source": {
+        "src": "assets/source159.webp",
+        "alt": "Original question 159"
+      }
+    },
+    {
+      "id": 160,
+      "stem": "The physician in charge at a skilled nursing care facility instructs a nurse to administer intramuscular influenza vaccine to specific older residents. The vaccine comes in multiple-dose vials that are capped with a rubber stopper. In describing the protocol, the physician tells the nurse to obtain consent, check for allergies, and swab the rubber stopper of the vial and each skin injection site with alcohol before administering the vaccine. Which of the following additional aseptic procedures is most appropriate in this situation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Reuse the vial and syringe, but change the needle for each patient"
+        },
+        {
+          "label": "B",
+          "text": "Reuse the vial, but use a new syringe and needle for each patient"
+        },
+        {
+          "label": "C",
+          "text": "Reuse the vial, syringe, and needle for each patient, but do not allow the needle to touch an unsterile surface"
+        },
+        {
+          "label": "D",
+          "text": "Reuse the vial, syringe, and needle for each patient, but wipe the skin and needle with alcohol between injections"
+        },
+        {
+          "label": "E",
+          "text": "Use a new vial, syringe, and needle for each patient"
+        }
+      ],
+      "source": {
+        "src": "assets/source160.webp",
+        "alt": "Original question 160"
+      }
+    },
+    {
+      "id": 161,
+      "stem": "Patient Information\nAge: 78 years\nGender: M, self-identified\nRace/Ethnicity: Native American, self-identified\nSite of Care: hospital\n\nHistory\nReason for Admission/Chief Concern: day 4 of hospitalization following aortobifemoral bypass grafting\nHistory of Present Illness:\n• 10-year history of aortoiliac occlusive disease\n• received antibiotic therapy prior to aortobifemoral bypass grafting\n• received heparin and 2 units of packed red blood cells intraoperatively\n• uncomplicated postoperative course\n• scheduled for discharge tomorrow to rehabilitation facility\n• now reports 3-hour history of pain and discoloration in right great toe\nAdditional Past Medical History:\n• chronic obstructive pulmonary disease\n• type 2 diabetes mellitus\n• hypertension\n• gout\n• coronary artery disease\n• coronary artery bypass grafting 3 years ago\n• right hip fracture and replacement 2 years ago; developed postoperative deep venous thrombosis treated with heparin and 3 months of warfarin\nMedications:\n• aspirin\n• atorvastatin\n• metformin\n• lisinopril\n• albuterol inhaler prn for dyspnea\n• heparin\n• oxycodone\n• allopurinol\nAllergies:\n• no known drug allergies\nPsychosocial History:\n• smoked one pack of cigarettes daily for 60 years\n• does not drink alcoholic beverages or use other substances\n\nPhysical Examination\n\n• Appearance: alert; minimal distress\n• Skin: incisions clean, dry, and intact with staples; ecchymosis over trunk and all extremities\n• Pulmonary: clear to auscultation; expiratory wheezes\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Abdominal: nondistended; soft, nontender to palpation\n• Extremities: Doppler ultrasonography discloses strong signals in left posterior tibial artery and dorsalis pedis artery and weak signals in right posterior tibial artery and dorsalis pedis artery; bluish coloration of right great toe; toe is tender to palpation\n• Neurologic: fully oriented\n\nDiagnostic Studies\n\nQuestion: Which of the following is the most appropriate next step in pharmacotherapy?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 78 years\nGender: M, self-identified\nRace/Ethnicity: Native American, self-identified\nSite of Care: hospital"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Admission/Chief Concern: day 4 of hospitalization following aortobifemoral bypass grafting\nHistory of Present Illness:\n• 10-year history of aortoiliac occlusive disease\n• received antibiotic therapy prior to aortobifemoral bypass grafting\n• received heparin and 2 units of packed red blood cells intraoperatively\n• uncomplicated postoperative course\n• scheduled for discharge tomorrow to rehabilitation facility\n• now reports 3-hour history of pain and discoloration in right great toe\nAdditional Past Medical History:\n• chronic obstructive pulmonary disease\n• type 2 diabetes mellitus\n• hypertension\n• gout\n• coronary artery disease\n• coronary artery bypass grafting 3 years ago\n• right hip fracture and replacement 2 years ago; developed postoperative deep venous thrombosis treated with heparin and 3 months of warfarin\nMedications:\n• aspirin\n• atorvastatin\n• metformin\n• lisinopril\n• albuterol inhaler prn for dyspnea\n• heparin\n• oxycodone\n• allopurinol\nAllergies:\n• no known drug allergies\nPsychosocial History:\n• smoked one pack of cigarettes daily for 60 years\n• does not drink alcoholic beverages or use other substances"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "37.1°C\n(98.8°F)",
+              "64/min",
+              "16/min",
+              "138/86 mm Hg",
+              "98%\non 1L NC",
+              "174 cm\n(5 ft 9 in)",
+              "80 kg\n(176 lb)",
+              "26 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: alert; minimal distress\n• Skin: incisions clean, dry, and intact with staples; ecchymosis over trunk and all extremities\n• Pulmonary: clear to auscultation; expiratory wheezes\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Abdominal: nondistended; soft, nontender to palpation\n• Extremities: Doppler ultrasonography discloses strong signals in left posterior tibial artery and dorsalis pedis artery and weak signals in right posterior tibial artery and dorsalis pedis artery; bluish coloration of right great toe; toe is tender to palpation\n• Neurologic: fully oriented"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "139 mEq/L"
+            ],
+            [
+              "K⁺",
+              "4.2 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "100 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "24 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "15 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "1.2 mg/dL"
+            ],
+            [
+              "Glucose, nonfasting",
+              "192 mg/dL"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "36%"
+            ],
+            [
+              "Hemoglobin",
+              "12.2 g/dL"
+            ],
+            [
+              "WBC",
+              "7500/mm³"
+            ],
+            [
+              "Platelet count",
+              "35,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most appropriate next step in pharmacotherapy?"
+        }
+      ],
+      "choiceHeadings": [
+        "Discontinue",
+        "Initiate"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Heparin / Argatroban",
+          "cells": [
+            "Heparin",
+            "Argatroban"
+          ]
+        },
+        {
+          "label": "B",
+          "text": "Heparin / Enoxaparin",
+          "cells": [
+            "Heparin",
+            "Enoxaparin"
+          ]
+        },
+        {
+          "label": "C",
+          "text": "Heparin / Warfarin",
+          "cells": [
+            "Heparin",
+            "Warfarin"
+          ]
+        },
+        {
+          "label": "D",
+          "text": "Oxycodone / Allopurinol",
+          "cells": [
+            "Oxycodone",
+            "Allopurinol"
+          ]
+        },
+        {
+          "label": "E",
+          "text": "Oxycodone / Gabapentin",
+          "cells": [
+            "Oxycodone",
+            "Gabapentin"
+          ]
+        },
+        {
+          "label": "F",
+          "text": "Oxycodone / Morphine",
+          "cells": [
+            "Oxycodone",
+            "Morphine"
+          ]
+        }
+      ],
+      "source": {
+        "src": "assets/source161.webp",
+        "alt": "Original question 161"
+      }
+    },
+    {
+      "id": 162,
+      "stem": "A 9-month-old boy is brought to the physician for a well-child examination. His mother reports that he has had a slightly decreased appetite and activity level during the past month but has been otherwise well. His temperature is 37.5°C (99.5°F), pulse is 155/min, and blood pressure is 109/60 mm Hg. Examination shows a firm, irregular, nontender mass in the right side of the abdomen. An abdominal CT scan shows an 8-cm retroperitoneal mass displacing the right kidney inferiorly. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Neuroblastoma"
+        },
+        {
+          "label": "B",
+          "text": "Non-Hodgkin lymphoma"
+        },
+        {
+          "label": "C",
+          "text": "Pheochromocytoma"
+        },
+        {
+          "label": "D",
+          "text": "Rhabdomyosarcoma"
+        },
+        {
+          "label": "E",
+          "text": "Teratoma"
+        }
+      ],
+      "source": {
+        "src": "assets/source162.webp",
+        "alt": "Original question 162"
+      }
+    },
+    {
+      "id": 163,
+      "stem": "A 41-year-old man comes to the office for a follow-up examination. He has schizophrenia, and his symptoms have been well managed since he began taking haloperidol 2 years ago. Recently, auditory hallucinations have been mild; he hears \"an occasional whisper,\" but it does not cause distress. He \"self-medicated\" with cocaine in the past but has not used it during the past 2 years. He recently married. He plans to complete a masters program in computer science this year. Vital signs are within normal limits. Physical examination discloses no abnormalities. On mental status examination, he has a euthymic mood and congruent affect. Thoughts are linear and well organized. Which of the following studies is most appropriate to obtain periodically to monitor this patient's long-term care?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cognitive assessment"
+        },
+        {
+          "label": "B",
+          "text": "Complete blood count"
+        },
+        {
+          "label": "C",
+          "text": "Involuntary movement assessment"
+        },
+        {
+          "label": "D",
+          "text": "MRI of the brain"
+        },
+        {
+          "label": "E",
+          "text": "Serum TSH concentration"
+        },
+        {
+          "label": "F",
+          "text": "Urine toxicology screening"
+        }
+      ],
+      "source": {
+        "src": "assets/source163.webp",
+        "alt": "Original question 163"
+      }
+    },
+    {
+      "id": 164,
+      "stem": "A 3-year-old boy is brought to the physician because his mother is concerned about his short stature. He has reached all developmental milestones. She reports that the patient's 7-year-old brother was at the 40th percentile for height at this age. The older brother wears a hearing aid. On examination, the patient is at the 3rd percentile for height and weight. The remainder of the examination shows no abnormalities. Laboratory studies show:\n\nWhich of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 3-year-old boy is brought to the physician because his mother is concerned about his short stature. He has reached all developmental milestones. She reports that the patient's 7-year-old brother was at the 40th percentile for height at this age. The older brother wears a hearing aid. On examination, the patient is at the 3rd percentile for height and weight. The remainder of the examination shows no abnormalities. Laboratory studies show:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "138 mEq/L"
+            ],
+            [
+              "K⁺",
+              "2.8 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "112 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "16 mEq/L"
+            ],
+            [
+              "Ca²⁺",
+              "9.2 mg/dL"
+            ],
+            [
+              "Urea nitrogen",
+              "6 mg/dL"
+            ],
+            [
+              "Glucose",
+              "98 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "0.4 mg/dL"
+            ],
+            [
+              "Phosphorus",
+              "2.6 mg/dL"
+            ],
+            [
+              "Uric acid",
+              "6.1 mg/dL"
+            ],
+            [
+              "Urine",
+              ""
+            ],
+            [
+              "pH",
+              "7.2"
+            ],
+            [
+              "Specific gravity",
+              "1.012"
+            ],
+            [
+              "Protein",
+              "none"
+            ],
+            [
+              "Glucose",
+              "none"
+            ],
+            [
+              "RBC",
+              "0/hpf"
+            ],
+            [
+              "WBC",
+              "0/hpf/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is the most likely diagnosis?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alport syndrome"
+        },
+        {
+          "label": "B",
+          "text": "Gitelman syndrome"
+        },
+        {
+          "label": "C",
+          "text": "Juxtaglomerular cell hyperplasia"
+        },
+        {
+          "label": "D",
+          "text": "Liddle syndrome"
+        },
+        {
+          "label": "E",
+          "text": "Type I renal tubular acidosis"
+        }
+      ],
+      "source": {
+        "src": "assets/source164.webp",
+        "alt": "Original question 164"
+      }
+    },
+    {
+      "id": 165,
+      "stem": "A 32-year-old woman is admitted to the intensive care unit after she was involved in a motor vehicle collision. She was intubated and mechanically ventilated at the scene by emergency services personnel when they determined that she was not breathing. CT scan of the head shows a large subdural hematoma and two areas of intracerebral bleeding. The subdural hematoma is evacuated. On postoperative day 2, the patient remains comatose and ventilator dependent. Blood pressure is 110/60 mm Hg. There are no spontaneous respirations. The surgical site is clean and intact. On neurologic examination, the pupils are fixed at the midposition and not reactive to light; there are no corneal reflexes. Doll's eye (oculocephalic) reflex is absent. There is no gag reflex with suctioning. The patient does not respond to painful stimuli. The remainder of the examination discloses no abnormalities. Which of the following is the most appropriate next step when considering whether to withdraw life support from this patient?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Agreement by the hospital ethics committee that life support should be discontinued"
+        },
+        {
+          "label": "B",
+          "text": "Exclusion of medical conditions that may confound clinical assessment of brain death"
+        },
+        {
+          "label": "C",
+          "text": "Legal documentation of the patient's wish to not receive life support measures"
+        },
+        {
+          "label": "D",
+          "text": "Presence of a surrogate decision-maker who agrees with discontinuing life support"
+        }
+      ],
+      "source": {
+        "src": "assets/source165.webp",
+        "alt": "Original question 165"
+      }
+    },
+    {
+      "id": 166,
+      "stem": "A 2-month-old boy is brought to the emergency department by his parents 30 minutes after he stopped breathing and turned blue while the parents were laying him down for a nap. They say he resumed breathing after 25 seconds when they rubbed his chest. He has a 1-day history of cough, nasal congestion, and decreased feeding and activity. He has not had fever. He has no history of serious illness and receives no medications. Vaccinations are up-to-date. Temperature is 37.9°C (100.3°F), pulse is 140/min, respirations are 65/min, and blood pressure is 100/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 90%. Examination shows nasal congestion and rhinorrhea. Diffuse wheezes are heard bilaterally, and there are subcostal retractions. The remainder of the examination discloses no abnormalities. Chest x-ray is shown. Which of the following is most likely to confirm the etiology of this patient's episode?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 2-month-old boy is brought to the emergency department by his parents 30 minutes after he stopped breathing and turned blue while the parents were laying him down for a nap. They say he resumed breathing after 25 seconds when they rubbed his chest. He has a 1-day history of cough, nasal congestion, and decreased feeding and activity. He has not had fever. He has no history of serious illness and receives no medications. Vaccinations are up-to-date. Temperature is 37.9°C (100.3°F), pulse is 140/min, respirations are 65/min, and blood pressure is 100/70 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 90%. Examination shows nasal congestion and rhinorrhea. Diffuse wheezes are heard bilaterally, and there are subcostal retractions. The remainder of the examination discloses no abnormalities. Chest x-ray is shown. Which of the following is most likely to confirm the etiology of this patient's episode?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure166.webp",
+          "alt": "Exhibit for question 166"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure166.webp",
+          "alt": "Exhibit for question 166"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Complete blood count with differential and blood culture"
+        },
+        {
+          "label": "B",
+          "text": "ECG"
+        },
+        {
+          "label": "C",
+          "text": "EEG"
+        },
+        {
+          "label": "D",
+          "text": "Esophageal pH probe study"
+        },
+        {
+          "label": "E",
+          "text": "Nasopharyngeal polymerase chain reaction test"
+        },
+        {
+          "label": "F",
+          "text": "Stool culture for Clostridium botulinum"
+        }
+      ],
+      "source": {
+        "src": "assets/source166.webp",
+        "alt": "Original question 166"
+      }
+    },
+    {
+      "id": 167,
+      "stem": "A 46-year-old woman comes to the clinic because of a 6-month history of poor sleep and night sweats. Previously her sleep pattern was normal. She falls asleep easily but frequently wakes perspiring and feeling overheated. The night sweats typically occur several times nightly, and happen most frequently after drinking two glasses of red wine before bed, which she does 3 to 4 nights weekly. The patient reports no changes in appetite or mood. She has no history of serious illness, and her only medication is a multivitamin. Menses occur at regular 30- to 32-day intervals. She does not smoke cigarettes or use any other substances. She is sexually active with one female partner and has no pain with intercourse. The patient drinks three cups of coffee daily and exercises for 30 minutes daily. She is 162 cm (5 ft 4 in) tall and weighs 61 kg (134 lb); BMI is 23 kg/m². Vital signs are within normal limits. She appears fatigued. Physical examination discloses no abnormalities. Results of complete blood count and serum TSH concentration are within the reference ranges. Which of the following is the most appropriate next step in management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hormone therapy"
+        },
+        {
+          "label": "B",
+          "text": "Lifestyle counseling"
+        },
+        {
+          "label": "C",
+          "text": "Pelvic ultrasonography"
+        },
+        {
+          "label": "D",
+          "text": "Serotonin norepinephrine reuptake inhibitor therapy"
+        },
+        {
+          "label": "E",
+          "text": "Serum follicle-stimulating hormone concentration"
+        }
+      ],
+      "source": {
+        "src": "assets/source167.webp",
+        "alt": "Original question 167"
+      }
+    },
+    {
+      "id": 168,
+      "stem": "Patient Information\nAge: 6 years\nSex Assigned at Birth: F\nRace/Ethnicity: unspecified\nSite of Care: clinic\n\nHistory\nReason for Visit/Chief Concern: \"My daughter has had trouble hearing for the past 24 hours.\"\nHistory of Present Illness:\n• decreased hearing in left ear\n• slight itching and pain \"inside the ear hole\"\n• pain rated as 3/10\n• no drainage noted\n• has not inserted anything into the ear\nPast Medical History:\n• mild, intermittent asthma\n• no history of ear infections\nMedications:\n• albuterol prn for wheezing\nVaccinations:\n• up-to-date\nAllergies:\n• no known drug allergies\nFamily History:\n• mother and father: alive with no chronic conditions or hearing difficulties\n\nPhysical Examination\n\n• Appearance: alert, cooperative\n• Skin: no rash\n• HEENT: moist mucous membranes; left ear has white discharge in the canal with an erythematous tympanic membrane and canal; left tympanic membrane mobile with insufflation, no fluid level; pain on traction of pinna; no mastoid tenderness; right ear shows no abnormalities\n• Neck: supple; no cervical lymphadenopathy\n\nQuestion: Which of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 6 years\nSex Assigned at Birth: F\nRace/Ethnicity: unspecified\nSite of Care: clinic"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"My daughter has had trouble hearing for the past 24 hours.\"\nHistory of Present Illness:\n• decreased hearing in left ear\n• slight itching and pain \"inside the ear hole\"\n• pain rated as 3/10\n• no drainage noted\n• has not inserted anything into the ear\nPast Medical History:\n• mild, intermittent asthma\n• no history of ear infections\nMedications:\n• albuterol prn for wheezing\nVaccinations:\n• up-to-date\nAllergies:\n• no known drug allergies\nFamily History:\n• mother and father: alive with no chronic conditions or hearing difficulties"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "37.0°C\n(98.6°F)",
+              "88/min",
+              "22/min",
+              "92/56 mm Hg",
+              "100%\non RA",
+              "115 cm\n(3 ft 9 in)\n50th %ile",
+              "20 kg\n(44 lb)\n50th %ile",
+              "15 kg/m²\n47th %ile"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: alert, cooperative\n• Skin: no rash\n• HEENT: moist mucous membranes; left ear has white discharge in the canal with an erythematous tympanic membrane and canal; left tympanic membrane mobile with insufflation, no fluid level; pain on traction of pinna; no mastoid tenderness; right ear shows no abnormalities\n• Neck: supple; no cervical lymphadenopathy"
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most likely diagnosis?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute otitis media"
+        },
+        {
+          "label": "B",
+          "text": "Chronic suppurative otitis media"
+        },
+        {
+          "label": "C",
+          "text": "Mastoiditis"
+        },
+        {
+          "label": "D",
+          "text": "Otitis externa"
+        },
+        {
+          "label": "E",
+          "text": "Otomycosis"
+        }
+      ],
+      "source": {
+        "src": "assets/source168.webp",
+        "alt": "Original question 168"
+      }
+    },
+    {
+      "id": 169,
+      "stem": "A 76-year-old man comes to the emergency department because of a 1-day history of severe right-sided facial pain and swelling, fever, and difficulty swallowing. Two weeks ago, he underwent uncomplicated laparoscopic cholecystectomy. He has hypertension treated with hydrochlorothiazide. He does not smoke cigarettes or use illicit drugs. He drinks two glasses of wine daily. He has been in a monogamous relationship with his male partner for 40 years. The patient's temperature is 39.3°C (102.7°F), pulse is 92/min, respirations are 20/min, and blood pressure is 110/54 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 99%. Examination shows erythema and severe tenderness to palpation of the right pre- and postauricular areas extending to the mandible. Purulent material is expressed from the parotid duct. The lymph nodes in the submandibular region are small and tender to palpation. The abdominal incision is clean and dry. The remainder of the examination shows no abnormalities. Which of the following is the most likely causal agent?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "HIV"
+        },
+        {
+          "label": "B",
+          "text": "Klebsiella pneumoniae"
+        },
+        {
+          "label": "C",
+          "text": "Neisseria gonorrhoeae"
+        },
+        {
+          "label": "D",
+          "text": "Paramyxovirus"
+        },
+        {
+          "label": "E",
+          "text": "Staphylococcus aureus"
+        }
+      ],
+      "source": {
+        "src": "assets/source169.webp",
+        "alt": "Original question 169"
+      }
+    },
+    {
+      "id": 170,
+      "stem": "A 6-year-old girl is brought to the office because of a 2-week history of diffuse aches in her arms, legs, and back and decreased energy. She has not had changes in appetite during this period. She has no history of serious illness. She is at the 10th percentile for height and weight. Vital signs are within normal limits. The patient appears pale but is not in acute distress. Examination shows no rash or petechiae. Shotty lymph nodes are palpated over the cervical and axillary areas. Cardiopulmonary examination shows no abnormalities. The abdomen is soft; there is no organomegaly. There is diffuse, nonspecific tenderness to palpation over the bones of the upper and lower extremities and back. Examination of the joints shows no swelling, erythema, or warmth. Hemoglobin concentration is 9.4 g/dL (N=11.5–14.5), leukocyte count is 5600/mm³, and platelet count is 106,000/mm³. X-rays of the long bones show osteolytic lesions. Blood smear is shown. Which of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 6-year-old girl is brought to the office because of a 2-week history of diffuse aches in her arms, legs, and back and decreased energy. She has not had changes in appetite during this period. She has no history of serious illness. She is at the 10th percentile for height and weight. Vital signs are within normal limits. The patient appears pale but is not in acute distress. Examination shows no rash or petechiae. Shotty lymph nodes are palpated over the cervical and axillary areas. Cardiopulmonary examination shows no abnormalities. The abdomen is soft; there is no organomegaly. There is diffuse, nonspecific tenderness to palpation over the bones of the upper and lower extremities and back. Examination of the joints shows no swelling, erythema, or warmth. Hemoglobin concentration is 9.4 g/dL (N=11.5–14.5), leukocyte count is 5600/mm³, and platelet count is 106,000/mm³. X-rays of the long bones show osteolytic lesions. Blood smear is shown. Which of the following is the most likely diagnosis?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure170.webp",
+          "alt": "Exhibit for question 170"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure170.webp",
+          "alt": "Exhibit for question 170"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute lymphoblastic leukemia"
+        },
+        {
+          "label": "B",
+          "text": "Aplastic anemia"
+        },
+        {
+          "label": "C",
+          "text": "Gaucher disease"
+        },
+        {
+          "label": "D",
+          "text": "Lead poisoning"
+        },
+        {
+          "label": "E",
+          "text": "Physiologic anemia"
+        }
+      ],
+      "source": {
+        "src": "assets/source170.webp",
+        "alt": "Original question 170"
+      }
+    },
+    {
+      "id": 171,
+      "stem": "Patient Information\nAge: 70 years\nGender: M, self-identified\nRace/Ethnicity: unspecified\nSite of Care: office\n\nHistory\nReason for Visit/Chief Concern: \"I have dizzy spells\"\nHistory of Present Illness:\n• 3-month history of progressively frequent episodes of dizziness\n• episodes occur when patient gets out of bed in the morning and when he stands up quickly from seated position\n• episodes last from approximately 30 seconds to between 2 and 5 minutes\n• dizziness subsides with sitting or resting\n• no fever, chills, or chest pain\n• no syncope\n• has been adherent to current medication regimen\nPast Medical History:\n• type 2 diabetes mellitus; home blood glucose monitoring once daily shows glucose concentrations ranging from 180 to 200 mg/dL\n• hypertension\n• major depressive disorder\nMedications:\n• glipizide\n• metformin\n• hydrochlorothiazide\n• sertraline\nAllergies:\n• ACE inhibitors (cough)\nPsychosocial History:\n• drinks two alcoholic beverages two to three times weekly\n• does not smoke cigarettes\n\nPhysical Examination\n\n• Appearance: well; no acute distress\n• Skin: no rashes or lesions\n• HEENT: PERRL; ocular movements full; moist oral mucosa\n• Pulmonary: clear to auscultation; symmetric chest expansion\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Abdominal: soft; nondistended; nontender to palpation\n• Extremities: no edema\n• Neurologic: decreased sensation to pinprick in stocking distribution over feet\n\nDiagnostic Studies\n\nQuestion: Which of the following is the most likely underlying cause of this patient's condition?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 70 years\nGender: M, self-identified\nRace/Ethnicity: unspecified\nSite of Care: office"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: \"I have dizzy spells\"\nHistory of Present Illness:\n• 3-month history of progressively frequent episodes of dizziness\n• episodes occur when patient gets out of bed in the morning and when he stands up quickly from seated position\n• episodes last from approximately 30 seconds to between 2 and 5 minutes\n• dizziness subsides with sitting or resting\n• no fever, chills, or chest pain\n• no syncope\n• has been adherent to current medication regimen\nPast Medical History:\n• type 2 diabetes mellitus; home blood glucose monitoring once daily shows glucose concentrations ranging from 180 to 200 mg/dL\n• hypertension\n• major depressive disorder\nMedications:\n• glipizide\n• metformin\n• hydrochlorothiazide\n• sertraline\nAllergies:\n• ACE inhibitors (cough)\nPsychosocial History:\n• drinks two alcoholic beverages two to three times weekly\n• does not smoke cigarettes"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "37.0°C\n(98.6°F)",
+              "75/min supine\n80/min standing",
+              "14/min",
+              "135/84 mm Hg supine\n105/65 mm Hg standing",
+              "97%\non RA",
+              "180 cm\n(5 ft 11 in)",
+              "85 kg\n(187 lb)",
+              "26 kg/m²"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: well; no acute distress\n• Skin: no rashes or lesions\n• HEENT: PERRL; ocular movements full; moist oral mucosa\n• Pulmonary: clear to auscultation; symmetric chest expansion\n• Cardiac: regular rhythm; no murmurs, rubs, or gallops\n• Abdominal: soft; nondistended; nontender to palpation\n• Extremities: no edema\n• Neurologic: decreased sensation to pinprick in stocking distribution over feet"
+        },
+        {
+          "type": "text",
+          "text": "Diagnostic Studies"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "140 mEq/L"
+            ],
+            [
+              "K⁺",
+              "4.0 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "100 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "24 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "14 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "0.8 mg/dL"
+            ],
+            [
+              "Glucose, nonfasting",
+              "180 mg/dL"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "42%"
+            ],
+            [
+              "Hemoglobin",
+              "14.0 g/dL"
+            ],
+            [
+              "WBC",
+              "6000/mm³"
+            ],
+            [
+              "Neutrophils, segmented",
+              "62%"
+            ],
+            [
+              "Neutrophils, bands",
+              "3%"
+            ],
+            [
+              "Lymphocytes",
+              "33%"
+            ],
+            [
+              "Monocytes",
+              "2%"
+            ],
+            [
+              "Platelet count",
+              "250,000/mm³"
+            ],
+            [
+              "Hemoglobin A₁c",
+              "9.0%"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most likely underlying cause of this patient's condition?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adrenal insufficiency"
+        },
+        {
+          "label": "B",
+          "text": "Adverse effect of medication"
+        },
+        {
+          "label": "C",
+          "text": "Cardiac conduction abnormality"
+        },
+        {
+          "label": "D",
+          "text": "Decline in autonomic system regulation"
+        },
+        {
+          "label": "E",
+          "text": "Decrease in baroreceptor sensitivity"
+        },
+        {
+          "label": "F",
+          "text": "Dehydration"
+        }
+      ],
+      "source": {
+        "src": "assets/source171.webp",
+        "alt": "Original question 171"
+      }
+    },
+    {
+      "id": 172,
+      "stem": "A prospective study is conducted to assess the effectiveness of tamoxifen as an adjuvant therapy for premenopausal patients with stage I breast cancer who have undergone lumpectomy. A total of 1000 patients from hospitals around the USA are enrolled. The results of this study are compared with those of a previous study of 400 patients with stage I breast cancer treated with lumpectomy who did not receive tamoxifen. Results of the current study show reduced local recurrence of breast cancer in patients treated with tamoxifen. Which of the following raises the most concern about this study?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adjuvant therapy (tamoxifen) is not used in controlled trials"
+        },
+        {
+          "label": "B",
+          "text": "Lumpectomy is a poor choice for surgical control"
+        },
+        {
+          "label": "C",
+          "text": "The comparison is with noncontemporaneous controls"
+        },
+        {
+          "label": "D",
+          "text": "The size of the control group is inadequate"
+        },
+        {
+          "label": "E",
+          "text": "The size of the study group provides inadequate power"
+        }
+      ],
+      "source": {
+        "src": "assets/source172.webp",
+        "alt": "Original question 172"
+      }
+    },
+    {
+      "id": 173,
+      "stem": "A 59-year-old man is brought to the emergency department 40 minutes after the sudden onset of left-sided weakness. The weakness has not changed in severity during this time. He has a 5-year history of hypertension and a 10-year history of hypercholesterolemia. His medications are lisinopril and atorvastatin. Pulse is 82/min and irregular, respirations are 12/min, and blood pressure is 142/84 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 96%. On examination, a grade 2/6, right carotid bruit is heard. There is severe weakness of the lower left side of the face. Muscle strength is 3/5 in the left upper extremity and 3/5 in the proximal aspect of the left lower extremity. Muscle tone is decreased and deep tendon reflexes are 1+ in the left upper extremity. Sensation to light touch is severely decreased over the left side of the face, left upper extremity, and left side of the trunk. Proprioception is absent in the left upper extremity. Finger-stick blood glucose concentration is 138 mg/dL. ECG is shown. CT scan of the head without contrast shows no abnormalities. Which of the following is the most appropriate next step in management of this patient's weakness?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 59-year-old man is brought to the emergency department 40 minutes after the sudden onset of left-sided weakness. The weakness has not changed in severity during this time. He has a 5-year history of hypertension and a 10-year history of hypercholesterolemia. His medications are lisinopril and atorvastatin. Pulse is 82/min and irregular, respirations are 12/min, and blood pressure is 142/84 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 96%. On examination, a grade 2/6, right carotid bruit is heard. There is severe weakness of the lower left side of the face. Muscle strength is 3/5 in the left upper extremity and 3/5 in the proximal aspect of the left lower extremity. Muscle tone is decreased and deep tendon reflexes are 1+ in the left upper extremity. Sensation to light touch is severely decreased over the left side of the face, left upper extremity, and left side of the trunk. Proprioception is absent in the left upper extremity. Finger-stick blood glucose concentration is 138 mg/dL. ECG is shown. CT scan of the head without contrast shows no abnormalities. Which of the following is the most appropriate next step in management of this patient's weakness?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure173.webp",
+          "alt": "Exhibit for question 173"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure173.webp",
+          "alt": "Exhibit for question 173"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cardioversion"
+        },
+        {
+          "label": "B",
+          "text": "Carotid ultrasonography"
+        },
+        {
+          "label": "C",
+          "text": "Echocardiography"
+        },
+        {
+          "label": "D",
+          "text": "Intravenous thrombolysis"
+        },
+        {
+          "label": "E",
+          "text": "MRI of the brain"
+        },
+        {
+          "label": "F",
+          "text": "Oral aspirin therapy"
+        },
+        {
+          "label": "G",
+          "text": "Oral apixaban therapy"
+        },
+        {
+          "label": "H",
+          "text": "Observation only"
+        }
+      ],
+      "source": {
+        "src": "assets/source173.webp",
+        "alt": "Original question 173"
+      }
+    },
+    {
+      "id": 174,
+      "stem": "A 21-year-old woman, gravida 2, para 2, comes to the office because of moderate pain, redness, and swelling of her left nipple while breast-feeding. She delivered a healthy male newborn 2 weeks ago. Application of hot compresses and ibuprofen have not provided relief. She has no history of serious illness. Her only other medication is a prenatal vitamin. Temperature is 37.3°C (99.1°F), pulse is 72/min, respirations are 12/min, and blood pressure is 95/55 mm Hg. Examination of the left breast shows an area of tenderness, induration, and erythema around the nipple; there is no nipple retraction or underlying fluctuance. Which of the following is the most appropriate next step in diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Breast biopsy"
+        },
+        {
+          "label": "B",
+          "text": "Breast milk culture"
+        },
+        {
+          "label": "C",
+          "text": "Mammography"
+        },
+        {
+          "label": "D",
+          "text": "Measurement of breast milk immunoglobulin concentration"
+        },
+        {
+          "label": "E",
+          "text": "Measurement of serum immunoglobulin concentrations"
+        },
+        {
+          "label": "F",
+          "text": "No further diagnostic studies are indicated"
+        }
+      ],
+      "source": {
+        "src": "assets/source174.webp",
+        "alt": "Original question 174"
+      }
+    },
+    {
+      "id": 175,
+      "stem": "A clinician would like to evaluate the efficacy of a new asthma medication for preventing asthma exacerbations requiring hospitalization among adult patients. Two hundred patients, aged 18 to 65 years with asthma diagnosed via spirometry, are enrolled from general internal medicine clinics. The patients are randomized to receive either the new medication plus standard therapy or placebo plus standard therapy. Patients are observed for 2 years and undergo spirometry every 6 months. At the end of the study, FEV, increased by 14% from baseline in patients who received the new medication and decreased by 2% from baseline in patients who received placebo (P=.01). The clinician concludes that the new medication decreases the risk for hospitalization in adults with asthma. Which of the following most limits confidence in the clinician's conclusion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Age of study patients"
+        },
+        {
+          "label": "B",
+          "text": "Confounding"
+        },
+        {
+          "label": "C",
+          "text": "Selection bias"
+        },
+        {
+          "label": "D",
+          "text": "Small sample size"
+        },
+        {
+          "label": "E",
+          "text": "Use of a surrogate outcome measure"
+        }
+      ],
+      "source": {
+        "src": "assets/source175.webp",
+        "alt": "Original question 175"
+      }
+    },
+    {
+      "id": 176,
+      "stem": "A 5-month-old girl is brought to the office by her parents to establish care. Her parents are concerned that she seems less active than their friend's infant of the same age. The parents say she does not try to roll over and seems content just lying down for long periods of time. They report that she is interactive, smiles and coos, and is a \"very happy baby.\" The infant was born at 38 weeks' gestation to a 28-year-old primigravid woman via uncomplicated spontaneous vaginal delivery at home. Her parents declined routine perinatal medical care. Medical history is unremarkable and she receives no medications. The infant is breast-feeding well and the parents have started introducing solid foods to her diet. She sleeps through the night and takes two naps daily. Family history is unremarkable. She is 65.5 cm (25.8 in; 75th percentile) long and weighs 7.4 kg (16.3 lb; 75th percentile); head circumference is 42.4 cm (16.7 in; 75th percentile). Vital signs are within normal limits. The infant is smiling and interactive. Physical examination shows a tremor of the tongue. When held upright, she seems to slip through the physician's hands and when held in a prone position, she does not hold her head up. She holds a plastic toy but does not bring it to her mouth. The remainder of the physical examination discloses no abnormalities. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Botulism"
+        },
+        {
+          "label": "B",
+          "text": "Cerebral infarction"
+        },
+        {
+          "label": "C",
+          "text": "Cerebral palsy"
+        },
+        {
+          "label": "D",
+          "text": "Duchenne muscular dystrophy"
+        },
+        {
+          "label": "E",
+          "text": "Spinal muscular atrophy"
+        }
+      ],
+      "source": {
+        "src": "assets/source176.webp",
+        "alt": "Original question 176"
+      }
+    },
+    {
+      "id": 177,
+      "stem": "A previously healthy 50-year-old man comes to the physician because of a 2-month history of abdominal pain that is more severe after eating. His uncle died of gastric cancer at the age of 40 years. His vital signs are within normal limits. Physical examination shows epigastric tenderness. Laboratory studies show a hemoglobin concentration of 11 g/dL, hematocrit of 33%, and mean corpuscular volume of 70 um3. Test of the stool for occult blood is positive. An upper endoscopy shows a gastric ulcer. An ulcer biopsy specimen is positive for urease. In addition to amoxicillin and omeprazole, which of the following is the most appropriate pharmacotherapy?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aspirin"
+        },
+        {
+          "label": "B",
+          "text": "Clarithromycin"
+        },
+        {
+          "label": "C",
+          "text": "Clindamycin"
+        },
+        {
+          "label": "D",
+          "text": "Doxycycline"
+        },
+        {
+          "label": "E",
+          "text": "Famotidine"
+        }
+      ],
+      "source": {
+        "src": "assets/source177.webp",
+        "alt": "Original question 177"
+      }
+    },
+    {
+      "id": 178,
+      "stem": "A 3-month-old boy is brought to the clinic by his parents because of a 1-week history of rash. His mother initially noticed the rash on his face, but it has now spread to both arms. He has not had fever, vomiting, or diarrhea. Medical history is unremarkable and he receives no medications. He was born at 37 weeks' gestation to a 23-year-old woman, gravida 2, para 1, via uncomplicated repeat caesarean delivery. At birth he was 49.5 cm (19.5 in; 40th percentile) long and weighed 3200 g (7 lb 1 oz; 35th percentile); head circumference was 34.3 cm (13.5 in; 40th percentile). Vaccinations are up-to-date. He has no known drug allergies. He lives at home with his parents and 3-year-old sister. Today he is 60.4 cm (23.8 in; 30th percentile) long and weighs 5.7 kg (12.5 lb; 40th percentile); head circumference is 40.6 cm (16 in; 45th percentile). Rectal temperature is 37.5°C (99.5°F), pulse is 140/min, respirations are 24/min, and blood pressure is 85/50 mm Hg. Skin examination shows erythematous papules and vesicles with some scaling on the face and the extensor surfaces of both upper extremities. There are petechiae on the trunk and all four extremities and two small bruises on the lower extremities. The remainder of the physical examination discloses no abnormalities. Results of laboratory studies are shown:\n\nWhich of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 3-month-old boy is brought to the clinic by his parents because of a 1-week history of rash. His mother initially noticed the rash on his face, but it has now spread to both arms. He has not had fever, vomiting, or diarrhea. Medical history is unremarkable and he receives no medications. He was born at 37 weeks' gestation to a 23-year-old woman, gravida 2, para 1, via uncomplicated repeat caesarean delivery. At birth he was 49.5 cm (19.5 in; 40th percentile) long and weighed 3200 g (7 lb 1 oz; 35th percentile); head circumference was 34.3 cm (13.5 in; 40th percentile). Vaccinations are up-to-date. He has no known drug allergies. He lives at home with his parents and 3-year-old sister. Today he is 60.4 cm (23.8 in; 30th percentile) long and weighs 5.7 kg (12.5 lb; 40th percentile); head circumference is 40.6 cm (16 in; 45th percentile). Rectal temperature is 37.5°C (99.5°F), pulse is 140/min, respirations are 24/min, and blood pressure is 85/50 mm Hg. Skin examination shows erythematous papules and vesicles with some scaling on the face and the extensor surfaces of both upper extremities. There are petechiae on the trunk and all four extremities and two small bruises on the lower extremities. The remainder of the physical examination discloses no abnormalities. Results of laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "37% (N=32%–42%)"
+            ],
+            [
+              "Hemoglobin",
+              "13.1 g/dL (N=10.5–14)"
+            ],
+            [
+              "WBC",
+              "7200/mm³ (N=6000–14,000)"
+            ],
+            [
+              "Neutrophils, segmented",
+              "59%"
+            ],
+            [
+              "Lymphocytes",
+              "32%"
+            ],
+            [
+              "Monocytes",
+              "7%"
+            ],
+            [
+              "Eosinophils",
+              "2%"
+            ],
+            [
+              "Platelet count",
+              "30,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is the most likely diagnosis?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ataxia-telangiectasia"
+        },
+        {
+          "label": "B",
+          "text": "Immune thrombocytopenic purpura"
+        },
+        {
+          "label": "C",
+          "text": "Severe combined immunodeficiency"
+        },
+        {
+          "label": "D",
+          "text": "Thymic aplasia (DiGeorge syndrome)"
+        },
+        {
+          "label": "E",
+          "text": "Wiskott-Aldrich syndrome"
+        }
+      ],
+      "source": {
+        "src": "assets/source178.webp",
+        "alt": "Original question 178"
+      }
+    },
+    {
+      "id": 179,
+      "stem": "A 62-year-old man comes to the office because of a 2-week history of intermittent temperatures to 37.9°C (100.2°F) and fatigue. He otherwise feels well. Medical history is remarkable for hypertension, hyperlipidemia, and benign prostatic hyperplasia. Medications are lisinopril, atorvastatin, and 81-mg aspirin. He does not smoke cigarettes, drink alcohol, or use other substances. Temperature is 37.6°C (99.7°F), pulse is 62/min, respirations are 14/min, and blood pressure is 130/80 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Lungs are clear to auscultation. Cardiac examination discloses a grade 2/6, systolic, crescendo-decrescendo murmur that is heard best at the upper right sternal border and radiates to the neck; a grade 2/6 holosystolic murmur is heard best at the apex and radiates to the axilla. The remainder of the examination shows no abnormalities. Results of laboratory studies are shown:\n\nTwo blood cultures grow Streptococcus bovis. Transthoracic echocardiography shows a mobile vegetation on the mitral valve. In addition to beginning antibiotic therapy, which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 62-year-old man comes to the office because of a 2-week history of intermittent temperatures to 37.9°C (100.2°F) and fatigue. He otherwise feels well. Medical history is remarkable for hypertension, hyperlipidemia, and benign prostatic hyperplasia. Medications are lisinopril, atorvastatin, and 81-mg aspirin. He does not smoke cigarettes, drink alcohol, or use other substances. Temperature is 37.6°C (99.7°F), pulse is 62/min, respirations are 14/min, and blood pressure is 130/80 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Lungs are clear to auscultation. Cardiac examination discloses a grade 2/6, systolic, crescendo-decrescendo murmur that is heard best at the upper right sternal border and radiates to the neck; a grade 2/6 holosystolic murmur is heard best at the apex and radiates to the axilla. The remainder of the examination shows no abnormalities. Results of laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Hemoglobin",
+              "11.2 g/dL"
+            ],
+            [
+              "Hematocrit",
+              "34%"
+            ],
+            [
+              "Leukocyte count",
+              "7000/mm³"
+            ],
+            [
+              "Platelet count",
+              "300,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Two blood cultures grow Streptococcus bovis. Transthoracic echocardiography shows a mobile vegetation on the mitral valve. In addition to beginning antibiotic therapy, which of the following is the most appropriate next step in management?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aortic valve replacement"
+        },
+        {
+          "label": "B",
+          "text": "Colonoscopy"
+        },
+        {
+          "label": "C",
+          "text": "Heparin therapy"
+        },
+        {
+          "label": "D",
+          "text": "Mitral valve replacement"
+        },
+        {
+          "label": "E",
+          "text": "Prostate biopsy"
+        }
+      ],
+      "source": {
+        "src": "assets/source179.webp",
+        "alt": "Original question 179"
+      }
+    },
+    {
+      "id": 180,
+      "stem": "A 33-year-old woman returns to the office for follow-up of chronic malnutrition secondary to Crohn disease. At her last visit 6 months ago, she reported diarrhea and weight loss of 5 pounds. Loperamide was recommended at that time. Today, she reports continued diarrhea after meals and fatigue. Surgical history is remarkable for ileocecectomy 10 years ago for management of Crohn disease and exploratory laparotomy 10 months ago for management of a small bowel obstruction. During the most recent procedure, the patient underwent extensive lysis of adhesions and resection of 10 cm of her small bowel. During the past 2 weeks, she has developed green drainage from her midline incision that is worse after meals. Additional medications are infliximab and prednisone. She is 160 cm (5 ft 3 in) tall and weighs 47.5 kg (105 lb); BMI is 19 kg/m². Temperature is 37.3°C (99.2°F), pulse is 101/min, respirations are 18/min, and blood pressure is 102/76 mm Hg. Abdominal examination shows a midline incision with a 0.5-cm area at the lower aspect that is open. A bandage that was removed from the open area prior to examination is stained with bilious drainage. Which of the following factors in this patient's history is the strongest indication for total parenteral nutrition?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "BMI"
+        },
+        {
+          "label": "B",
+          "text": "Chronic diarrhea"
+        },
+        {
+          "label": "C",
+          "text": "Enterocutaneous fistula"
+        },
+        {
+          "label": "D",
+          "text": "Short bowel syndrome"
+        },
+        {
+          "label": "E",
+          "text": "Small bowel obstruction"
+        }
+      ],
+      "source": {
+        "src": "assets/source180.webp",
+        "alt": "Original question 180"
       }
     },
     {
       "id": 181,
-      "section": 4,
-      "number": 31,
-      "stem": "A 28-year-old woman comes to the physician because of a 1-month history of pelvic pain that has become increasingly severe during the past week. Her menstrual flow has been unusually heavy during her last three menstrual periods. Menses have occurred at 24-to 28-day intervals since menarche at the age of 12 years. Physical examination shows a palpable mass in the left adnexa. Serum studies show an increased CA 125 concentration. Vaginal ultrasonography shows an 8-cm mass in the left ovary. During surgical removal of the ovary, which of the following structures passing inferior to the ovary must be protected?",
+      "stem": "A 6-year-old boy is brought to the office by his adoptive parents because of an 18-month history of disruptive behaviors. The patient had been placed with his current family 18 months ago and was adopted 6 months ago. The patient was removed from the care of his biological parents because of neglect with subsequent termination of parental rights. Since placement with his current adoptive parents, the patient has often appeared irritable and sad every day. His parents say he often screams, rarely smiles, and pushes them away when they attempt to comfort him. They say, \"We were hoping that he would change his behavior after the adoption, but that has not happened.\" He sometimes is able to interact appropriately with his parents and peers but often withdraws into himself. Medical history is unremarkable and he receives no medications. The patient is at the 25th percentile for height and 15th percentile for weight; BMI is at the 17th percentile. Vital signs are within normal limits. During the examination, the patient sits alone in the corner, stares at the physician with a blank expression, has limited spontaneous movements, and refuses to answer questions. Physical examination discloses no abnormalities. Which of the following is the most likely diagnosis?",
       "choices": [
         {
           "label": "A",
-          "text": "External iliac artery"
+          "text": "Adjustment disorder"
         },
         {
           "label": "B",
-          "text": "Internal iliac artery"
+          "text": "Autism spectrum disorder"
         },
         {
           "label": "C",
-          "text": "Ovarian ligament"
+          "text": "Disinhibited social engagement disorder"
         },
         {
           "label": "D",
-          "text": "Round ligament of the uterus"
+          "text": "Disruptive mood dysregulation disorder"
         },
         {
           "label": "E",
-          "text": "Ureter"
+          "text": "Reactive attachment disorder"
         }
       ],
       "source": {
-        "src": "assets/source181.png",
-        "alt": "Source question, section 4, item 31"
+        "src": "assets/source181.webp",
+        "alt": "Original question 181"
       }
     },
     {
       "id": 182,
-      "section": 4,
-      "number": 32,
-      "stem": "A 15-year-old boy is brought to the physician for an examination prior to participating on a sports team. He is 191 cm (6 ft 3 in) tall and weighs 75 kg (165 lb); BMI is 21 kg/m². His pulse is 85/min and bounding, and blood pressure is 110/40 mm Hg. Ophthalmologic examination shows the dislocation of the right lens. Cardiac examination shows a pectus excavatum. A grade 3/6, decrescendo diastolic murmur is heard at the aortic area. Chest x-rays show a wide mediastinum. This patient most likely has a genetic defect in the production of which of the following?",
+      "stem": "A 42-year-old woman, gravida 3, para 2, at 10 weeks' gestation comes to the office for her first prenatal visit. Previous pregnancies were uncomplicated and ended in uncomplicated spontaneous vaginal deliveries at term. She has no history of serious illness, and her only medication is a prenatal vitamin. Vital signs are within normal limits. Examination shows a uterus consistent in size with a 10-week gestation. The patient says she is worried about the risk for fetal genetic abnormalities because of her advanced age. She wishes to pursue as soon as possible a genetic screening test that would have a high likelihood of detecting Down syndrome. Which of the following is the most appropriate screening test for this patient?",
       "choices": [
         {
           "label": "A",
-          "text": "Collagen, type II"
+          "text": "Amniocentesis"
         },
         {
           "label": "B",
-          "text": "Elastin"
+          "text": "Cell-free fetal DNA screening"
         },
         {
           "label": "C",
-          "text": "Fibrillin"
+          "text": "Fetal nuchal translucency screening"
         },
         {
           "label": "D",
-          "text": "Hyaluronate"
+          "text": "Integrated screening"
         },
         {
           "label": "E",
-          "text": "Proteoglycan"
+          "text": "Quadruple screening"
         }
       ],
       "source": {
-        "src": "assets/source182.png",
-        "alt": "Source question, section 4, item 32"
+        "src": "assets/source182.webp",
+        "alt": "Original question 182"
       }
     },
     {
       "id": 183,
-      "section": 4,
-      "number": 33,
-      "stem": "A 68-year-old woman comes to the physician because of a 1-year history of severe abdominal pain after meals; she also has had an unintentional 9-kg (20-lb) weight loss during this period. The pain is relieved when she decreases the amount of food that she eats. She has a history of atherosclerosis and underwent triple coronary artery bypass grafting 2 years ago. Physical examination shows a soft, nontender abdomen and an abdominal bruit. Pedal pulses are diminished. The most likely cause of this patient's symptoms is stenosis of which of the following arteries?",
+      "stem": "A 21-year-old man comes to the office for a routine examination. He is due for the tetanus toxoid, diphtheria toxoid, and acellular pertussis (Tdap) vaccine. The physician orders the vaccine, and one of the nurses administers it. After the patient leaves, it is noted that the patient received the tetanus and diphtheria toxoid (Td) vaccine instead. A root cause analysis performed by the clinic team determines that the vials for the two vaccines have similar-colored caps, which contributed to the error. Which of the following is most likely to decrease the likelihood of recurrence of this error?",
       "choices": [
         {
           "label": "A",
-          "text": "Greater pancreatic"
+          "text": "Add labels to all medication vials to differentiate them from each other"
         },
         {
           "label": "B",
-          "text": "Hepatic"
+          "text": "Conduct an educational seminar for the nurses about medication vials that look similar to each other"
         },
         {
           "label": "C",
-          "text": "Right gastric"
+          "text": "Conduct an educational seminar for the physicians about how to properly order medications that look similar to each other"
         },
         {
           "label": "D",
-          "text": "Superior mesenteric"
+          "text": "Provide a monthly financial incentive to the nurses with the fewest medication administration errors"
         },
         {
           "label": "E",
-          "text": "Supraduodenal"
+          "text": "Separately store vaccines that look similar to each other"
         }
       ],
       "source": {
-        "src": "assets/source183.png",
-        "alt": "Source question, section 4, item 33"
+        "src": "assets/source183.webp",
+        "alt": "Original question 183"
       }
     },
     {
       "id": 184,
-      "section": 4,
-      "number": 34,
-      "stem": "A 35-year-old man is referred for psychiatric evaluation by a work-sponsored depression screening program. He has no history of serious illness, and his last routine examination was 12 years ago. He says that for the past 2 years he has felt down and has not fully enjoyed life. He is generally unmotivated and pessimistic about the future and has little energy for relationships or work. He wonders if he is just getting old. He has not had any changes in his appetite or sleep pattern, and his symptoms have not affected his ability to work. Although he has had occasional thoughts that life is not worth living, he has not had suicidal thinking or planning. Which of the following is the most likely diagnosis?",
+      "stem": "A 67-year-old woman comes to the physician because of a 1-year history of moderate shortness of breath with minimal exertion. She becomes short of breath when she does laundry and cannot go shopping without her husband's assistance. During the past 5 months, she has had several colds and a chronic nonproductive cough. She is worried she might have pneumonia. She takes no medications. She does not smoke. She worked in a bakery for 25 years. Her temperature is 37°C (98.6°F), pulse is 82/min, respirations are 18/min, and blood pressure is 130/84 mm Hg. Crackles are heard over the lower third of the lung fields bilaterally. Pulmonary function tests show a decreased diffusion capacity. An x-ray of the chest shows increased interstitial markings and a normal cardiac silhouette. Which of the following is the most likely underlying mechanism?",
       "choices": [
         {
           "label": "A",
-          "text": "Adjustment disorder with depressed mood"
+          "text": "Caseating granulomas"
         },
         {
           "label": "B",
-          "text": "Avoidant personality disorder"
+          "text": "Decreased pulmonary surfactant"
         },
         {
           "label": "C",
-          "text": "Bipolar disorder"
+          "text": "Dilation of bronchioles"
         },
         {
           "label": "D",
-          "text": "Dysthymic disorder"
+          "text": "Increased fibroblasts"
         },
         {
           "label": "E",
-          "text": "Major depressive disorder"
-        },
-        {
-          "label": "F",
-          "text": "Schizoaffective disorder"
+          "text": "Lymphangitic spread of tumor"
         }
       ],
       "source": {
-        "src": "assets/source184.png",
-        "alt": "Source question, section 4, item 34"
+        "src": "assets/source184.webp",
+        "alt": "Original question 184"
       }
     },
     {
       "id": 185,
-      "section": 4,
-      "number": 35,
-      "stem": "A 2-year-old boy is brought to the physician because of increased thirst, urinary frequency, and failure to thrive. He appears frail. He is at the 5th percentile for length and 7th percentile for weight. His temperature is 38°C (100.4°F). Physical examination shows dehydration and decreased muscle tone. The diagnosis of Fanconi syndrome is made. Which of the following sets of changes in fractional reabsorption in the kidneys is most likely in this patient?",
-      "choices": [
+      "stem": "A 42-year-old man comes to the emergency department because of a 1-month history of progressive chronic diarrhea, abdominal bloating, nausea, vomiting, muscle weakness, and palpitations. He also has had an unintentional 6-kg (13-lb) weight loss during this period. He now has 9 to 10 watery bowel movements daily. There is no blood, fat, or mucus in the stool. Fasting and over-the-counter loperamide therapy have not resolved his symptoms. He has not traveled to the tropics recently. He appears ill and lethargic. Temperature is 37.0°C (98.6°F), pulse is 121/min, respirations are 23/min, and blood pressure is 84/55 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Physical examination shows dry skin with decreased turgor and delayed capillary refill time. Results of serum studies are shown:\n\nCT scan of the abdomen and pelvis shows a 4.7-cm, well-defined, partially cystic mass in the tail of the pancreas and a single 6.8-cm partially cystic mass in the left lobe of the liver. An increased serum concentration of which of the following is most likely to confirm the suspected diagnosis in this patient?",
+      "blocks": [
         {
-          "label": "A",
-          "text": "Increased / increased / increased / increased",
-          "cells": [
-            "Increased",
-            "increased",
-            "increased",
-            "increased"
+          "type": "text",
+          "text": "A 42-year-old man comes to the emergency department because of a 1-month history of progressive chronic diarrhea, abdominal bloating, nausea, vomiting, muscle weakness, and palpitations. He also has had an unintentional 6-kg (13-lb) weight loss during this period. He now has 9 to 10 watery bowel movements daily. There is no blood, fat, or mucus in the stool. Fasting and over-the-counter loperamide therapy have not resolved his symptoms. He has not traveled to the tropics recently. He appears ill and lethargic. Temperature is 37.0°C (98.6°F), pulse is 121/min, respirations are 23/min, and blood pressure is 84/55 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Physical examination shows dry skin with decreased turgor and delayed capillary refill time. Results of serum studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Na⁺",
+              "130 mEq/L"
+            ],
+            [
+              "K⁺",
+              "2.6 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "17 mEq/L"
+            ],
+            [
+              "Ca²⁺",
+              "11.0 mg/dL"
+            ],
+            [
+              "Urea nitrogen",
+              "45 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "1.4 mg/dL"
+            ],
+            [
+              "Glucose",
+              "172 mg/dL"
+            ]
           ]
         },
         {
-          "label": "B",
-          "text": "Increased / increased / decreased / decreased",
-          "cells": [
-            "Increased",
-            "increased",
-            "decreased",
-            "decreased"
-          ]
-        },
-        {
-          "label": "C",
-          "text": "Increased / decreased / increased / increased",
-          "cells": [
-            "Increased",
-            "decreased",
-            "increased",
-            "increased"
-          ]
-        },
-        {
-          "label": "D",
-          "text": "Increased / decreased / decreased / decreased",
-          "cells": [
-            "Increased",
-            "decreased",
-            "decreased",
-            "decreased"
-          ]
-        },
-        {
-          "label": "E",
-          "text": "Decreased / increased / increased / increased",
-          "cells": [
-            "Decreased",
-            "increased",
-            "increased",
-            "increased"
-          ]
-        },
-        {
-          "label": "F",
-          "text": "Decreased / increased / decreased / decreased",
-          "cells": [
-            "Decreased",
-            "increased",
-            "decreased",
-            "decreased"
-          ]
-        },
-        {
-          "label": "G",
-          "text": "Decreased / decreased / increased / decreased",
-          "cells": [
-            "Decreased",
-            "decreased",
-            "increased",
-            "decreased"
-          ]
-        },
-        {
-          "label": "H",
-          "text": "Decreased / decreased / decreased / decreased",
-          "cells": [
-            "Decreased",
-            "decreased",
-            "decreased",
-            "decreased"
-          ]
+          "type": "text",
+          "text": "CT scan of the abdomen and pelvis shows a 4.7-cm, well-defined, partially cystic mass in the tail of the pancreas and a single 6.8-cm partially cystic mass in the left lobe of the liver. An increased serum concentration of which of the following is most likely to confirm the suspected diagnosis in this patient?"
         }
       ],
-      "choiceHeadings": [
-        "Amino Acids",
-        "Glucose",
-        "Phosphate",
-        "HCO₃⁻"
-      ],
-      "source": {
-        "src": "assets/source185.png",
-        "alt": "Source question, section 4, item 35"
-      }
-    },
-    {
-      "id": 186,
-      "section": 4,
-      "number": 36,
-      "stem": "A 39-year-old woman with type 1 diabetes mellitus comes to the physician because of episodes of fainting during the past 3 weeks. The patient's insulin monitoring has shown that the episodes occur when she becomes hypoglycemic. In the past, her hypoglycemic episodes were characterized by increased sweating, heart rate, and shaking of her hands, but now she loses consciousness without warning. Current medications are insulin, lisinopril, and simvastatin. Her pulse is 72/min, and blood pressure is 128/70 mm Hg. Physical examination shows no abnormalities. It is most appropriate for this patient to receive an injection of a drug with which of the following mechanisms of action during these episodes?",
       "choices": [
         {
           "label": "A",
-          "text": "Decreased intestinal absorption of glucose"
+          "text": "Antidiuretic hormone"
         },
         {
           "label": "B",
-          "text": "Enhanced metabolism of insulin"
+          "text": "Calcitonin"
         },
         {
           "label": "C",
-          "text": "Promotion of peripheral insulin uptake"
-        },
-        {
-          "label": "D",
-          "text": "Promotion of skeletal muscle glucose release"
-        },
-        {
-          "label": "E",
-          "text": "Stimulation of hepatic glucose production"
-        }
-      ],
-      "source": {
-        "src": "assets/source186.png",
-        "alt": "Source question, section 4, item 36"
-      }
-    },
-    {
-      "id": 187,
-      "section": 4,
-      "number": 37,
-      "stem": "A 54-year-old man has an aneurysm in the distal portion of his abdominal aorta. The estimated cross-sectional area of the aneurysm is 2 cm2 and the mean velocity of blood flow through the aneurysm is 20 cm/sec. Which of the following best represents the flow rate (in L/min) through the aneurysm?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "1.0"
-        },
-        {
-          "label": "B",
-          "text": "2.4"
-        },
-        {
-          "label": "C",
-          "text": "3.2"
-        },
-        {
-          "label": "D",
-          "text": "3.6"
-        },
-        {
-          "label": "E",
-          "text": "4.0"
-        }
-      ],
-      "source": {
-        "src": "assets/source187.png",
-        "alt": "Source question, section 4, item 37"
-      }
-    },
-    {
-      "id": 188,
-      "section": 4,
-      "number": 38,
-      "stem": "An investigator is conducting a study of Plasmodium infection in an experimental animal model. During the study, the animals are inoculated with various species of Plasmodium. A standard course of chloroquine is administered, and the effects of this treatment on hypnozoites in the liver are observed. After treatment, hypnozoites from which of the following two Plasmodium species are most likely to be viable?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "P. falciparum and P. malariae"
-        },
-        {
-          "label": "B",
-          "text": "P. falciparum and P. ovale"
-        },
-        {
-          "label": "C",
-          "text": "P. falciparum and P. vivax"
-        },
-        {
-          "label": "D",
-          "text": "P. malariae and P. ovale"
-        },
-        {
-          "label": "E",
-          "text": "P. malariae and P. vivax"
-        },
-        {
-          "label": "F",
-          "text": "P. vivax and P. malariae"
-        },
-        {
-          "label": "G",
-          "text": "P. vivax and P. ovale"
-        }
-      ],
-      "source": {
-        "src": "assets/source188.png",
-        "alt": "Source question, section 4, item 38"
-      }
-    },
-    {
-      "id": 189,
-      "section": 4,
-      "number": 39,
-      "stem": "A 23-year-old woman, who was diagnosed with Sjögren syndrome 6 years ago, comes to the physician because she has had burning pain in her toes for the past month. She rates the pain as a 3 on a 10-point scale. She uses capsaicin cream as needed for the pain, which has produced partial relief. Medical history is otherwise unremarkable. Vital signs are within normal limits. Neurologic examination shows decreased perception of temperature over the feet bilaterally. Sensation to vibration, proprioception, reflexes, muscle strength, muscle tone, and bulk are normal. Which of the following neurotransmitters is most likely mediating this patient's pain?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "γ-Aminobutyric acid"
-        },
-        {
-          "label": "B",
-          "text": "Dopamine"
-        },
-        {
-          "label": "C",
-          "text": "Enkephalin"
+          "text": "Glucagon"
         },
         {
           "label": "D",
@@ -7378,450 +8457,706 @@ window.EXAM_DATA = {
         },
         {
           "label": "E",
-          "text": "Substance P"
+          "text": "Vasoactive intestinal polypeptide"
         }
       ],
       "source": {
-        "src": "assets/source189.png",
-        "alt": "Source question, section 4, item 39"
+        "src": "assets/source185.webp",
+        "alt": "Original question 185"
+      }
+    },
+    {
+      "id": 186,
+      "stem": "A 53-year-old man comes to the physician because of right heel pain for 3 weeks. He has had similar episodes during the past 2 years that resolved without treatment. He participates in marathons and usually runs 6 miles daily. He has been unable to run lately because of the pain. Physical examination shows tenderness and swelling of the right Achilles tendon. The patient asks the physician if there is anything he can do to prevent future recurrences of the pain. It is most appropriate for the physician to recommend which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decrease weekly running distance"
+        },
+        {
+          "label": "B",
+          "text": "Practice running on hard surfaces"
+        },
+        {
+          "label": "C",
+          "text": "Practice running on hills"
+        },
+        {
+          "label": "D",
+          "text": "Use ankle supports"
+        },
+        {
+          "label": "E",
+          "text": "Use nonsteroidal anti-inflammatory agents regularly"
+        }
+      ],
+      "source": {
+        "src": "assets/source186.webp",
+        "alt": "Original question 186"
+      }
+    },
+    {
+      "id": 187,
+      "stem": "An 8-week-old boy is brought to the office by his parents because of a 4-day history of increased vomiting after feeding. His mother describes the vomit as white in appearance and says the infant is still hungry and eager to feed after vomiting. He is exclusively bottle-fed with formula. The infant was delivered via spontaneous vaginal delivery at 38 weeks' gestation. Pregnancy and delivery were unremarkable. Length is 55 cm (21.7 in; 5th percentile), weight is 4.9 kg (10.8 lb; 27th percentile), and head circumference is 39 cm (15.4 in; 53rd percentile). Temperature is 37.0°C (98.6°F), pulse is 170/min, respirations are 50/min, and blood pressure is 80/50 mm Hg. The patient appears lethargic. Physical examination discloses an abdominal mass that is intermittently palpable in the right upper quadrant and wavelike peristaltic contractions. Results of laboratory studies are shown:\n\nWhich of the following is the most appropriate next step in evaluation?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An 8-week-old boy is brought to the office by his parents because of a 4-day history of increased vomiting after feeding. His mother describes the vomit as white in appearance and says the infant is still hungry and eager to feed after vomiting. He is exclusively bottle-fed with formula. The infant was delivered via spontaneous vaginal delivery at 38 weeks' gestation. Pregnancy and delivery were unremarkable. Length is 55 cm (21.7 in; 5th percentile), weight is 4.9 kg (10.8 lb; 27th percentile), and head circumference is 39 cm (15.4 in; 53rd percentile). Temperature is 37.0°C (98.6°F), pulse is 170/min, respirations are 50/min, and blood pressure is 80/50 mm Hg. The patient appears lethargic. Physical examination discloses an abdominal mass that is intermittently palpable in the right upper quadrant and wavelike peristaltic contractions. Results of laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Na⁺",
+              "129 mEq/L"
+            ],
+            [
+              "K⁺",
+              "2.7 mEq/L"
+            ],
+            [
+              "Cl⁻",
+              "72 mEq/L"
+            ],
+            [
+              "HCO₃⁻",
+              "37 mEq/L"
+            ],
+            [
+              "Urea nitrogen",
+              "24 mg/dL"
+            ],
+            [
+              "Creatinine",
+              "0.5 mg/dL (N=0.03–0.5)"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "Hematocrit",
+              "41.4% (N=32%–42%)"
+            ],
+            [
+              "Hemoglobin",
+              "14 g/dL (N=10.5–14)"
+            ],
+            [
+              "WBC",
+              "12,400/mm³ (N=6000–14,000)"
+            ],
+            [
+              "Platelet count",
+              "685,000/mm³"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is the most appropriate next step in evaluation?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "CT scan"
+        },
+        {
+          "label": "B",
+          "text": "Lower gastrointestinal series with contrast"
+        },
+        {
+          "label": "C",
+          "text": "MRI"
+        },
+        {
+          "label": "D",
+          "text": "Ultrasonography"
+        },
+        {
+          "label": "E",
+          "text": "Upper gastrointestinal series with contrast"
+        },
+        {
+          "label": "F",
+          "text": "X-ray"
+        }
+      ],
+      "source": {
+        "src": "assets/source187.webp",
+        "alt": "Original question 187"
+      }
+    },
+    {
+      "id": 188,
+      "stem": "A cardiothoracic surgeon has performed a variety of operations using electrosurgical units during the past 22 years without causing an intraoperative burn. Two weeks ago, his community hospital began using a new model of electrocautery machine. Volume on this machine is controlled by a spin dial. Since that time, two different patients have experienced intraoperative burns. A root cause analysis is conducted and shows that the volume dial on the machine was unintentionally manipulated by the surgical team during the course of surgery. Therefore, the surgical team did not hear the electrocautery machine firing when it was left on the surgical field for too long. Based on these findings, which of the following is the most appropriate immediate action for this hospital to take?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Collaborate with the engineering department to evaluate the electrocautery machines"
+        },
+        {
+          "label": "B",
+          "text": "Discipline the surgical team for incorrect handling of the electrocautery machine"
+        },
+        {
+          "label": "C",
+          "text": "Discontinue use of that model of the electrocautery machine"
+        },
+        {
+          "label": "D",
+          "text": "Place a brightly colored sign next to the volume control dial on the electrocautery machine"
+        }
+      ],
+      "source": {
+        "src": "assets/source188.webp",
+        "alt": "Original question 188"
+      }
+    },
+    {
+      "id": 189,
+      "stem": "A 24-year-old man comes to the office for a follow-up examination. Four months ago, he was evaluated because of a painful left deep thigh mass that was noticed 2 weeks after he hit a tree while skiing. At the time of injury, he did not sustain any fractures but had numerous bruises over his chest, left upper extremity, and upper part of the left lower extremity, all of which have resolved. Examination at that time showed a 6-cm mass in the deep muscles of the lateral left thigh. X-ray of the left thigh showed soft tissue swelling but no fracture. He has no personal or family history of major medical illness and takes no medications. Today, vital signs are within normal limits. Examination shows mild decrease in size of the mass to 5 cm in the deep muscles of the left lateral thigh. X-ray of the left thigh shows a rounded mass with smooth peripheral calcification. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Encapsulated abscess"
+        },
+        {
+          "label": "B",
+          "text": "Hematoma"
+        },
+        {
+          "label": "C",
+          "text": "Myositis ossificans"
+        },
+        {
+          "label": "D",
+          "text": "Osteosarcoma"
+        },
+        {
+          "label": "E",
+          "text": "Tumoral calcinosis"
+        }
+      ],
+      "source": {
+        "src": "assets/source189.webp",
+        "alt": "Original question 189"
       }
     },
     {
       "id": 190,
-      "section": 4,
-      "number": 40,
-      "stem": "A 20-year-old woman comes to the physician because of severe dysuria and a painful vulvar rash for 2 days. Examination shows vesicular lesions on an erythematous base on the right vulva. Which of the following is the most likely causal organism?",
+      "stem": "A 32-year-old woman comes to the physician because of generalized swelling for 2 weeks. During the past year, she also has had progressive shortness of breath with extreme exertion. She has a 2-year history of frequent colds and bronchitis. She is comfortable at rest. Examination shows jugular venous distention to 10 cm above the sternal angle when the patient is sitting at a 45-degree angle. The lungs are clear to auscultation. Cardiac examination shows an increased S₁ and a fixed, wide, split S₂ with increased P₂. A grade 2/6, systolic ejection murmur is heard best in the pulmonic area. There is moderate clubbing and cyanosis of the extremities. Which of the following is the most likely location of this patient's primary lesion?",
       "choices": [
         {
           "label": "A",
-          "text": "Candida albicans"
+          "text": "Aortic valve"
         },
         {
           "label": "B",
-          "text": "Chlamydia trachomatis"
+          "text": "Atrial septum"
         },
         {
           "label": "C",
-          "text": "Group B streptococcus"
+          "text": "Mitral valve"
         },
         {
           "label": "D",
-          "text": "Hepatitis B"
+          "text": "Tricuspid valve"
         },
         {
           "label": "E",
-          "text": "Herpes simplex virus"
-        },
-        {
-          "label": "F",
-          "text": "Human papillomavirus"
-        },
-        {
-          "label": "G",
-          "text": "Neisseria gonorrhoeae"
-        },
-        {
-          "label": "H",
-          "text": "Parvovirus"
-        },
-        {
-          "label": "I",
-          "text": "Treponema pallidum"
-        },
-        {
-          "label": "J",
-          "text": "Trichomonas vaginalis"
-        },
-        {
-          "label": "K",
-          "text": "Varicella-zoster virus"
+          "text": "Ventricular septum"
         }
       ],
       "source": {
-        "src": "assets/source190.png",
-        "alt": "Source question, section 4, item 40"
+        "src": "assets/source190.webp",
+        "alt": "Original question 190"
       }
     },
     {
       "id": 191,
-      "section": 4,
-      "number": 41,
-      "stem": "A 3-year-old boy is brought to the emergency department by his grandmother because of a 30-minute history of severe pain in his right arm that began when his younger sister ran into him. The grandmother babysits the children daily in her home. She says, \"This is the third time this year I've had to bring him here. It seems like he's always in a cast.\" He is at the 85th percentile for height and weight. Physical examination shows blue sclerae and normal teeth. Examination of the right upper extremity shows erythema, edema, and marked tenderness to palpation. There are no abnormal bruises or marks suggestive of trauma. An x-ray of the right upper extremity shows fracture of the humerus and osteopenia. This patient's condition is most likely due to a defect in which of the following biochemical processes?",
+      "stem": "A 12-year-old girl is brought to the clinic by her cousin after telling the cousin that she tried to complete suicide last night by swallowing a handful of ibuprofen tablets. The patient says she has had mild dizziness and abdominal pain since she woke up this morning. She was diagnosed with major depressive disorder 2 months ago. Her only prescribed medication is sertraline, which has mildly improved her symptoms. Today she reveals that she was sexually abused by a family member 2 years ago but had not felt able to mention it until today; she says she cannot stop thinking about the abuse. She is tearful. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "Elastin-fibrillin interaction"
+          "text": "Add aripiprazole to the medication regimen"
         },
         {
           "label": "B",
-          "text": "Endocytosis of transferrin receptor"
+          "text": "Admit the patient to an inpatient psychiatric unit"
         },
         {
           "label": "C",
-          "text": "Fibroblast growth factor receptor signaling"
+          "text": "Increase the dose of sertraline"
         },
         {
           "label": "D",
-          "text": "Mature metalloproteinase activation"
+          "text": "Switch from sertraline to venlafaxine"
         },
         {
           "label": "E",
-          "text": "Procollagen synthesis"
-        },
-        {
-          "label": "F",
-          "text": "Transforming growth factor-β secretion"
+          "text": "Transfer the patient to an emergency department for medical assessment"
         }
       ],
       "source": {
-        "src": "assets/source191.png",
-        "alt": "Source question, section 4, item 41"
+        "src": "assets/source191.webp",
+        "alt": "Original question 191"
       }
     },
     {
       "id": 192,
-      "section": 4,
-      "number": 42,
-      "stem": "A previously healthy 27-year-old woman comes to the physician because of a 3-week history of episodes of left-sided chest pain and tenderness. The pain radiates to the back and is exacerbated when she reaches over her head or behind her back. She has not had shortness of breath, sweating, or light-headedness. Her temperature is 37.1°C (98.8°F), pulse is 92/min, respirations are 14/min, and blood pressure is 130/86 mm Hg. Cardiopulmonary examination shows no abnormalities. Examination shows tenderness to palpation 2 cm lateral to the midline and 10 cm below the clavicle on the left. An x-ray of the chest and an ECG show no abnormalities. Which of the following is the most likely diagnosis?",
+      "stem": "Patient Information\nAge: 5 years\nSex: M\nRace/Ethnicity: unspecified\nSite of Care: emergency department (ED)\n\nHistory\nReason for Visit/Chief Concern: unrestrained backseat passenger in motor vehicle collision\nHistory of Present Illness:\n• car was stopped at a traffic light when it was hit from the rear by a car driving 40 miles per hour\n• was found moaning in the back seat by emergency personnel\n• was placed in spinal immobilization and a cervical collar was applied at the scene\n• 100% oxygen via nonrebreather mask administered en route to the ED\n• patient's mother was the driver and was transported unconscious to another hospital\nPast Medical History:\n• unknown\nMedications:\n• unknown\nVaccinations:\n• unknown\nAllergies:\n• unknown\nPsychosocial History:\n• unknown\n\nPhysical Examination\n\n• Appearance: unresponsive; lying on spine board; cervical collar in place\n• Skin: pale and mottled\n• HEENT: PERRL; no trauma to face noted; oropharynx without lesions; nares patent\n• Pulmonary: bilateral breath sounds heard on auscultation\n• Cardiac: no murmurs, rubs, or gallops\n• Abdominal: soft; no masses\n• Extremities: deformation of the left forearm with good distal pulse\n• Neurologic: unresponsive to painful stimuli in upper and lower extremities\n\nQuestion: Which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Patient Information\nAge: 5 years\nSex: M\nRace/Ethnicity: unspecified\nSite of Care: emergency department (ED)"
+        },
+        {
+          "type": "text",
+          "text": "History\nReason for Visit/Chief Concern: unrestrained backseat passenger in motor vehicle collision\nHistory of Present Illness:\n• car was stopped at a traffic light when it was hit from the rear by a car driving 40 miles per hour\n• was found moaning in the back seat by emergency personnel\n• was placed in spinal immobilization and a cervical collar was applied at the scene\n• 100% oxygen via nonrebreather mask administered en route to the ED\n• patient's mother was the driver and was transported unconscious to another hospital\nPast Medical History:\n• unknown\nMedications:\n• unknown\nVaccinations:\n• unknown\nAllergies:\n• unknown\nPsychosocial History:\n• unknown"
+        },
+        {
+          "type": "text",
+          "text": "Physical Examination"
+        },
+        {
+          "type": "table",
+          "headerRows": 1,
+          "rows": [
+            [
+              "Temp",
+              "Pulse",
+              "Resp",
+              "BP",
+              "O₂ Sat",
+              "Ht",
+              "Wt",
+              "BMI"
+            ],
+            [
+              "36.8°C\n(98.2°F)",
+              "124/min",
+              "32/min",
+              "102/70 mm Hg",
+              "91%\non 100% O₂ via NRB face mask",
+              "–",
+              "–",
+              "–"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "• Appearance: unresponsive; lying on spine board; cervical collar in place\n• Skin: pale and mottled\n• HEENT: PERRL; no trauma to face noted; oropharynx without lesions; nares patent\n• Pulmonary: bilateral breath sounds heard on auscultation\n• Cardiac: no murmurs, rubs, or gallops\n• Abdominal: soft; no masses\n• Extremities: deformation of the left forearm with good distal pulse\n• Neurologic: unresponsive to painful stimuli in upper and lower extremities"
+        },
+        {
+          "type": "text",
+          "text": "Question: Which of the following is the most appropriate next step in management?"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Achalasia"
+          "text": "Application of a splint to the left forearm"
         },
         {
           "label": "B",
-          "text": "Acute pericarditis"
+          "text": "Arterial blood gas analysis"
         },
         {
           "label": "C",
-          "text": "Costochondritis"
+          "text": "CT scan of the abdomen"
         },
         {
           "label": "D",
-          "text": "Dissecting aortic aneurysm"
+          "text": "Endotracheal intubation"
         },
         {
           "label": "E",
-          "text": "Gastroesophageal reflux disease"
-        },
-        {
-          "label": "F",
-          "text": "Pleurisy"
-        },
-        {
-          "label": "G",
-          "text": "Pneumothorax"
-        },
-        {
-          "label": "H",
-          "text": "Stable angina pectoris"
+          "text": "X-ray of the chest"
         }
       ],
       "source": {
-        "src": "assets/source192.png",
-        "alt": "Source question, section 4, item 42"
+        "src": "assets/source192.webp",
+        "alt": "Original question 192"
       }
     },
     {
       "id": 193,
-      "section": 4,
-      "number": 43,
-      "stem": "A 38-year-old woman comes to the physician because of a 10-week history of epigastric pain and frequent stools. She has had two episodes of renal calculi during the past 2 years. Physical examination shows multiple superficial lipomata and mild epigastric tenderness. Upper endoscopy shows two large, nonbleeding duodenal ulcers. Her gastric pH is 2.3, and serum gastrin concentration obtained immediately after the procedure is 2000 pg/mL (N<100). Proton pump inhibitor therapy is begun. Measurement of which of the following is the most appropriate next step in management?",
+      "stem": "Physician A is approached by Physician B at the hospital 18 hours after Physician B \"threw out\" his low back. Physician B is on service, and he says that none of his partners are available to cover for him. He cannot get an appointment with his physician for 3 days. He appears desperate, agitated, and in distress; his pager is buzzing repeatedly. He is walking stiffly and seems to be in severe pain every time he moves. He asks, \"Could I impose on you to write me a prescription for 60 oxycodone tablets to help me until I can see my physician?\" Physician A denies this request, saying he has a policy against prescribing controlled substances outside of the office. Later that afternoon, Physician A runs into one of his physician partners, who confides that the Physician B had asked him yesterday for 60 oxycodone tablets. The two physician partners are concerned that Physician B may have a drug problem. Which of the following is the most appropriate next step by the physician partners?",
       "choices": [
         {
           "label": "A",
-          "text": "Serum calcium concentration"
+          "text": "Discuss the concern directly with Physician B"
         },
         {
           "label": "B",
-          "text": "Serum cortisol concentration"
+          "text": "Discuss the concern with the medical director of the hospitalist group"
         },
         {
           "label": "C",
-          "text": "Serum tissue transglutaminase activity"
+          "text": "Report the concern to the hospital impaired physician program"
         },
         {
           "label": "D",
-          "text": "Stool α₁-antitrypsin concentration"
+          "text": "Report the concern to the medical staff president"
         },
         {
           "label": "E",
-          "text": "Urine 5-hydroxyindoleacetic acid concentration"
+          "text": "Report the concern to the state medical board"
         }
       ],
       "source": {
-        "src": "assets/source193.png",
-        "alt": "Source question, section 4, item 43"
+        "src": "assets/source193.webp",
+        "alt": "Original question 193"
       }
     },
     {
       "id": 194,
-      "section": 4,
-      "number": 44,
-      "stem": "A couple seeks genetic counseling because of a family history of fragile X syndrome as shown in the pedigree. Affected individuals are indicated by shading. Individuals I-1 and I-2 undergo DNA-based testing for the FMR1 gene. If individual I-2 is found to have an expansion of FMR1 gene, which of the following is the approximate likelihood that individual III-5 has similar expansion of the gene?",
-      "choices": [
+      "stem": "A 37-year-old woman comes to the clinic because of a 4-day history of severe redness, itchiness, and streaks of blistering over her forearms and hands. She has had no other symptoms. Medical history is unremarkable. Medications are an oral contraceptive and as-needed ibuprofen. The patient lives in a heavily wooded area and says she has been gardening during the past several days. She exercises daily by running on trails close to her home. She is 163 cm (5 ft 4 in) tall and weighs 58 kg (128 lb); BMI is 22 kg/m². Temperature is 36.5°C (97.7°F), pulse is 58/min, respirations are 16/min, and blood pressure is 108/62 mm Hg. A photograph of the right arm is shown; similar findings are present on the left arm and both hands. Which of the following is the most likely primary mediator of this patient's symptoms?",
+      "blocks": [
         {
-          "label": "A",
-          "text": "0%"
+          "type": "text",
+          "text": "A 37-year-old woman comes to the clinic because of a 4-day history of severe redness, itchiness, and streaks of blistering over her forearms and hands. She has had no other symptoms. Medical history is unremarkable. Medications are an oral contraceptive and as-needed ibuprofen. The patient lives in a heavily wooded area and says she has been gardening during the past several days. She exercises daily by running on trails close to her home. She is 163 cm (5 ft 4 in) tall and weighs 58 kg (128 lb); BMI is 22 kg/m². Temperature is 36.5°C (97.7°F), pulse is 58/min, respirations are 16/min, and blood pressure is 108/62 mm Hg. A photograph of the right arm is shown; similar findings are present on the left arm and both hands. Which of the following is the most likely primary mediator of this patient's symptoms?"
         },
         {
-          "label": "B",
-          "text": "25%"
-        },
-        {
-          "label": "C",
-          "text": "50%"
-        },
-        {
-          "label": "D",
-          "text": "75%"
-        },
-        {
-          "label": "E",
-          "text": "100%"
+          "type": "figure",
+          "src": "assets/figure194.webp",
+          "alt": "Exhibit for question 194"
         }
       ],
       "figures": [
         {
-          "src": "assets/figure194.png",
-          "alt": "Pedigree with affected individuals shaded"
+          "src": "assets/figure194.webp",
+          "alt": "Exhibit for question 194"
         }
       ],
-      "blocks": [
+      "choices": [
         {
-          "type": "text",
-          "text": "A couple seeks genetic counseling because of a family history of fragile X syndrome as shown in the pedigree. Affected individuals are indicated by shading. Individuals I-1 and I-2 undergo DNA-based testing for the FMR1 gene. If individual I-2 is found to have an expansion of FMR1 gene, which of the following is the approximate likelihood that individual III-5 has similar expansion of the gene?"
+          "label": "A",
+          "text": "IgE"
         },
         {
-          "type": "figure",
-          "src": "assets/figure194.png",
-          "alt": "Pedigree with affected individuals shaded"
+          "label": "B",
+          "text": "IgG"
+        },
+        {
+          "label": "C",
+          "text": "IgM"
+        },
+        {
+          "label": "D",
+          "text": "Membrane attack complex"
+        },
+        {
+          "label": "E",
+          "text": "NK cells"
+        },
+        {
+          "label": "F",
+          "text": "T cells"
         }
       ],
       "source": {
-        "src": "assets/source194.png",
-        "alt": "Source question, section 4, item 44"
+        "src": "assets/source194.webp",
+        "alt": "Original question 194"
       }
     },
     {
       "id": 195,
-      "section": 4,
-      "number": 45,
-      "stem": "A 6-month-old boy with a history of recurrent upper and lower respiratory tract infections is brought to the physician by his parents for a follow-up examination. He has hypocalcemia currently treated with calcium supplementation. He underwent operative repair of coarctation of the aorta in the newborn period. Physical examination shows a broad nasal bridge and dysplastic pinnae. Which of the following is the most likely cause of this patient's recurrent infections?",
+      "stem": "An 82-year-old man is brought to the emergency department from the independent-living center where he resides because of a 1-day history of worsening lower abdominal pain and leakage of urine on awakening this morning. He is independent in his activities of daily living and had felt well previously. He initially attributed his abdominal pain to constipation and took milk of magnesia, which resulted in minimal bowel movement but no improvement in his symptoms. He also reports a 4-month history of occasional urinary hesitancy and nocturnal frequency. Medical history is notable for hypertension. He says he has not been evaluated by a physician \"in years\" and takes no medications. He does not smoke cigarettes or drink alcoholic beverages. He appears to be in mild distress. Temperature is 37.0°C (98.6°F), pulse is 90/min and regular, respirations are 16/min, and blood pressure is 170/90 mm Hg. Lungs are clear to auscultation. Palpation of the abdomen shows a tender, firm mass extending from the suprapubic region to the umbilicus area and measuring 11 cm in width. There is no edema of the extremities. The remainder of the examination shows no abnormalities. Results of dipstick urinalysis are shown:\n\nTest of the stool for occult blood is negative. Which of the following is the most likely diagnosis?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An 82-year-old man is brought to the emergency department from the independent-living center where he resides because of a 1-day history of worsening lower abdominal pain and leakage of urine on awakening this morning. He is independent in his activities of daily living and had felt well previously. He initially attributed his abdominal pain to constipation and took milk of magnesia, which resulted in minimal bowel movement but no improvement in his symptoms. He also reports a 4-month history of occasional urinary hesitancy and nocturnal frequency. Medical history is notable for hypertension. He says he has not been evaluated by a physician \"in years\" and takes no medications. He does not smoke cigarettes or drink alcoholic beverages. He appears to be in mild distress. Temperature is 37.0°C (98.6°F), pulse is 90/min and regular, respirations are 16/min, and blood pressure is 170/90 mm Hg. Lungs are clear to auscultation. Palpation of the abdomen shows a tender, firm mass extending from the suprapubic region to the umbilicus area and measuring 11 cm in width. There is no edema of the extremities. The remainder of the examination shows no abnormalities. Results of dipstick urinalysis are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Nitrites",
+              "Negative"
+            ],
+            [
+              "WBCs",
+              "Negative"
+            ],
+            [
+              "RBCs",
+              "4+"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Test of the stool for occult blood is negative. Which of the following is the most likely diagnosis?"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Hyper-IgM syndrome"
+          "text": "Abdominal aortic aneurysm"
         },
         {
           "label": "B",
-          "text": "Hypocellular bone marrow"
+          "text": "Adenocarcinoma of the colon"
         },
         {
           "label": "C",
-          "text": "IgE deficiency"
+          "text": "Benign prostatic hyperplasia"
         },
         {
           "label": "D",
-          "text": "IgG deficiency"
+          "text": "Diastasis recti"
         },
         {
           "label": "E",
-          "text": "T-lymphocyte deficiency"
+          "text": "Obstipation"
         }
       ],
       "source": {
-        "src": "assets/source195.png",
-        "alt": "Source question, section 4, item 45"
+        "src": "assets/source195.webp",
+        "alt": "Original question 195"
       }
     },
     {
       "id": 196,
-      "section": 4,
-      "number": 46,
-      "stem": "An 18-year-old man with acute lymphoblastic leukemia comes to the physician because of a 3-day history of intermittent fever and left-sided chest pain. He is in the fifth week of induction chemotherapy consisting of asparaginase, daunorubicin, prednisone, and vincristine. His absolute neutrophil count has been less than 500/mm³ for the past month. His temperature is 39.2°C (102.6°F). Physical examination shows dullness to percussion and decreased breath sounds on the left side. A chest x-ray shows a left lower lobe infiltrate and a moderate pleural effusion on the left. A photomicrograph of a periodic acid-Schiff stain of pleural fluid obtained via thoracentesis is shown. Which of the following is the most appropriate pharmacotherapy for this patient?",
+      "stem": "A 26-year-old man, who has been recovering in the hospital since undergoing a laparoscopic appendectomy 6 hours ago, is now being evaluated because of mild shortness of breath and dizziness upon standing. Medical history otherwise is unremarkable. Oxycodone therapy was initiated on admission, but the patient takes no routine medications. He does not drink alcoholic beverages or use illicit drugs. The patient appears pale and anxious. Vital signs are temperature 36.9°C (98.5°F), pulse 95/min, respirations 20/min, and blood pressure 88/50 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 99%. Cardiopulmonary examination discloses no abnormalities. Palpation of the abdomen discloses mild tenderness of the right lower quadrant and at the incision sites. Which of the following is the most appropriate next step in management?",
       "choices": [
         {
           "label": "A",
-          "text": "Amphotericin B"
+          "text": "Administer a 1-L bolus of lactated Ringer solution"
         },
         {
           "label": "B",
-          "text": "Ertapenem"
+          "text": "Discontinue oxycodone"
         },
         {
           "label": "C",
-          "text": "Ganciclovir"
+          "text": "Obtain a CT scan of the abdomen and pelvis"
         },
         {
           "label": "D",
-          "text": "Infliximab"
+          "text": "Surgically reexplore the abdomen in the operating room"
         },
         {
           "label": "E",
-          "text": "Rituximab"
-        }
-      ],
-      "figures": [
-        {
-          "src": "assets/figure196.png",
-          "alt": "Photomicrograph of the stained pleural fluid"
-        }
-      ],
-      "blocks": [
-        {
-          "type": "text",
-          "text": "An 18-year-old man with acute lymphoblastic leukemia comes to the physician because of a 3-day history of intermittent fever and left-sided chest pain. He is in the fifth week of induction chemotherapy consisting of asparaginase, daunorubicin, prednisone, and vincristine. His absolute neutrophil count has been less than 500/mm³ for the past month. His temperature is 39.2°C (102.6°F). Physical examination shows dullness to percussion and decreased breath sounds on the left side. A chest x-ray shows a left lower lobe infiltrate and a moderate pleural effusion on the left. A photomicrograph of a periodic acid-Schiff stain of pleural fluid obtained via thoracentesis is shown. Which of the following is the most appropriate pharmacotherapy for this patient?"
-        },
-        {
-          "type": "figure",
-          "src": "assets/figure196.png",
-          "alt": "Photomicrograph of the stained pleural fluid"
+          "text": "Transfuse 1 unit of packed red blood cells"
         }
       ],
       "source": {
-        "src": "assets/source196.png",
-        "alt": "Source question, section 4, item 46"
+        "src": "assets/source196.webp",
+        "alt": "Original question 196"
       }
     },
     {
       "id": 197,
-      "section": 4,
-      "number": 47,
-      "stem": "A 68-year-old woman is diagnosed with cystitis caused by vancomycin-resistant Enterococcus faecalis. Which of the following mechanisms best explains the antibiotic resistance of this organism?",
+      "stem": "A 38-year-old woman is brought to the emergency department because of a 5-hour history of severe upper midabdominal pain, nausea, and vomiting. She rates the pain as an 8 on a 10-point scale. She has vomited three times since the onset of the pain; the vomit did not contain blood. She has had two similar episodes during the past 3 months but they were less severe and resolved without treatment. She has no history of serious illness. The patient does not use any medications. She drinks one glass of wine weekly but does not smoke cigarettes; she does not use any other substances. BMI is 25 kg/m². Temperature is 38.7°C (101.7°F), pulse is 102/min, respirations are 16/min, and blood pressure is 136/84 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. The patient is lying down and appears to be in pain. Abdominal examination discloses tenderness to palpation over the epigastric region and right upper quadrant. The tenderness is more severe with palpation while the patient is breathing deeply. The remainder of the physical examination discloses no abnormalities. Results of laboratory studies are shown:\n\nAbdominal ultrasonography is shown. After administering hydration with 0.9% saline and pain control with morphine sulfate, which of the following is the most appropriate next step in management?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 38-year-old woman is brought to the emergency department because of a 5-hour history of severe upper midabdominal pain, nausea, and vomiting. She rates the pain as an 8 on a 10-point scale. She has vomited three times since the onset of the pain; the vomit did not contain blood. She has had two similar episodes during the past 3 months but they were less severe and resolved without treatment. She has no history of serious illness. The patient does not use any medications. She drinks one glass of wine weekly but does not smoke cigarettes; she does not use any other substances. BMI is 25 kg/m². Temperature is 38.7°C (101.7°F), pulse is 102/min, respirations are 16/min, and blood pressure is 136/84 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. The patient is lying down and appears to be in pain. Abdominal examination discloses tenderness to palpation over the epigastric region and right upper quadrant. The tenderness is more severe with palpation while the patient is breathing deeply. The remainder of the physical examination discloses no abnormalities. Results of laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Serum",
+              ""
+            ],
+            [
+              "Alkaline phosphatase",
+              "67 U/L"
+            ],
+            [
+              "Bilirubin, Total",
+              "0.5 mg/dL"
+            ],
+            [
+              "Blood",
+              ""
+            ],
+            [
+              "WBC",
+              "15,200/mm³"
+            ],
+            [
+              "Neutrophils, segmented",
+              "87%"
+            ],
+            [
+              "Lymphocytes",
+              "13%"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Abdominal ultrasonography is shown. After administering hydration with 0.9% saline and pain control with morphine sulfate, which of the following is the most appropriate next step in management?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/figure197.webp",
+          "alt": "Exhibit for question 197"
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figure197.webp",
+          "alt": "Exhibit for question 197"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Alteration of outer membrane porin proteins"
+          "text": "Abdominal MRI"
         },
         {
           "label": "B",
-          "text": "Capsule production"
+          "text": "Appendectomy"
         },
         {
           "label": "C",
-          "text": "B-Lactamase production"
+          "text": "Cholecystectomy"
         },
         {
           "label": "D",
-          "text": "Substitution of d-lactate for d-alanine in peptidoglycan"
+          "text": "Endoscopic retrograde cholangiopancreatography"
         },
         {
           "label": "E",
-          "text": "Upregulation of a rapid efflux pump"
+          "text": "No further management is indicated"
         }
       ],
       "source": {
-        "src": "assets/source197.png",
-        "alt": "Source question, section 4, item 47"
+        "src": "assets/source197.webp",
+        "alt": "Original question 197"
       }
     },
     {
       "id": 198,
-      "section": 4,
-      "number": 48,
-      "stem": "A full-term female newborn develops respiratory distress shortly after delivery. Physical examination shows cyanosis, markedly decreased breath sounds bilaterally, and an occasional bowel sound over the left hemithorax. A chest x-ray taken while the patient is supine shows multiple cystic-appearing areas on the left and decreased aeration on the right. Which of the following is the most likely diagnosis?",
+      "stem": "A 35-year-old primigravid woman at 11 weeks' gestation comes to the emergency department because of a 4-hour history of vaginal bleeding and pelvic pain. She had severe cramping and bleeding at home, with passage of a golf ball-sized clot; the bleeding and cramping have markedly improved since the clot passed. Two weeks ago, pelvic ultrasonography showed an intrauterine pregnancy with a fetal heart rate of 160/min, but she has not yet established routine prenatal care. Medical history is remarkable for hypothyroidism. Current medications are levothyroxine and a prenatal vitamin. Temperature is 36.8°C (98.2°F), pulse is 72/min, respirations are 14/min, and blood pressure is 124/76 mm Hg. She appears tearful. Abdominal examination shows no abnormalities. Pelvic examination shows a closed cervix with a small amount of bleeding from the cervical os. Urine pregnancy test result is positive. Pelvic ultrasonography shows no intrauterine pregnancy; there is a small amount of blood in the uterus and normal-appearing adnexa. Which of the following laboratory studies is most appropriate to obtain at this time?",
       "choices": [
         {
           "label": "A",
-          "text": "Bacterial pneumonia"
+          "text": "Rh status"
         },
         {
           "label": "B",
-          "text": "Bullae-related pneumothorax"
+          "text": "Serum free thyroxine (FT₄) concentration"
         },
         {
           "label": "C",
-          "text": "Congenital cystic adenomatoid malformation"
+          "text": "Serum β-hCG concentration"
         },
         {
           "label": "D",
-          "text": "Congenital diaphragmatic hernia"
+          "text": "Serum TSH concentration"
         },
         {
           "label": "E",
-          "text": "Laryngeal atresia"
-        },
-        {
-          "label": "F",
-          "text": "Lobar sequestration"
-        },
-        {
-          "label": "G",
-          "text": "Tracheal stenosis"
+          "text": "Urine toxicology screening"
         }
       ],
       "source": {
-        "src": "assets/source198.png",
-        "alt": "Source question, section 4, item 48"
+        "src": "assets/source198.webp",
+        "alt": "Original question 198"
       }
     },
     {
       "id": 199,
-      "section": 4,
-      "number": 49,
-      "stem": "A 40-year-old woman is brought to the emergency department 1 hour after sustaining a gunshot wound to the abdomen. Despite appropriate intervention, she develops ventricular fibrillation and dies 30 minutes later. At autopsy, abdominal examination shows an entry wound over the upper midline. There is 3 L of fresh blood in the peritoneal cavity; the organs appear normal otherwise. Specimens of tissue from the liver and kidneys show centrilobular pallor and swelling of the hepatocytes and proximal convoluted epithelial cells, respectively. Which of the following mechanisms is the most likely direct cause of these renal findings?",
+      "stem": "A 67-year-old man comes to the office for an annual health maintenance examination. He reports no symptoms. Medical history is remarkable for hypertension treated with lisinopril and chlorthalidone. His most recent colonoscopy at age 56 years showed no abnormalities; serum prostate-specific antigen (PSA) concentration at that time was 0.5 ng/mL (N<4.0). He smoked one-half pack of cigarettes daily for 3 years but quit 44 years ago. He drinks one to two beers twice weekly. He does not use illicit drugs. He works as a banker. He is married and is monogamous with his wife. He has four children who are healthy, and four grandchildren. He received a tetanus-diphtheria-acellular-pertussis (Tdap) vaccine 5 years ago when his first grandchild was born. The patient is 180 cm (5 ft 11 in) tall and weighs 82 kg (180 lb); BMI is 25 kg/m². Temperature is 36.6°C (97.8°F), pulse is 68/min, respirations are 12/min, and blood pressure is 125/78 mm Hg. Physical examination discloses no abnormalities. In addition to repeat colonoscopy, which of the following is the most appropriate next step?",
       "choices": [
         {
           "label": "A",
-          "text": "Activation of aspartate-specific caspase"
+          "text": "Administration of tetanus and diphtheria toxoids vaccine"
         },
         {
           "label": "B",
-          "text": "Binding of Fas ligand to its receptor"
+          "text": "ECG"
         },
         {
           "label": "C",
-          "text": "Decreased function of Na⁺–K⁺ ATPase"
+          "text": "Low-dose CT scan of the chest"
         },
         {
           "label": "D",
-          "text": "Ribosomal disaggregation"
+          "text": "Repeat serum PSA concentration"
         },
         {
           "label": "E",
-          "text": "Stimulation of phosphofructokinase"
+          "text": "Ultrasonography of the abdomen"
         }
       ],
       "source": {
-        "src": "assets/source199.png",
-        "alt": "Source question, section 4, item 49"
+        "src": "assets/source199.webp",
+        "alt": "Original question 199"
       }
     },
     {
       "id": 200,
-      "section": 4,
-      "number": 50,
-      "stem": "An investigator is studying the regulation of pulmonary lymphatic flow using an animal model. Catheters are implanted in the femoral vein, pulmonary artery, and main lymphatic vessel draining the lungs in anesthetized, intubated, mechanically ventilated animals. Drugs may be injected directly into the pulmonary artery catheter and inspired gas mixtures altered at the ventilator; timed collection of lymph from the catheters is used to calculate lymphatic flow. Which of the following interventions will most likely increase the flow of pulmonary lymph in these animals?",
+      "stem": "A 52-year-old woman comes to an urgent care center in Denver, Colorado, because of a 1-day history of intermittent nose bleeds. She has no other history of abnormal bleeding and is otherwise asymptomatic. She has hypertension and hyperlipidemia. Her medications are lisinopril and simvastatin. She has smoked one pack of cigarettes daily for 25 years. She drinks two glasses of wine daily. She does not use illicit drugs. Temperature is 36.4°C (97.6°F), pulse is 85/min, respirations are 18/min, and blood pressure is 156/78 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. On examination, the turbinates appear bloody. There are no nasal masses or ulcerations. The nasal septum is intact. The remainder of the examination shows no abnormalities. Results of laboratory studies are shown:\n\nWhich of the following factors in this patient's history most increased her risk for developing this condition?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A 52-year-old woman comes to an urgent care center in Denver, Colorado, because of a 1-day history of intermittent nose bleeds. She has no other history of abnormal bleeding and is otherwise asymptomatic. She has hypertension and hyperlipidemia. Her medications are lisinopril and simvastatin. She has smoked one pack of cigarettes daily for 25 years. She drinks two glasses of wine daily. She does not use illicit drugs. Temperature is 36.4°C (97.6°F), pulse is 85/min, respirations are 18/min, and blood pressure is 156/78 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. On examination, the turbinates appear bloody. There are no nasal masses or ulcerations. The nasal septum is intact. The remainder of the examination shows no abnormalities. Results of laboratory studies are shown:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Hemoglobin",
+              "14.2 g/dL"
+            ],
+            [
+              "Platelet count",
+              "220,000/mm³"
+            ],
+            [
+              "Prothrombin time",
+              "12 sec (INR=1.0)"
+            ],
+            [
+              "Partial thromboplastin time",
+              "24 sec"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Which of the following factors in this patient's history most increased her risk for developing this condition?"
+        }
+      ],
       "choices": [
         {
           "label": "A",
-          "text": "Administration of endothelin-1 into the pulmonary artery"
+          "text": "Alcohol use"
         },
         {
           "label": "B",
-          "text": "Administration of phenylephrine into the pulmonary artery"
+          "text": "Arid climate"
         },
         {
           "label": "C",
-          "text": "Decreasing the inspired oxygen concentration from 21% to 10%"
+          "text": "High altitude"
         },
         {
           "label": "D",
-          "text": "Increasing the inspired carbon dioxide concentration from 0.3% to 3%"
+          "text": "Hypertension"
         },
         {
           "label": "E",
-          "text": "Intravenous infusion of 0.9% saline for 5 minutes"
-        },
-        {
-          "label": "F",
-          "text": "Intravenous infusion of 20% albumin solution (20 g/100 mL saline) for 5 minutes"
+          "text": "Tobacco use"
         }
       ],
       "source": {
-        "src": "assets/source200.png",
-        "alt": "Source question, section 4, item 50"
+        "src": "assets/source200.webp",
+        "alt": "Original question 200"
       }
     }
   ]
