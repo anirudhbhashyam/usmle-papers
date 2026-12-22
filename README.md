@@ -1,6 +1,6 @@
 # Practice Exams
 
-Choose **Form 16** or **Exam 2** on the start screen. Each exam contains 200 items. Exam 2 includes one reference-only item (79) with no answer choices. The response totals exclude that item.
+Choose **Exam 1** or **Exam 2** on the start screen. Each exam contains 200 items. Exam 2 includes one reference-only item (79) with no answer choices. The response totals exclude that item.
 
 Use **Exams** in the toolbar to switch at any time. Each exam saves its own answers, annotations, and block settings. Timers continue to run while you work on the other exam. To open Exam 2 directly, append `?exam=2` to the site URL.
 
