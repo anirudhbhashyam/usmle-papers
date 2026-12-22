@@ -140,6 +140,14 @@ mark { background: var(--mark); color: var(--mark-text); border-radius: .12em; }
 .button.secondary:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); }
 .button.danger { background: var(--danger); color: var(--surface); }
 .button.danger:hover { filter: brightness(.9); }
+.exam-heading { display: flex; align-items: center; justify-content: space-between; gap: .65rem; flex-wrap: wrap; }
+.exam-heading .eyebrow { margin: 0; }
+.exam-picker { display: inline-flex; flex-wrap: wrap; padding: .24rem; gap: .22rem; background: var(--surface-alt); border: 1px solid var(--line); border-radius: .6rem; }
+.exam-option { background: transparent; color: var(--muted); border: 0; border-radius: .4rem; padding: .58rem 1.1rem; font-size: .95rem; font-weight: 700; }
+.exam-option:hover { color: var(--accent); background: var(--accent-soft); }
+.exam-option[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); cursor: default; }
+.exam-notice { padding: .7rem .95rem; border-left: .2rem solid var(--flag); background: var(--surface-alt); color: var(--muted); font-size: .92rem; line-height: 1.5; }
+.question-number[data-reference], .legend-dot.reference { border: 1px dashed var(--muted); color: var(--muted); }
 .landing-card { max-width: 54rem; margin: clamp(.5rem, 5vh, 4rem) auto; }
 .landing-card h1, .review-card h1 { margin: .5rem 0 .7rem; font-size: clamp(1.75rem, 4.2vw, 2.75rem); letter-spacing: -.04em; line-height: 1.08; }
 .landing-card p, .review-card p { color: var(--muted); line-height: 1.55; }
@@ -179,7 +187,7 @@ dialog::backdrop { background: #0d2022ad; }
 .calculator output { display: block; min-height: 2.85rem; text-align: right; overflow-wrap: anywhere; font-size: 1.4rem; font-variant-numeric: tabular-nums; background: var(--surface-alt); border: 1px solid var(--line); border-radius: .42rem; padding: .55rem .7rem; margin-bottom: .65rem; }
 .calculator-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .35rem; }
 kbd { background: var(--surface-alt); border: 1px solid var(--line); border-radius: .2rem; padding: .06rem .28rem; }
-@media (max-width: 900px) {
+@media (max-width: 1050px) {
   .tool-text { display: none; }
   .tool-button { justify-content: center; min-width: 2.4rem; }
   .topbar { gap: .45rem 1rem; }
@@ -212,7 +220,7 @@ kbd { background: var(--surface-alt); border: 1px solid var(--line); border-radi
   .review-row { padding-inline: .4rem; gap: .3rem; font-size: .8rem; }
   :root { --review-grid: minmax(3.15rem, .65fr) 1.2fr 1fr .75fr; }
 }
-@media (max-width: 375px) {
+@media (max-width: 455px) {
   .app[data-active] .topbar { flex-wrap: wrap; }
   .app[data-active] .top-tools { order: 1; flex-basis: 100%; justify-content: space-between; }
 }

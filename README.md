@@ -1,6 +1,8 @@
-# Form 16 Practice Exam
+# Practice Exams
 
-A static practice exam with 200 questions, timed blocks, a question navigator, flagging, answer elimination, and block review.
+Choose **Form 16** or **Exam 2** on the start screen. Each exam contains 200 items. Exam 2 includes one reference-only item (79) with no answer choices. The response totals exclude that item.
+
+Use **Exams** in the toolbar to switch at any time. Each exam saves its own answers, annotations, and block settings. Timers continue to run while you work on the other exam. To open Exam 2 directly, append `?exam=2` to the site URL.
 
 ## Run locally
 
@@ -14,7 +16,7 @@ Visit [localhost:8000](http://localhost:8000).
 
 Drag across question or answer text to highlight it. Progress and annotations are stored in the browser on the current device. Each item includes a reference image. Results show completion and saved responses.
 
-Select **Reset exam** in the top toolbar and confirm to erase the entire saved attempt. You can do this during a block, between blocks, or after finishing.
+Select **Reset exam** in the top toolbar and confirm to erase only the selected exam’s saved attempt. You can do this during a block, between blocks, or after finishing.
 
 ## Publish on GitHub Pages
 

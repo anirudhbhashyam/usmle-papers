@@ -8,9 +8,16 @@
   const workstation = byId("workstation");
   const dialog = byId("dialog");
   const dialogContent = byId("dialog-content");
-  const data = window.EXAM_DATA;
-  const items = Array.isArray(data?.items) ? data.items : [];
+  // Keep the original Form 16 key so existing attempts continue to work.
+  const exams = [
+    { data: window.EXAM_DATA, key: "exam-practice-form16-v2" },
+    { data: window.EXAM_TWO, key: "exam-practice-exam2-v1" },
+  ];
+  let activeExam = new URLSearchParams(location.search).get("exam") === "2" ? 1 : 0;
+  let data = exams[activeExam].data;
+  let items = data?.items ?? [];
   const icons = {
+    exams: '<path d="M3 4q5-2 9 1 4-3 9-1v16q-5-2-9 1-4-3-9-1zM12 5v16"/>',
     help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 .3c0 1.5-2.5 2-2.5 3.7m0 3h.01"/>',
     calculator: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7m-7 5h1m5 0h1m-7 4h1m5 0h1"/>',
     labs: '<path d="M9 4h6m-5 0v6l-5 7.5A1.7 1.7 0 0 0 6.4 20h11.2a1.7 1.7 0 0 0 1.4-2.5L14 10V4m-6.7 11h9.4"/>',
@@ -66,7 +73,10 @@
     current: { size: 20, minutes: 30 },
     source: { size: 50, minutes: 75 },
   };
-  const storageKey = "exam-practice-form16-v2-" + items.length;
+  function storageKey(index) {
+    const exam = exams[index];
+    return exam.key + "-" + exam.data.items.length;
+  }
   const blank = () => ({
     mode: "current",
     customFormat: { ...config.current },
@@ -80,16 +90,16 @@
     textSize: 0,
   });
 
-  function validFormat(format) {
-    return Number.isInteger(format?.size) && format.size >= 1 && format.size <= items.length &&
+  function validFormat(format, count = items.length) {
+    return Number.isInteger(format?.size) && format.size >= 1 && format.size <= count &&
       Number.isInteger(format.minutes) && format.minutes >= 1 &&
       Number.isSafeInteger(Date.now() + format.minutes * 60_000);
   }
 
-  function readState() {
+  function readState(index) {
     try {
-      const saved = JSON.parse(localStorage.getItem(storageKey));
-      const customFormat = validFormat(saved?.customFormat) ? saved.customFormat : null;
+      const saved = JSON.parse(localStorage.getItem(storageKey(index)));
+      const customFormat = validFormat(saved?.customFormat, exams[index].data.items.length) ? saved.customFormat : null;
       if (
         saved &&
         (Object.hasOwn(config, saved.mode) || (saved.mode === "custom" && customFormat)) &&
@@ -104,7 +114,7 @@
     return blank();
   }
 
-  let state = readState();
+  let state = readState(activeExam);
   let view = "item";
   let reviewBlock = null;
   let reviewFilter = false;
@@ -113,10 +123,55 @@
 
   function save() {
     try {
-      localStorage.setItem(storageKey, JSON.stringify(state));
+      localStorage.setItem(storageKey(activeExam), JSON.stringify(state));
+      exams[activeExam].unsaved = null;
     } catch {
-      // The in-memory attempt remains available.
+      exams[activeExam].unsaved = state;
     }
+  }
+
+  function selectExam(index) {
+    closeDialog();
+    if (index === activeExam || !exams[index]?.data?.items?.length) return;
+    activeExam = index;
+    data = exams[index].data;
+    items = data.items;
+    // Other tabs may have updated this attempt while the exam was inactive.
+    state = exams[index].unsaved ?? readState(index);
+    view = "item";
+    reviewBlock = null;
+    reviewFilter = false;
+    drag = null;
+    suppressedClickUntil = 0;
+    const url = new URL(location.href);
+    if (index === 0) url.searchParams.delete("exam");
+    else url.searchParams.set("exam", String(index + 1));
+    // Some browsers restrict history changes when opened as a local file.
+    try { history.replaceState(null, "", url); } catch { }
+    render(true);
+    announce("Opened " + data.title + ".");
+  }
+
+  function examPicker() {
+    const picker = element("div", "exam-picker");
+    picker.setAttribute("role", "group");
+    picker.setAttribute("aria-label", "Choose exam");
+    exams.forEach((exam, index) => {
+      if (!exam.data?.items?.length) return;
+      const entry = button(exam.data.title, "exam-option", () => selectExam(index));
+      entry.setAttribute("aria-pressed", String(index === activeExam));
+      picker.append(entry);
+    });
+    return picker;
+  }
+
+  function openExamPicker() {
+    const body = element("div");
+    body.append(element("p", "", state.phase === "taking"
+      ? "Your answers are saved separately. The current block timer keeps running when you switch exams."
+      : "Each exam has its own saved progress and block settings."));
+    body.append(examPicker());
+    showDialog("Switch exam", "exams", body);
   }
 
   function blockFormat() {
@@ -179,6 +234,7 @@
       "Click and drag over question or answer text to highlight it. Use Clear highlights to remove your highlights for that question.",
       "Use the strikeout button or right-click an answer to cross it out.",
       "Open Source image to inspect the reference for an item.",
+      "Use Exams in the toolbar to switch exams. Each saves its own answers, settings, and timer.",
       "Progress is saved in this browser. A started block keeps counting down during reloads and while dialogs are open.",
     ].forEach((line) => list.append(element("li", "", line)));
     body.append(list);
@@ -303,7 +359,7 @@
   function summarize(block) {
     const questions = blockItems(block);
     return {
-      total: questions.length,
+      total: questions.filter(item => item.choices.length).length,
       answered: questions.filter((item) => response(item).answer !== null).length,
       marked: questions.filter((item) => response(item).marked).length,
       keyed: questions.filter((item) => item.answer !== undefined && item.answer !== null).length,
@@ -330,7 +386,8 @@
     if (!blockIsOpen()) return;
     const { answered, total, marked } = summarize(state.block);
     const body = element("div");
-    body.append(element("p", "", answered + " of " + total + " questions answered. " + marked + " marked for review."));
+    const responseCount = total ? answered + " of " + total + " questions answered." : "This block contains only reference material.";
+    body.append(element("p", "", responseCount + " " + marked + " marked for review."));
     body.append(element("p", "", state.block + 1 < blockCount()
       ? "Ending the block locks your answers. The next block starts when you select Start block."
       : "Ending the final block locks your answers and opens the exam summary."));
@@ -342,7 +399,7 @@
 
   function resetAttempt() {
     const body = element("div");
-    body.append(element("p", "", "This clears your answers, flags, strikeouts, highlights, and block results for the entire exam. You’ll return to the start screen with a fresh timer."));
+    body.append(element("p", "", "This clears your answers, flags, strikeouts, highlights, and block results for " + data.title + " only. You’ll return to the start screen with a fresh timer."));
     const actions = element("div", "dialog-actions");
     actions.append(button("Cancel", "button secondary", closeDialog), button("Reset exam", "button danger", () => {
       closeDialog();
@@ -439,8 +496,16 @@
     const metrics = element("dl", "metrics");
     const actions = element("div", "landing-actions");
     if (state.phase === "ready") {
-      heading(card, "Practice examination", data.title || "Form 16");
+      const header = element("div", "exam-heading");
+      const title = element("div");
+      heading(title, "Practice examination", data.title);
+      header.append(title, examPicker());
+      card.append(header);
       card.append(element("p", "", "Work through the questions in timed blocks. Highlight important details, cross out answer choices, and mark items to revisit."));
+      const missing = items.filter(item => !item.choices.length);
+      if (missing.length) card.append(element("p", "exam-notice",
+        "Item " + missing.map(item => item.id).join(", ") + " is for reference only. " +
+        (items.length - missing.length) + " questions have answer choices."));
       const start = button("Start block 1", "button primary", startBlock);
       renderBlockSetup(card, metrics, start);
       actions.append(start, button("Exam controls", "button secondary", openHelp));
@@ -449,7 +514,7 @@
       const finished = state.results[state.block - 1];
       heading(card, "Between blocks", "Block " + state.block + " complete");
       card.append(element("p", "", finished.expired ? "Time expired and the block closed automatically." : "Your responses for this block are saved."));
-      metrics.append(metric("Answered", finished.answered + " / " + finished.total), metric("Marked", finished.marked), metric("Next block", state.block + 1 + " of " + blockCount()));
+      metrics.append(metric("Answered", finished.total ? finished.answered + " / " + finished.total : "Reference only"), metric("Marked", finished.marked), metric("Next block", state.block + 1 + " of " + blockCount()));
       actions.append(button("Start block " + (state.block + 1), "button primary", startBlock), button("Start over", "button secondary", resetAttempt));
       card.append(metrics, actions);
     } else {
@@ -458,7 +523,7 @@
       const correct = state.results.reduce((total, block) => total + block.correct, 0);
       heading(card, "Attempt complete", "Exam complete");
       card.append(element("p", "", "Review a completed block to revisit the questions and your responses."));
-      metrics.append(metric("Answered", answered + " / " + items.length), metric("Finished blocks", state.results.length));
+      metrics.append(metric("Answered", answered + " / " + state.results.reduce((sum, block) => sum + block.total, 0)), metric("Finished blocks", state.results.length));
       if (keyed) metrics.append(metric(keyed === items.length ? "Correct" : "Correct on keyed items", correct + " / " + keyed));
       card.append(metrics);
       const blockList = element("div", "block-list");
@@ -497,8 +562,10 @@
     const questions = blockItems();
     const { answered, total } = summarize(block);
     byId("block-label").textContent = "Block " + (block + 1) + " of " + blockCount();
-    byId("answered-count").textContent = answered + " / " + total;
-    byId("progress").max = total;
+    byId("answered-count").textContent = total ? answered + " / " + total : "Reference only";
+    byId("reference-legend").hidden = total === questions.length;
+    byId("progress").hidden = !total;
+    byId("progress").max = Math.max(1, total);
     byId("progress").value = answered;
     const grid = byId("question-grid");
     const buttons = Array.from(grid.querySelectorAll("button"));
@@ -512,6 +579,7 @@
 
   function styleNavigatorButton(entry, item, position) {
     const { answer, marked } = response(item);
+    entry.toggleAttribute("data-reference", !item.choices.length);
     entry.toggleAttribute("data-answered", answer !== null);
     entry.toggleAttribute("data-marked", marked);
     if (view === "item" && position === questionPosition()) {
@@ -519,7 +587,7 @@
     } else {
       entry.removeAttribute("aria-current");
     }
-    entry.setAttribute("aria-label", "Question " + (position + 1) + ", " + (answer === null ? "unanswered" : "answered") + (marked ? ", marked" : ""));
+    entry.setAttribute("aria-label", "Question " + (position + 1) + ", " + (!item.choices.length ? "reference only" : answer === null ? "unanswered" : "answered") + (marked ? ", marked" : ""));
   }
 
   function makeNavigatorButtons() {
@@ -550,7 +618,8 @@
     const { answered, total, marked } = summarize(block);
     const card = element("section", "review-card");
     heading(card, "Block " + (block + 1) + " of " + blockCount(), reviewBlock === null ? "Review block" : "Review completed block");
-    card.append(element("p", "", answered + " of " + total + " answered · " + marked + " marked"));
+    const responseCount = total ? answered + " of " + total + " answered" : "Reference only";
+    card.append(element("p", "", responseCount + " · " + marked + " marked"));
     const toolbar = element("div", "review-toolbar");
     const filter = element("label", "filter-control");
     const checkbox = element("input");
@@ -574,11 +643,11 @@
       list.replaceChildren(header);
       questions.forEach((item, index) => {
         const { answer, marked: flagged } = response(item);
-        if (reviewFilter && answer !== null && !flagged) return;
+        if (reviewFilter && (answer !== null || !item.choices.length) && !flagged) return;
         const row = button("", "review-row", () => jump(index));
         row.append(
           element("strong", "", index + 1),
-          element("span", "", answer === null ? "Unanswered" : "Answered"),
+          element("span", "", !item.choices.length ? "Reference only" : answer === null ? "Unanswered" : "Answered"),
           element("span", flagged ? "status-marked" : "", flagged ? "Marked" : "—"),
           element("span", "", answer ?? "—"),
         );
@@ -827,9 +896,10 @@
     }
     head.append(label, actions);
     card.append(head);
+    if (item.notice) card.append(element("p", "exam-notice", item.notice));
     renderStem(item, card);
     if (item.choices.length) renderChoices(item, card);
-    if (reviewBlock !== null) {
+    if (reviewBlock !== null && item.choices.length) {
       const { answer } = response(item);
       card.append(element("p", "item-note", "Your answer " + (answer ?? "—") + (item.answer != null ? " · Correct answer " + item.answer : "")));
     }
@@ -864,12 +934,15 @@
     app.toggleAttribute("data-active", active);
     workstation.toggleAttribute("data-active", active);
     byId("timer").hidden = state.phase !== "taking";
+    byId("form-title").textContent = data?.title ?? "Exam unavailable";
+    document.title = (data?.title ?? "Exams") + " · Exam Practice";
+    byId("exams-button").hidden = items.length > 0 && state.phase === "ready";
     byId("reset-button").hidden = !items.length || state.phase === "ready";
     screen.replaceChildren();
     if (!items.length) {
       const card = element("section", "landing-card");
       heading(card, "Exam practice", "Question data is unavailable");
-      card.append(element("p", "", "Keep questions.js alongside index.html and reload this page."));
+      card.append(element("p", "", "Keep questions.js and exam2.js alongside index.html and reload this page."));
       screen.append(card);
     } else if (active) {
       updateNavigator();
@@ -999,8 +1072,7 @@
     if (key === "m") toggleMark();
     if (key === "r") openReview();
   });
-  byId("form-title").textContent = data?.title ?? "Form 16";
-  if (data?.title) document.title = data.title + " · Exam Practice";
+  byId("exams-button").addEventListener("click", openExamPicker);
   render();
   window.setInterval(updateTimer, 500);
   window.addEventListener("focus", updateTimer);

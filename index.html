@@ -6,9 +6,10 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#153a3b">
   <title>Form 16 · Exam Practice</title>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
   <script src="./questions.js?v=2" defer></script>
-  <script src="./app.js?v=2" defer></script>
+  <script src="./exam2.js?v=1" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </head>
 <body>
   <div class="app" id="app">
@@ -18,6 +19,7 @@
         <div><strong>Exam Practice</strong><span id="form-title">Form 16</span></div>
       </div>
       <div class="top-tools">
+        <button class="tool-button" id="exams-button" type="button" title="Switch exam" aria-label="Switch exam" hidden><span class="tool-icon" data-icon="exams"></span><span class="tool-text">Exams</span></button>
         <button class="tool-button" id="help-button" type="button" title="Instructions and keyboard shortcuts" aria-label="Instructions"><span class="tool-icon" data-icon="help"></span><span class="tool-text">Help</span></button>
         <a class="tool-button active-only" href="https://www.usmle.org/sites/default/files/2021-10/Step_1_Sample_Items.pdf#page=7" target="_blank" rel="noopener" title="Official laboratory reference values (opens in a new tab)" aria-label="Lab values (opens in a new tab)"><span class="tool-icon" data-icon="labs"></span><span class="tool-text">Lab values</span></a>
         <button class="tool-button active-only" id="calculator-button" type="button" title="Calculator" aria-label="Calculator"><span class="tool-icon" data-icon="calculator"></span><span class="tool-text">Calculator</span></button>
@@ -42,6 +44,7 @@
           <span><i class="legend-dot answered"></i>Answered</span>
           <span><i class="legend-dot"></i>Unanswered</span>
           <span><i class="legend-dot flagged"></i>Marked</span>
+          <span id="reference-legend" hidden><i class="legend-dot reference"></i>Reference only</span>
         </div>
         <button class="sidebar-review" id="review-button" type="button"><span class="tool-icon" data-icon="list"></span>Review block</button>
       </aside>
