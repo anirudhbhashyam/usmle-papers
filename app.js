@@ -12,8 +12,12 @@
   const exams = [
     { data: window.EXAM_DATA, key: "exam-practice-form16-v2" },
     { data: window.EXAM_TWO, key: "exam-practice-exam2-v1" },
+    { data: window.EXAM_THREE, key: "exam-practice-exam3-v1", sizes: [
+      20, 20, 20, 20, 20, 20, 20, 19, 20, 20, 20, 20, 20, 20, 20, 19,
+    ] },
   ];
-  let activeExam = new URLSearchParams(location.search).get("exam") === "2" ? 1 : 0;
+  const requested = new URLSearchParams(location.search).get("exam");
+  let activeExam = Math.max(0, exams.findIndex((_, i) => requested === String(i + 1)));
   let data = exams[activeExam].data;
   let items = data?.items ?? [];
   const icons = {
@@ -103,7 +107,7 @@
       if (
         saved &&
         (Object.hasOwn(config, saved.mode) || (saved.mode === "custom" && customFormat)) &&
-        ["ready", "taking", "break", "complete"].includes(saved.phase) &&
+        ["ready", "tutorial", "taking", "break", "complete"].includes(saved.phase) &&
         Number.isInteger(saved.block) && saved.block >= 0 &&
         Number.isInteger(saved.position) && saved.position >= 0 &&
         Array.isArray(saved.results) && saved.responses && typeof saved.responses === "object"
@@ -178,11 +182,20 @@
     return state.mode === "custom" ? state.customFormat : config[state.mode];
   }
 
+  function scheduledSizes() {
+    return state.mode === "current" ? exams[activeExam].sizes : null;
+  }
+
   function blockCount() {
-    return Math.ceil(items.length / blockFormat().size);
+    return scheduledSizes()?.length ?? Math.ceil(items.length / blockFormat().size);
   }
 
   function blockItems(block = reviewBlock ?? state.block) {
+    const sizes = scheduledSizes();
+    if (sizes) {
+      const offset = sizes.slice(0, block).reduce((sum, n) => sum + n, 0);
+      return items.slice(offset, offset + sizes[block]);
+    }
     const { size } = blockFormat();
     return items.slice(block * size, (block + 1) * size);
   }
@@ -226,14 +239,14 @@
     if (dialog.open) dialog.close();
   }
 
-  function openHelp() {
+  function controlGuide() {
     const body = element("div");
     body.append(element("p", "", "Answer one question at a time. Jump between items with the question grid and use Review block to check marked or unanswered items before ending the block."));
     const list = element("ul");
     [
       "Click and drag over question or answer text to highlight it. Use Clear highlights to remove your highlights for that question.",
       "Use the strikeout button or right-click an answer to cross it out.",
-      "Open Source image to inspect the reference for an item.",
+      exams[activeExam].sizes ? "Select a figure to enlarge it. Use the zoom controls for a closer look." : "Open Source image to inspect the reference for an item.",
       "Use Exams in the toolbar to switch exams. Each saves its own answers, settings, and timer.",
       "Progress is saved in this browser. A started block keeps counting down during reloads and while dialogs are open.",
     ].forEach((line) => list.append(element("li", "", line)));
@@ -244,7 +257,11 @@
       keys.append(element("kbd", "", key), description);
     }
     body.append(keys);
-    showDialog("Exam controls", "help", body);
+    return body;
+  }
+
+  function openHelp() {
+    showDialog("Exam controls", "help", controlGuide());
   }
 
   function openImage(title, image) {
@@ -346,10 +363,21 @@
   }
 
   function startBlock() {
-    if (state.phase !== "ready" && state.phase !== "break") return;
+    if (!["ready", "tutorial", "break"].includes(state.phase)) return;
+    const now = Date.now();
+    let started = now;
+    if (scheduledSizes()) {
+      if (state.phase === "tutorial") {
+        started = Math.min(now, state.deadline);
+        closeDialog();
+      }
+      // Skipping the tutorial credits its five minutes to the break allowance.
+      state.breakMs = state.phase === "break" ? Math.max(0, state.breakUntil - now)
+        : 55 * 60_000 + (state.phase === "ready" ? 5 * 60_000 : state.deadline - started);
+    }
     state.phase = "taking";
     state.position = 0;
-    state.deadline = Date.now() + blockFormat().minutes * 60_000;
+    state.deadline = started + blockFormat().minutes * 60_000;
     view = "item";
     reviewFilter = false;
     save();
@@ -375,6 +403,8 @@
     state.block += 1;
     state.phase = state.block >= blockCount() ? "complete" : "break";
     state.position = 0;
+    // A block closed early contributes its unused time, even after a reload.
+    if (scheduledSizes()) state.breakUntil = state.deadline + state.breakMs;
     state.deadline = 0;
     view = "item";
     save();
@@ -423,7 +453,7 @@
     return wrap;
   }
 
-  function renderBlockSetup(card, metrics, start) {
+  function renderBlockSetup(card, metrics, start, tutorial, note) {
     const modes = element("fieldset", "mode-choices");
     modes.append(element("legend", "", "Block format"));
     const custom = element("fieldset", "custom-format");
@@ -455,6 +485,10 @@
       custom.hidden = !isCustom;
       error.hidden = valid;
       start.disabled = !valid;
+      tutorial.hidden = !scheduledSizes();
+      note.textContent = scheduledSizes()
+        ? "Blocks 8 and 16 have 19 questions each. The others have 20. You have 55 minutes for breaks, plus unused tutorial and block time. Breaks are self-paced."
+        : "The timer starts when you begin. Your progress is saved in this browser.";
       metrics.replaceChildren(
         metric("Questions", items.length),
         metric("Blocks", valid ? blockCount() : "—"),
@@ -463,8 +497,8 @@
     }
 
     for (const [mode, name, explanation] of [
-      ["current", "Current Step 1 pacing", "Up to 20 questions in 30 minutes"],
-      ["source", "Original form sections", "Up to 50 questions in 75 minutes"],
+      ["current", "Step 2 CK pacing", "Up to 20 questions in 30 minutes"],
+      ["source", exams[activeExam].sizes ? "50-question blocks" : "Original form sections", "Up to 50 questions in 75 minutes"],
       ["custom", "Custom", "Set the questions and time per block"],
     ]) {
       const label = element("label", "mode-choice");
@@ -507,16 +541,36 @@
         "Item " + missing.map(item => item.id).join(", ") + " is for reference only. " +
         (items.length - missing.length) + " questions have answer choices."));
       const start = button("Start block 1", "button primary", startBlock);
-      renderBlockSetup(card, metrics, start);
-      actions.append(start, button("Exam controls", "button secondary", openHelp));
-      card.append(actions, element("p", "instructions-note", "The timer starts when you begin. Your progress is saved in this browser."));
+      const tutorial = button("5-minute tutorial", "button secondary", () => {
+        state.phase = "tutorial";
+        state.deadline = Date.now() + 5 * 60_000;
+        save();
+        render(true);
+      });
+      const note = element("p", "instructions-note");
+      renderBlockSetup(card, metrics, start, tutorial, note);
+      actions.append(start, tutorial, button("Exam controls", "button secondary", openHelp));
+      card.append(actions, note);
+    } else if (state.phase === "tutorial") {
+      heading(card, data.title, "Exam tutorial");
+      const clock = element("strong");
+      clock.id = "tutorial-time";
+      card.append(clock, element("p", "", "Block 1 starts automatically when the tutorial ends. Starting early adds the remaining time to your break allowance."), controlGuide());
+      actions.append(button("Start block 1", "button primary", startBlock));
+      card.append(actions);
     } else if (state.phase === "break") {
       const finished = state.results[state.block - 1];
       heading(card, "Between blocks", "Block " + state.block + " complete");
       card.append(element("p", "", finished.expired ? "Time expired and the block closed automatically." : "Your responses for this block are saved."));
       metrics.append(metric("Answered", finished.total ? finished.answered + " / " + finished.total : "Reference only"), metric("Marked", finished.marked), metric("Next block", state.block + 1 + " of " + blockCount()));
       actions.append(button("Start block " + (state.block + 1), "button primary", startBlock), button("Start over", "button secondary", resetAttempt));
-      card.append(metrics, actions);
+      card.append(metrics);
+      if (scheduledSizes()) {
+        const allowance = element("p", "instructions-note");
+        allowance.id = "break-time";
+        card.append(allowance);
+      }
+      card.append(actions);
     } else {
       const answered = state.results.reduce((total, block) => total + block.answered, 0);
       const keyed = state.results.reduce((total, block) => total + block.keyed, 0);
@@ -920,9 +974,21 @@
   }
 
   function updateTimer() {
-    if (state.phase !== "taking") return;
-    const seconds = Math.max(0, Math.ceil((state.deadline - Date.now()) / 1000));
+    const onBreak = state.phase === "break" && scheduledSizes();
+    if (!onBreak && !["taking", "tutorial"].includes(state.phase)) return;
+    const until = onBreak ? state.breakUntil : state.deadline;
+    const seconds = Math.max(0, Math.ceil((until - Date.now()) / 1000));
     const formatted = String(Math.floor(seconds / 60)).padStart(2, "0") + ":" + String(seconds % 60).padStart(2, "0");
+    if (onBreak) {
+      byId("break-time").textContent = (seconds ? "Break time remaining " + formatted : "Break allowance used up.") +
+        " The next block starts when you select Start block.";
+      return;
+    }
+    if (state.phase === "tutorial") {
+      byId("tutorial-time").textContent = "Time remaining " + formatted;
+      if (!seconds) startBlock();
+      return;
+    }
     byId("timer-value").textContent = formatted;
     byId("timer").toggleAttribute("data-warning", seconds <= 300);
     if (seconds === 0) endBlock(true);
@@ -942,7 +1008,7 @@
     if (!items.length) {
       const card = element("section", "landing-card");
       heading(card, "Exam practice", "Question data is unavailable");
-      card.append(element("p", "", "Keep questions.js and exam2.js alongside index.html and reload this page."));
+      card.append(element("p", "", "Keep questions.js, exam2.js, and exam3.js alongside index.html and reload this page."));
       screen.append(card);
     } else if (active) {
       updateNavigator();

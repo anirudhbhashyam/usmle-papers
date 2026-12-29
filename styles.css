@@ -266,3 +266,8 @@ kbd { background: var(--surface-alt); border: 1px solid var(--line); border-radi
   }
   .choice-headings { font-size: .8rem; }
 }
+
+@media (max-width: 455px) {
+  .exam-picker { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .exam-option { padding-inline: .2rem; font-size: .88rem; }
+}
